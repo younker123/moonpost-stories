@@ -1,0 +1,33 @@
+name: 이야기 책장 게시
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', 'tool/pack_content.py', '.github/workflows/stories.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: moonpost-pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 tool/pack_content.py --out public
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Pages에 게시
+        id: publish
+        uses: actions/deploy-pages@v4

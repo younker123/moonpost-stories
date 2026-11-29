@@ -1,0 +1,131 @@
+{
+  "format": 1,
+  "id": "moon-letter",
+  "revision": 1,
+  "title": "잠든 토끼에게 온 편지",
+  "summary": "잠든 토끼를 깨우지 않고 생일 편지를 전해요.",
+  "start": "start",
+  "word": {
+    "term": "살금살금",
+    "meaning": "다른 사람이 눈치채지 못하게 가만가만 걷는 모습이에요.",
+    "example": "여우는 잠든 토끼를 깨울까 봐 살금살금 걸었어요."
+  },
+  "scenes": {
+    "start": {
+      "speaker": "여우 우체부",
+      "caption": "내 가방에 생일 편지가 한 통 있어.\n토끼네 집까지 함께 가 줄래?",
+      "chapter": "편지를 들고 출발",
+      "pose": "fox",
+      "audio": "audio/start.mp3",
+      "next": "walk"
+    },
+    "walk": {
+      "speaker": "여우 우체부",
+      "caption": "저기, 창문에 불이 켜진 집이 보여.\n토끼 언니가 문 앞에 나와 있네!",
+      "chapter": "편지를 들고 출발",
+      "pose": "fox",
+      "audio": "audio/walk.mp3",
+      "next": "sister"
+    },
+    "sister": {
+      "speaker": "토끼 언니",
+      "caption": "쉿, 동생이 이제 겨우 잠들었어.\n오늘 하루 종일 생일 편지를 기다렸거든.",
+      "chapter": "토끼 언니의 부탁",
+      "pose": "pair",
+      "audio": "audio/sister.mp3",
+      "next": "wish"
+    },
+    "wish": {
+      "speaker": "토끼 언니",
+      "caption": "동생을 깨우고 싶지는 않아.\n그래도 눈을 뜨면 편지를 바로 봤으면 좋겠어.",
+      "chapter": "토끼 언니의 부탁",
+      "pose": "pair",
+      "audio": "audio/wish.mp3",
+      "next": "choice"
+    },
+    "choice": {
+      "speaker": "여우 우체부",
+      "caption": "동생을 깨우지 않고 편지를 전하려면\n어떻게 하면 좋을까?",
+      "chapter": "조용한 배달",
+      "pose": "pair",
+      "audio": "audio/choice.mp3",
+      "choices": [
+        {
+          "label": "문을 똑똑 두드려요",
+          "to": "knock"
+        },
+        {
+          "label": "문 밑으로 살며시 넣어요",
+          "to": "slip"
+        }
+      ]
+    },
+    "knock": {
+      "speaker": "토끼 언니",
+      "caption": "똑똑! 방 안에서 부스럭 소리가 나.\n동생이 깨지 않게, 더 조용한 방법을 찾아볼까?",
+      "chapter": "조용한 배달",
+      "pose": "pair",
+      "audio": "audio/knock.mp3",
+      "next": "choice",
+      "nextLabel": "다시 골라 볼래요"
+    },
+    "slip": {
+      "speaker": "여우 우체부",
+      "caption": "발끝으로 살금살금 다가가서…\n문 밑으로 편지를 쏙! 동생은 여전히 쌔근쌔근 자네.",
+      "chapter": "조용한 배달",
+      "pose": "pair",
+      "audio": "audio/slip.mp3",
+      "next": "awake"
+    },
+    "awake": {
+      "speaker": "동생 토끼",
+      "caption": "한숨 자고 일어났더니 문 앞에 내 편지가 있어!\n내 생일을 기억해 줬구나.",
+      "chapter": "동생의 답장",
+      "pose": "child",
+      "audio": "audio/awake.mp3",
+      "next": "reply"
+    },
+    "reply": {
+      "speaker": "동생 토끼",
+      "caption": "나도 여우 우체부에게 답장을 쓰고 싶어.\n내 마음을 담아 한마디 골라 줄래?",
+      "chapter": "동생의 답장",
+      "pose": "child",
+      "audio": "audio/reply.mp3",
+      "choices": [
+        {
+          "label": "편지 덕분에 행복했어!",
+          "to": "happy"
+        },
+        {
+          "label": "조용히 전해 줘서 고마워!",
+          "to": "thanks"
+        }
+      ]
+    },
+    "happy": {
+      "speaker": "동생 토끼",
+      "caption": "“편지 덕분에 행복했어!”\n봉투에 하트를 그려서 내 마음도 함께 보낼래.",
+      "chapter": "동생의 답장",
+      "pose": "child",
+      "audio": "audio/happy.mp3",
+      "next": "finish",
+      "nextLabel": "배달 마치기"
+    },
+    "thanks": {
+      "speaker": "동생 토끼",
+      "caption": "“조용히 전해 줘서 고마워!”\n우체부가 내 답장을 읽으면 활짝 웃겠지?",
+      "chapter": "동생의 답장",
+      "pose": "child",
+      "audio": "audio/thanks.mp3",
+      "next": "finish",
+      "nextLabel": "배달 마치기"
+    },
+    "finish": {
+      "speaker": "이야기꾼",
+      "caption": "생일 편지도, 고마운 마음도 잘 도착했어요.\n오늘의 배달 수첩에 달빛 우표를 붙여요!",
+      "chapter": "동생의 답장",
+      "pose": "child",
+      "audio": "audio/finish.mp3"
+    }
+  }
+}

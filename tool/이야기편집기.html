@@ -1,0 +1,77 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>달빛 우체국 · 이야기 편집기</title>
+<style>
+:root{font:16px/1.6 "Malgun Gothic",sans-serif;color:#253e33;background:#f9f5ea}*{box-sizing:border-box}body{margin:0}main{max-width:800px;padding:24px 18px 64px;margin:auto}
+h1,h2{font-family:serif;letter-spacing:-.05em;margin:0 0 10px}h1{font-size:2rem}header,section{background:#fffcf4;border:1px solid #d6d9c4;border-radius:15px;margin:16px 0;padding:18px}p{margin:6px 0}label{display:block;font-weight:700;margin:10px 0}input,textarea,select,button{font:inherit}input:not([type=file]),textarea,select{width:100%;border:1px solid #a2b0a2;background:white;border-radius:6px;padding:8px}textarea{resize:vertical;min-height:78px}input[type=file]{max-width:100%;font-size:.92rem}button,.open{border:1px solid #24594b;background:#24594b;color:white;border-radius:8px;padding:9px 15px;cursor:pointer;display:inline-block;font-weight:700}.minor,.open{background:#fff;color:#24594b}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}small{color:#526555}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #b78832}.branch{background:#eff2e4;padding:10px;border-radius:8px;margin:9px 0}audio{max-width:100%;height:36px}.error{color:#8b371e;white-space:pre-line}#open{display:none}@media(max-width:530px){.grid{display:block}}
+</style><main><h1>달빛 우체국 이야기 편집기</h1>
+<p>대사를 쓰고 장면마다 목소리를 첨부해 주세요. 완성 파일을 GitHub 저장소의 <b>content</b> 폴더에 올리면 됩니다.</p>
+<header><div class="actions"><button id="import" class="minor">이야기 파일 열기</button><input id="open" type="file" accept=".json,application/json"></div>
+<label>이야기 제목<input id="title" placeholder="예: 바람이 데려간 리본"></label><label>책장에 보일 한 줄 소개<input id="summary"></label>
+<div class="grid"><label>이야기 ID<input id="id"></label><label>판 번호<input id="revision" type="number" min="1" value="1"></label></div>
+<small>기존 이야기를 수정할 때는 ID를 유지하고 판 번호를 올려 주세요.</small>
+<details><summary>낱말 우표 추가</summary><label>낱말<input id="term"></label><label>쉬운 뜻<input id="meaning"></label><label>예문<input id="example"></label></details>
+</header><div id="scenes"></div><div class="actions"><button class="minor" id="add">장면 추가</button><button id="save">이야기 파일 저장</button></div><p class="error" id="status" role="status"></p></main>
+<script>
+const $=id=>document.getElementById(id);
+const make=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e};
+const sceneDefault=()=>({chapter:'',speaker:'여우 우체부',caption:'',pose:'pair',choices:[]});
+let entries=[['s1',sceneDefault()]], media={}, busy=0,start='s1';
+$('id').value='story-'+Date.now().toString(36);
+function field(root,title,value,set,tag='input',choices=null){
+  const lbl=make('label',title),e=make(tag);if(choices)for(const [v,t] of choices){const o=make('option',t);o.value=v;e.append(o)}
+  e.value=value??'';e.oninput=()=>set(e.value);lbl.append(e);root.append(lbl);return e;
+}
+function action(root,text,fn){const b=make('button',text);b.className='minor';b.onclick=fn;root.append(b)}
+function attachment(root,key,s,type){
+  const voice=type==='audio',lbl=make('label',voice?'대사 음성 (MP3 · M4A · WAV)':'장면 배경 (선택)');
+  const input=make('input');input.type='file';input.accept=voice?'.mp3,.m4a,.wav':'.png,.jpg,.jpeg,.webp';lbl.append(input);root.append(lbl);
+  const current=s[type];if(current){root.append(make('small','연결된 파일 · '+current));if(voice&&media[current]){const audio=make('audio');audio.controls=true;audio.preload='none';audio.src='data:audio/'+(current.endsWith('.mp3')?'mpeg':current.endsWith('.m4a')?'mp4':'wav')+';base64,'+media[current];root.append(make('br'),audio)}}
+  input.onchange=()=>{const file=input.files[0];if(!file)return;if(file.size>20*1024*1024){$('status').textContent='파일 하나는 20 MiB 이하로 줄여 주세요.';return}
+    const reader=new FileReader();busy++;reader.onload=()=>{const ext=file.name.split('.').pop().toLowerCase();s[type]=type+'-'+key+'.'+ext;media[s[type]]=String(reader.result).split(',')[1];draw()};reader.onerror=()=>{$('status').textContent='파일을 읽지 못했어요.'};reader.onloadend=()=>busy--;reader.readAsDataURL(file)};
+}
+function draw(){
+  const root=$('scenes');root.replaceChildren();const targets=entries.map(([key],i)=>[key,'장면 '+(i+1)]);
+  entries.forEach(([key,s],i)=>{
+    const card=make('section');root.append(card);card.append(make('h2','장면 '+(i+1)+(key===start?' · 시작':'')));
+    const group=make('div');group.className='grid';card.append(group);
+    field(group,'장면 제목',s.chapter,x=>s.chapter=x);field(group,'말하는 캐릭터',s.speaker,x=>s.speaker=x);
+    field(card,'자막',s.caption,x=>s.caption=x,'textarea');
+    field(card,'그림 속 캐릭터',s.pose||'fox',x=>s.pose=x,'select',[['fox','여우'],['pair','여우와 토끼 언니'],['child','여우와 동생 토끼'],['none','배경만']]);
+    attachment(card,key,s,'audio');attachment(card,key,s,'background');
+    const branch=make('div');branch.className='branch';card.append(branch);
+    if(!s.choices?.length)field(branch,'대사를 읽은 뒤',s.next||'',x=>s.next=x,'select',[['','이야기 끝'],...targets]);
+    for(const [n,c] of (s.choices||[]).entries()){
+      field(branch,'선택지 '+(n+1),c.label,x=>c.label=x);field(branch,'이 선택으로 갈 장면',c.to,x=>c.to=x,'select',targets);
+      action(branch,'이 선택지 삭제',()=>{s.choices.splice(n,1);draw()});
+    }
+    if((s.choices?.length||0)<6)action(branch,'선택지 추가',()=>{delete s.next;(s.choices??=[]).push({label:'',to:targets[(i+1)%targets.length][0]});draw()});
+    if(entries.length>1 && key!==start)action(card,'장면 삭제',()=>{if(entries.some(([k,p])=>k!==key&&(p.next===key||p.choices?.some(c=>c.to===key)))){$('status').textContent='이 장면으로 이어지는 연결을 먼저 변경해 주세요.';return}entries.splice(i,1);draw()});
+  });
+}
+$('add').onclick=()=>{let n=1;while(entries.some(([k])=>k==='s'+n))n++;const key='s'+n,last=entries.at(-1)[1];if(!last.next&&!last.choices?.length)last.next=key;entries.push([key,sceneDefault()]);draw();$('scenes').lastElementChild.scrollIntoView()};
+$('import').onclick=()=>$('open').click();
+$('open').onchange=async()=>{try{const j=JSON.parse(await $('open').files[0].text());if(j.format!==1||!j.scenes||!(j.start in j.scenes))throw Error('형식 1의 이야기 파일을 선택해 주세요.');
+  const items=Object.entries(j.scenes);for(const [k,s] of items){if(typeof s.caption!=='string'||!s.speaker)throw Error('대사와 캐릭터를 확인해 주세요.')}
+  for(const k of ['id','title','summary','revision'])$(k).value=j[k];for(const k of ['term','meaning','example'])$(k).value=j.word?.[k]||'';
+  media=j.media||{};entries=items;start=j.start;draw();$('status').textContent='이야기를 열었어요.'}catch(e){$('status').textContent=e.message}finally{$('open').value=''}};
+$('save').onclick=()=>{try{
+  if(busy)throw Error('첨부 파일을 읽는 중이에요. 잠시 뒤 저장해 주세요.');
+  const id=$('id').value.trim(),rev=Number($('revision').value);if(!/^[a-z0-9][a-z0-9_-]{0,63}$/.test(id)||!Number.isInteger(rev)||rev<1)throw Error('이야기 ID와 판 번호를 확인해 주세요.');
+  const book={format:1,id,revision:rev,title:$('title').value.trim(),summary:$('summary').value.trim(),start,scenes:{},media:{}};
+  if(!book.title||!book.summary)throw Error('제목과 한 줄 소개를 써 주세요.');
+  for(const [key,s] of entries){if(!s.speaker.trim()||!s.caption.trim()||!s.chapter.trim())throw Error(key+'의 제목, 캐릭터, 대사를 써 주세요.');
+    const c={...s};if(!c.choices?.length)delete c.choices;if(!c.next)delete c.next;if(c.choices?.some(x=>!x.label.trim()))throw Error('선택지 문장을 써 주세요.');
+    for(const f of ['audio','background'])if(c[f]&&media[c[f]])book.media[c[f]]=media[c[f]];book.scenes[key]=c;
+  }
+  const reachable=new Set([start]);for(const key of reachable){const s=book.scenes[key];if(!s)throw Error('연결할 장면이 없어요.');for(const target of (s.choices||[]).map(c=>c.to).concat(s.next?[s.next]:[]))reachable.add(target)}
+  if(reachable.size!==entries.length)throw Error('시작 장면에서 갈 수 없는 장면이 있어요. 연결을 확인해 주세요.');
+  const ends=new Set(entries.filter(([,s])=>!s.next&&!s.choices?.length).map(([k])=>k));
+  for(let pass=0;pass<entries.length;pass++)for(const [k,s] of entries)if(ends.has(s.next)||s.choices?.some(c=>ends.has(c.to)))ends.add(k);
+  if(ends.size!==entries.length)throw Error('모든 장면에서 마지막 장면으로 가는 길을 만들어 주세요.');
+  const vals=['term','meaning','example'].map(k=>$(k).value.trim());if(vals.some(Boolean)){if(!vals.every(Boolean))throw Error('낱말, 뜻, 예문을 모두 써 주세요.');book.word={term:vals[0],meaning:vals[1],example:vals[2]}}
+  const blob=new Blob([JSON.stringify(book)],{type:'application/json'});if(blob.size>32*1024*1024)throw Error('한 편은 32 MiB 이하여야 해요. 음성이나 그림을 줄여 주세요.');
+  const url=URL.createObjectURL(blob),a=make('a');a.href=url;a.download=id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),30000);
+  $('status').textContent='저장했어요. 새 이야기라면 저장소의 content 폴더에 이 파일을 올려 주세요.';
+}catch(e){$('status').textContent=e.message}};
+draw();
+</script></html>

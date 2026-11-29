@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "ribbon",
+  "revision": 1,
+  "title": "바람이 데려간 리본",
+  "summary": "풀잎이 알려 주는 단서를 따라 리본을 찾아요.",
+  "start": "wind",
+  "word": {"term":"나풀나풀","meaning":"얇고 가벼운 것이 바람에 부드럽게 날리는 모습이에요.","example":"빨간 리본이 나뭇가지에서 나풀나풀 춤을 춰요."},
+  "scenes": {
+    "wind": {"chapter":"사라진 리본","speaker":"토끼 언니","pose":"pair","caption":"앗, 선물 상자에 묶어 둔 빨간 리본이 사라졌어! 바람이 세게 불더니 어디로 갔지?","audio":"audio/wind.mp3","next":"clue"},
+    "clue": {"chapter":"풀잎의 단서","speaker":"여우 우체부","pose":"pair","caption":"풀잎이 모두 우체통 쪽으로 누워 있어. 리본도 바람을 타고 갔다면 어디를 찾아볼까?","audio":"audio/clue.mp3","choices":[{"label":"우체통 쪽을 살펴봐요","to":"found"},{"label":"상자 속을 살펴봐요","to":"box"}]},
+    "box": {"chapter":"다시 찾아보기","speaker":"토끼 언니","pose":"pair","caption":"상자 안에는 도토리만 있네. 아까 풀잎이 어느 쪽으로 누웠는지 다시 생각해 볼까?","audio":"audio/box.mp3","next":"clue"},
+    "found": {"chapter":"리본을 찾았어요","speaker":"여우 우체부","pose":"pair","caption":"찾았다! 우체통 옆 나뭇가지에 빨간 리본이 나풀나풀 춤추고 있어.","audio":"audio/found.mp3","next":"end"},
+    "end": {"chapter":"다시 묶은 선물","speaker":"토끼 언니","pose":"pair","caption":"고마워! 이번에는 리본을 두 번 묶을래. 바람이 불어도 끄떡없겠지?","audio":"audio/end.mp3"}
+  }
+}
