@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "id": "firefly-06",
+  "revision": 1,
+  "title": "6화. 딸기 책갈피가 모자라!",
+  "summary": "반딧불 책방 · 수요와 공급, 매입",
+  "start": "s1",
+  "scenes": {
+    "s1": {
+      "speaker": "우사기",
+      "caption": "딸기 책갈피를 하나씩 사겠다는 친구가 다섯이야. 그런데 팔 수 있는 건 두 개뿐이네!",
+      "chapter": "딸기 책갈피가 모자라!",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "하츄핑",
+      "caption": "친구들이 사려고 하는 게 수요, 우리가 팔려고 내놓는 게 공급이야.",
+      "chapter": "딸기 책갈피가 모자라!",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "우사기",
+      "caption": "다섯 개를 사고 싶어 하는데 두 개만 내놨으니, 지금은 수요가 공급보다 많구나.",
+      "chapter": "딸기 책갈피가 모자라!",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "하츄핑",
+      "caption": "그러므로 딸기 책갈피를 세 개 더 만들자!",
+      "chapter": "딸기 책갈피가 모자라!",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "잠깐!",
+      "caption": "하츄핑은 왜 딱 세 개를 더 만들자고 했을까? ‘그러므로’ 앞에서 단서를 찾아봐.",
+      "chapter": "딸기 책갈피가 모자라!",
+      "background": "both.webp",
+      "pose": "none",
+      "audio": "audio/5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "우사기",
+      "caption": "별 책갈피는 네 개나 남았어. 반면에 딸기 책갈피는 모자라네.",
+      "chapter": "딸기 책갈피가 모자라!",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "하츄핑",
+      "caption": "그럼 오늘은 딸기부터 만들자. 무엇이 필요해?",
+      "chapter": "딸기 책갈피가 모자라!",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "우사기",
+      "caption": "빨간 종이! 내가 문구점에서 사 올게.",
+      "chapter": "딸기 책갈피가 모자라!",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/8.mp3",
+      "next": "s9"
+    },
+    "s9": {
+      "speaker": "하츄핑",
+      "caption": "다녀오면 장부에 “빨간 종이 매입”이라고 적자. 우리 책방이 돈을 주고 사들였다는 뜻이야.",
+      "chapter": "딸기 책갈피가 모자라!",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/9.mp3"
+    }
+  }
+}

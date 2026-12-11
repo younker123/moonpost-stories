@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "id": "firefly-01",
+  "revision": 1,
+  "title": "1화. 금요일까지 기다려?",
+  "summary": "반딧불 책방 · 금일과 익일",
+  "start": "s1",
+  "scenes": {
+    "s1": {
+      "speaker": "우사기",
+      "caption": "하츄핑아, 책방에서 쪽지가 왔어!",
+      "chapter": "금요일까지 기다려?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "하츄핑",
+      "caption": "“금일 신청하면 익일에 책수레를 보내 드립니다.”",
+      "chapter": "금요일까지 기다려?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "우사기",
+      "caption": "금일? 오늘은 월요일인데. 금요일에 다시 올까?",
+      "chapter": "금요일까지 기다려?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "하츄핑",
+      "caption": "오늘 신청해도 돼. ‘금일’은 오늘이라는 뜻이야.",
+      "chapter": "금요일까지 기다려?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "우사기",
+      "caption": "잘됐다! 여기 내 발도장, 꾹! 그런데 수레는 언제 와?",
+      "chapter": "금요일까지 기다려?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "하츄핑",
+      "caption": "‘익일’에 온대. 신청한 날의 바로 다음 날이야.",
+      "chapter": "금요일까지 기다려?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "잠깐!",
+      "caption": "우사기가 월요일에 신청했어. 책수레는 무슨 요일에 올까?",
+      "chapter": "금요일까지 기다려?",
+      "background": "both.webp",
+      "pose": "none",
+      "audio": "audio/7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "우사기",
+      "caption": "화요일! 수레가 오면 내가 책을 실을게.",
+      "chapter": "금요일까지 기다려?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/8.mp3"
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "id": "firefly-07",
+  "revision": 1,
+  "title": "7화. 책수레는 누가 밀지?",
+  "summary": "반딧불 책방 · 조항과 상환, 전자와 후자",
+  "start": "s1",
+  "scenes": {
+    "s1": {
+      "speaker": "하츄핑",
+      "caption": "책방을 열 때 빌린 도토리 동전 다섯 닢, 기억나?",
+      "chapter": "책수레는 누가 밀지?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "우사기",
+      "caption": "응! 책갈피를 팔아서 이제 갚을 수 있어.",
+      "chapter": "책수레는 누가 밀지?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "하츄핑",
+      "caption": "약속 종이도 챙기자. 조항이 두 개 있어. 약속을 하나씩 나누어 적은 거야.",
+      "chapter": "책수레는 누가 밀지?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "우사기",
+      "caption": "“첫째, 금요일에 책수레를 돌려준다.”",
+      "chapter": "책수레는 누가 밀지?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "하츄핑",
+      "caption": "“둘째, 금요일에 빌린 동전 다섯 닢을 상환한다.”",
+      "chapter": "책수레는 누가 밀지?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "우사기",
+      "caption": "상환한다는 건 빌린 걸 갚는다는 뜻이지? 하나, 둘, 셋, 넷, 다섯!",
+      "chapter": "책수레는 누가 밀지?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "하츄핑",
+      "caption": "두 조항 중 전자는 내가, 후자는 우사기가 맡자.",
+      "chapter": "책수레는 누가 밀지?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "우사기",
+      "caption": "전자는 먼저 말한 것, 후자는 나중에 말한 것…….",
+      "chapter": "책수레는 누가 밀지?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/8.mp3",
+      "next": "s9"
+    },
+    "s9": {
+      "speaker": "잠깐!",
+      "caption": "누가 책수레를 밀고, 누가 동전 주머니를 들고 갈까?",
+      "chapter": "책수레는 누가 밀지?",
+      "background": "both.webp",
+      "pose": "none",
+      "audio": "audio/9.mp3",
+      "next": "s10"
+    },
+    "s10": {
+      "speaker": "우사기",
+      "caption": "하츄핑은 첫째 조항이니까 책수레! 나는 둘째 조항이니까 동전!",
+      "chapter": "책수레는 누가 밀지?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/10.mp3",
+      "next": "s11"
+    },
+    "s11": {
+      "speaker": "하츄핑",
+      "caption": "맞아. 그런데 우사기야, 네 주머니에서 딸랑 소리가 여섯 번 났어.",
+      "chapter": "책수레는 누가 밀지?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/11.mp3",
+      "next": "s12"
+    },
+    "s12": {
+      "speaker": "우사기",
+      "caption": "마지막 딸랑은 내 자전거 종이야. 잘 들어 봐. 딸랑!",
+      "chapter": "책수레는 누가 밀지?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/12.mp3"
+    }
+  }
+}

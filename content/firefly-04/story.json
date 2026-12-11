@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "id": "firefly-04",
+  "revision": 1,
+  "title": "4화. 심심해서 하는 사과야?",
+  "summary": "반딧불 책방 · 고지식과 심심한 사과",
+  "start": "s1",
+  "scenes": {
+    "s1": {
+      "speaker": "우사기",
+      "caption": "회관 문에 “우산은 우산꽂이에 넣으세요”라고 쓰여 있네. 하츄핑 양산도 쏙!",
+      "chapter": "심심해서 하는 사과야?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "하츄핑",
+      "caption": "앗, 그건 종이로 만든 양산이야! 젖은 우산 옆에 넣으면……",
+      "chapter": "심심해서 하는 사과야?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "우사기",
+      "caption": "어쩌지? 네가 그린 딸기가 번졌어.",
+      "chapter": "심심해서 하는 사과야?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "하츄핑",
+      "caption": "우사기야, 이럴 땐 조금 고지식해.",
+      "chapter": "심심해서 하는 사과야?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "우사기",
+      "caption": "고지식? 내가 아는 게 많다는 말이야?",
+      "chapter": "심심해서 하는 사과야?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "하츄핑",
+      "caption": "글에 적힌 대로만 하려 한다는 말이야. 내 양산은 종이니까 마른 곳에 놓아도 됐잖아.",
+      "chapter": "심심해서 하는 사과야?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "우사기",
+      "caption": "네가 아끼는 그림인데 내가 망쳤어. 하츄핑에게 심심한 사과를 전합니다.",
+      "chapter": "심심해서 하는 사과야?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "하츄핑",
+      "caption": "심심한 사과? 지루해서 사과하는 거야?",
+      "chapter": "심심해서 하는 사과야?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/8.mp3",
+      "next": "s9"
+    },
+    "s9": {
+      "speaker": "우사기",
+      "caption": "여기서 ‘심심한’은 마음이 아주 깊다는 뜻이야. 정말 미안해. 내가 다시 그려 줘도 될까?",
+      "chapter": "심심해서 하는 사과야?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/9.mp3",
+      "next": "s10"
+    },
+    "s10": {
+      "speaker": "하츄핑",
+      "caption": "응. 저 빨간 점은 남겨 줘. 초록 꼭지만 그리면 아기 딸기가 되겠다!",
+      "chapter": "심심해서 하는 사과야?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/10.mp3",
+      "next": "s11"
+    },
+    "s11": {
+      "speaker": "잠깐!",
+      "caption": "우사기의 어떤 말에서 정말 미안해하는 마음이 느껴졌어?",
+      "chapter": "심심해서 하는 사과야?",
+      "background": "both.webp",
+      "pose": "none",
+      "audio": "audio/11.mp3"
+    }
+  }
+}

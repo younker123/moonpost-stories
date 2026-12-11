@@ -1,0 +1,99 @@
+{
+  "format": 1,
+  "id": "firefly-03",
+  "revision": 1,
+  "title": "3화. 우천시는 어디야?",
+  "summary": "반딧불 책방 · 우천 시와 가로등",
+  "start": "s1",
+  "scenes": {
+    "s1": {
+      "speaker": "우사기",
+      "caption": "안내판을 봐. “우천 시 책방을 도토리 회관으로 옮깁니다.”",
+      "chapter": "우천시는 어디야?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "하츄핑",
+      "caption": "우천시? 우천시라는 도시가 어디 있지? 지도를 가져올까?",
+      "chapter": "우천시는 어디야?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "우사기",
+      "caption": "여기 우산 그림이 있어. ‘우천 시’는 비가 올 때라는 뜻이야.",
+      "chapter": "우천시는 어디야?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "하츄핑",
+      "caption": "어? 내 코에 빗방울이 톡 떨어졌어!",
+      "chapter": "우천시는 어디야?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "잠깐!",
+      "caption": "이제 둘은 책수레를 어디로 밀고 가야 할까?",
+      "chapter": "우천시는 어디야?",
+      "background": "both.webp",
+      "pose": "none",
+      "audio": "audio/5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "하츄핑",
+      "caption": "도토리 회관으로! 그런데 갈림길에선 어느 쪽으로 가지?",
+      "chapter": "우천시는 어디야?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "우사기",
+      "caption": "반딧불 모양 가로등이 있는 길로 가래.",
+      "chapter": "우천시는 어디야?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "하츄핑",
+      "caption": "저 등은 세로로 꼿꼿이 서 있는데도 가로등이야?",
+      "chapter": "우천시는 어디야?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/8.mp3",
+      "next": "s9"
+    },
+    "s9": {
+      "speaker": "우사기",
+      "caption": "응. 여기서 ‘가로’는 길을 뜻해. 길가에 세워 길을 밝히는 등이야.",
+      "chapter": "우천시는 어디야?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/9.mp3",
+      "next": "s10"
+    },
+    "s10": {
+      "speaker": "하츄핑",
+      "caption": "불이 켜지니까 보인다! 우사기야, 한 발만 멈춰. 바로 앞에 웅덩이야!",
+      "chapter": "우천시는 어디야?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/10.mp3"
+    }
+  }
+}

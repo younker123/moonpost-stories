@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "id": "firefly-02",
+  "revision": 1,
+  "title": "2화. 별 하나가 남았어!",
+  "summary": "반딧불 책방 · 사흘과 나흘",
+  "start": "s1",
+  "scenes": {
+    "s1": {
+      "speaker": "하츄핑",
+      "caption": "책방은 화요일부터 금요일까지 열자.",
+      "chapter": "별 하나가 남았어!",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "우사기",
+      "caption": "좋아! 간판에 “사흘 동안 열어요”라고 쓸게.",
+      "chapter": "별 하나가 남았어!",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "하츄핑",
+      "caption": "우리, 책방을 여는 날마다 달력에 별을 하나씩 붙여 볼까?",
+      "chapter": "별 하나가 남았어!",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "우사기",
+      "caption": "화요일 하나, 수요일 둘, 목요일 셋. 어? 금요일엔 아직 별이 없네!",
+      "chapter": "별 하나가 남았어!",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "하츄핑",
+      "caption": "응. 화요일부터 목요일까지가 사흘이야.",
+      "chapter": "별 하나가 남았어!",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "잠깐!",
+      "caption": "금요일에도 별을 붙이면 책방을 모두 며칠 동안 열까?",
+      "chapter": "별 하나가 남았어!",
+      "background": "both.webp",
+      "pose": "none",
+      "audio": "audio/6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "우사기",
+      "caption": "나흘! 간판에 “나흘 동안 열어요”라고 써야겠다.",
+      "chapter": "별 하나가 남았어!",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "하츄핑",
+      "caption": "금요일 별은 내가 붙일래. 반짝!",
+      "chapter": "별 하나가 남았어!",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/8.mp3"
+    }
+  }
+}

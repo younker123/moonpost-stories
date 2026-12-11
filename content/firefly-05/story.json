@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "id": "firefly-05",
+  "revision": 1,
+  "title": "5화. 수박을 핥아야 푸는 퀴즈?",
+  "summary": "반딧불 책방 · 수박 겉핥기와 이지적",
+  "start": "s1",
+  "scenes": {
+    "s1": {
+      "speaker": "하츄핑",
+      "caption": "책방 첫 퀴즈야! “토끼는 왜 결승선 바로 앞에서 멈췄을까요?”",
+      "chapter": "수박을 핥아야 푸는 퀴즈?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "우사기",
+      "caption": "표지에서 토끼가 하품하네. 답은 ‘졸려서’!",
+      "chapter": "수박을 핥아야 푸는 퀴즈?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "하츄핑",
+      "caption": "마지막 장도 펼쳐 봐. 토끼가 귀를 쫑긋 세웠어. 누구 쪽으로 돌렸지?",
+      "chapter": "수박을 핥아야 푸는 퀴즈?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "우사기",
+      "caption": "뒤쪽이야. 아! 넘어진 거북이가 “도와줘!” 하고 있어. 그래서 멈췄구나.",
+      "chapter": "수박을 핥아야 푸는 퀴즈?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "하츄핑",
+      "caption": "표지만 보고 답했을 때는 수박 겉핥기였네.",
+      "chapter": "수박을 핥아야 푸는 퀴즈?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "우사기",
+      "caption": "수박? 나 오늘 수박 한 입도 못 먹었는데?",
+      "chapter": "수박을 핥아야 푸는 퀴즈?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "하츄핑",
+      "caption": "수박 껍질만 핥으면 속이 얼마나 단지 모르잖아. 책도 겉만 보고 속내용은 몰랐다는 말이야.",
+      "chapter": "수박을 핥아야 푸는 퀴즈?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "우사기",
+      "caption": "하츄핑, 단서를 하나씩 살피는 모습이 참 이지적이야.",
+      "chapter": "수박을 핥아야 푸는 퀴즈?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/8.mp3",
+      "next": "s9"
+    },
+    "s9": {
+      "speaker": "하츄핑",
+      "caption": "이지? 영어로 ‘쉽다’는 easy? 내가 만만해 보여?",
+      "chapter": "수박을 핥아야 푸는 퀴즈?",
+      "background": "heart.webp",
+      "pose": "none",
+      "audio": "audio/9.mp3",
+      "next": "s10"
+    },
+    "s10": {
+      "speaker": "우사기",
+      "caption": "‘이지적’은 차근차근 생각하고 지혜롭게 판단한다는 말이야. 난 하품만 봤는데 넌 토끼 귀까지 봤잖아!",
+      "chapter": "수박을 핥아야 푸는 퀴즈?",
+      "background": "usagi.webp",
+      "pose": "none",
+      "audio": "audio/10.mp3",
+      "next": "s11"
+    },
+    "s11": {
+      "speaker": "잠깐!",
+      "caption": "토끼가 졸려서 멈춘 줄 알았던 우사기는 어떤 단서를 보고 생각을 바꿨을까?",
+      "chapter": "수박을 핥아야 푸는 퀴즈?",
+      "background": "both.webp",
+      "pose": "none",
+      "audio": "audio/11.mp3"
+    }
+  }
+}
