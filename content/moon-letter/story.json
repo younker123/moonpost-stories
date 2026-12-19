@@ -1,7 +1,7 @@
 {
   "format": 1,
   "id": "moon-letter",
-  "revision": 1,
+  "revision": 2,
   "title": "잠든 토끼에게 온 편지",
   "summary": "잠든 토끼를 깨우지 않고 생일 편지를 전해요.",
   "start": "start",
@@ -127,5 +127,6 @@
       "pose": "child",
       "audio": "audio/finish.mp3"
     }
-  }
+  },
+  "movieRevision": 3
 }
