@@ -1,4 +1,8 @@
-# 달빛 우체국 이야기 저장소
+# 문해력상승 이야기 저장소
+
+**2.2.0 이상**의 새 이야기 추가, 표지 교체, 섹션 구성, 순서 변경 방법은 [원격 책장 관리](SHELF.md)를 참고하세요. 이 책장은 이미 배포되어 있습니다. [책장 설정](content/shelf/index.json)과 [이야기 폴더](content)를 수정하면 자동으로 게시됩니다.
+
+## 기존 편집기와 별도 저장소를 사용하는 경우
 
 
 GitHub Free의 공개 저장소에서 GitHub Pages를 사용할 수 있습니다. 공개 저장소의 대본·그림·음성은 누구나 열 수 있습니다. 아이 이름이나 녹음이 들어간 자료는 공개 범위를 먼저 결정해 주세요. 앱에는 GitHub 비밀번호나 토큰을 넣지 않습니다. [GitHub Pages 안내](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)

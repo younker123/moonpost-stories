@@ -1,0 +1,41 @@
+{
+  "title": "문해력상승",
+  "logo": "hachuping.png",
+  "hidden": [],
+  "sections": [
+    {
+      "id": "shop",
+      "label": "반딧불 책방",
+      "icon": "book",
+      "color": "#6543BA",
+      "layout": "moon",
+      "eyebrow": "우사기와 하츄핑의",
+      "title": "반딧불 책방",
+      "banner": "stamp0.png",
+      "heading": "3D 이야기 모음",
+      "prefix": "firefly-",
+      "books": ["firefly-01", "firefly-02", "firefly-03", "firefly-04", "firefly-05", "firefly-06", "firefly-07"]
+    },
+    {
+      "id": "forest",
+      "label": "숲속 우체부",
+      "icon": "mail",
+      "color": "#AE386D",
+      "layout": "feature",
+      "title": "내가 고르는 3D 이야기",
+      "books": ["moon-letter", "ribbon"]
+    },
+    {
+      "id": "cases",
+      "label": "사건 파일",
+      "icon": "search",
+      "color": "#29547F",
+      "layout": "wide",
+      "eyebrow": "액션판   ·   초등 6학년",
+      "title": "짱구와 피카츄의 논리 탐정단",
+      "description": "단서를 찾고 망곰이와 함께 사건을 풀어 봐!",
+      "prefix": "case-",
+      "books": ["case-01", "case-02", "case-03", "case-04", "case-05", "case-06", "case-07"]
+    }
+  ]
+}
