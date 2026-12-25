@@ -1,0 +1,236 @@
+{
+  "format": 1,
+  "id": "case-06",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "6화. 내 기억을 훔쳐 간 AI",
+  "summary": "AI 연구실 · 기억 · 객관적 · 주관적 · 편견 · 신뢰성",
+  "start": "s1",
+  "word": {
+    "term": "편견",
+    "meaning": "충분히 알아보지 않고 한쪽으로 치우쳐 생각하는 거야.",
+    "example": "장난꾸러기라는 이유로 늘 거짓말을 할 거라고 믿으면 편견이 생겨."
+  },
+  "terms": [
+    "기억",
+    "객관적",
+    "주관적",
+    "편견",
+    "신뢰성"
+  ],
+  "scenes": {
+    "s1": {
+      "chapter": "AI 연구실",
+      "speaker": "망곰이",
+      "caption": "짱구야! 넌 어제 나한테 그 말을 해 놓고 기억이 안 나?",
+      "audio": "audio/s1.mp3",
+      "pose": "none",
+      "next": "s2"
+    },
+    "s2": {
+      "chapter": "AI 연구실",
+      "speaker": "짱구",
+      "caption": "무슨 말? 나 어제 너한테 고백이라도 했어?",
+      "audio": "audio/s2.mp3",
+      "pose": "none",
+      "next": "s3"
+    },
+    "s3": {
+      "chapter": "AI 연구실",
+      "speaker": "망곰이",
+      "caption": "인공지능이 우리 대화를 이렇게 요약했어.",
+      "audio": "audio/s3.mp3",
+      "pose": "none",
+      "next": "s4"
+    },
+    "s4": {
+      "chapter": "AI 연구실",
+      "speaker": "망곰이",
+      "caption": "짱구는 망곰이와 한 팀이 되기 싫다고 말했다.",
+      "audio": "audio/s4.mp3",
+      "pose": "none",
+      "next": "s5"
+    },
+    "s5": {
+      "chapter": "AI 연구실",
+      "speaker": "짱구",
+      "caption": "뭐? 내가 제일 먼저 너랑 하겠다고 손들었는데!",
+      "audio": "audio/s5.mp3",
+      "pose": "none",
+      "next": "s6"
+    },
+    "s6": {
+      "chapter": "AI 연구실",
+      "speaker": "피카츄",
+      "caption": "둘 다 잠깐. 기억 대결로는 답이 안 나와.",
+      "audio": "audio/s6.mp3",
+      "pose": "none",
+      "next": "s7"
+    },
+    "s7": {
+      "chapter": "AI 연구실",
+      "speaker": "망곰이",
+      "caption": "평소에도 짱구는 장난이 심하잖아. 난 저 말이 맞는 것 같아.",
+      "audio": "audio/s7.mp3",
+      "pose": "none",
+      "next": "s8"
+    },
+    "s8": {
+      "chapter": "AI 연구실",
+      "speaker": "피카츄",
+      "caption": "평소 인상만으로 이번 일도 그랬을 거라고 믿으면 편견이 될 수 있어.",
+      "audio": "audio/s8.mp3",
+      "pose": "none",
+      "next": "s9"
+    },
+    "s9": {
+      "chapter": "AI 연구실",
+      "speaker": "짱구",
+      "caption": "나도 어제 망곰이가 눈을 흘겼다고 생각했거든.",
+      "audio": "audio/s9.mp3",
+      "pose": "none",
+      "next": "s10"
+    },
+    "s10": {
+      "chapter": "AI 연구실",
+      "speaker": "망곰이",
+      "caption": "눈에 속눈썹이 들어갔어. 아직도 따가워!",
+      "audio": "audio/s10.mp3",
+      "pose": "none",
+      "next": "s11"
+    },
+    "s11": {
+      "chapter": "AI 연구실",
+      "speaker": "피카츄",
+      "caption": "눈을 비빈 건 영상으로 확인할 수 있는 객관적 사실이야.",
+      "audio": "audio/s11.mp3",
+      "pose": "none",
+      "next": "s12"
+    },
+    "s12": {
+      "chapter": "AI 연구실",
+      "speaker": "짱구",
+      "caption": "나한테 화가 났다는 건 내 주관적인 느낌이었네?",
+      "audio": "audio/s12.mp3",
+      "pose": "none",
+      "next": "s13"
+    },
+    "s13": {
+      "chapter": "AI 연구실",
+      "speaker": "피카츄",
+      "caption": "이제 요약문의 신뢰성을 따져 보자. 원래 녹음부터 들어 볼래?",
+      "audio": "audio/s13.mp3",
+      "pose": "none",
+      "next": "s14"
+    },
+    "s14": {
+      "chapter": "AI 연구실",
+      "speaker": "짱구",
+      "caption": "난 망곰이랑 한 팀이 되기 싫다는 말에 절대 동의할 수 없어!",
+      "audio": "audio/s14.mp3",
+      "pose": "none",
+      "next": "s15"
+    },
+    "s15": {
+      "chapter": "AI 연구실",
+      "speaker": "망곰이",
+      "caption": "잠깐, 마지막 부분을 다시 들려줘!",
+      "audio": "audio/s15.mp3",
+      "pose": "none",
+      "next": "s16"
+    },
+    "s16": {
+      "chapter": "AI 연구실",
+      "speaker": "짱구",
+      "caption": "그 말에 절대 동의할 수 없어!",
+      "audio": "audio/s16.mp3",
+      "pose": "none",
+      "next": "s17"
+    },
+    "s17": {
+      "chapter": "AI 연구실",
+      "speaker": "피카츄",
+      "caption": "원문과 요약문을 비교해 봐. 어떤 부분이 사라졌지?",
+      "audio": "audio/s17.mp3",
+      "pose": "none",
+      "next": "s18"
+    },
+    "s18": {
+      "chapter": "AI 연구실",
+      "speaker": "잠깐!",
+      "caption": "원문과 요약문을 비교해 봐. 어떤 부분이 사라졌지?",
+      "audio": "audio/s18.mp3",
+      "pose": "none",
+      "hint": "원문의 마지막 말인 ‘동의할 수 없어’를 살펴봐.",
+      "choices": [
+        {
+          "label": "그 말에 반대한다는 짱구의 입장",
+          "to": "s19"
+        },
+        {
+          "label": "같이 할 친구의 이름",
+          "to": "s18"
+        },
+        {
+          "label": "한 팀을 만든다는 이야기",
+          "to": "s18"
+        }
+      ]
+    },
+    "s19": {
+      "chapter": "AI 연구실",
+      "speaker": "망곰이",
+      "caption": "싫다는 의견에 반대했는데, 네가 싫다고 한 걸로 뒤집혔어.",
+      "audio": "audio/s19.mp3",
+      "pose": "none",
+      "next": "s20"
+    },
+    "s20": {
+      "chapter": "AI 연구실",
+      "speaker": "피카츄",
+      "caption": "말은 매끄러워도 뜻이 바뀔 수 있어. 원본이랑 비교해야지.",
+      "audio": "audio/s20.mp3",
+      "pose": "none",
+      "next": "s21"
+    },
+    "s21": {
+      "chapter": "AI 연구실",
+      "speaker": "망곰이",
+      "caption": "확인도 안 하고 화내서 미안해. 우리 한 팀 할래?",
+      "audio": "audio/s21.mp3",
+      "pose": "none",
+      "next": "s22"
+    },
+    "s22": {
+      "chapter": "AI 연구실",
+      "speaker": "짱구",
+      "caption": "당연하지! 단, 이번엔 내가 팀 이름을 정할래!",
+      "audio": "audio/s22.mp3",
+      "pose": "none",
+      "next": "s23"
+    },
+    "s23": {
+      "chapter": "AI 연구실",
+      "speaker": "피카츄",
+      "caption": "인공지능이 추천한 이름도 있는데 볼래?",
+      "audio": "audio/s23.mp3",
+      "pose": "none",
+      "next": "s24"
+    },
+    "s24": {
+      "chapter": "AI 연구실",
+      "speaker": "망곰이",
+      "caption": "절대로 한 팀이 되기 싫은 세 친구.",
+      "audio": "audio/s24.mp3",
+      "pose": "none",
+      "next": "s25"
+    },
+    "s25": {
+      "chapter": "AI 연구실",
+      "speaker": "짱구",
+      "caption": "얘, 아직도 내 말을 끝까지 안 듣네!",
+      "audio": "audio/s25.mp3",
+      "pose": "none"
+    }
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "format": 1,
+  "id": "case-07",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "7화. 단 한 명만 거짓말을 하고 있다",
+  "summary": "시계탑 탈출방 · 조건 · 명제 · 참 · 거짓 · 모순 · 연역",
+  "start": "s1",
+  "word": {
+    "term": "연역",
+    "meaning": "주어진 조건이 모두 맞다면 반드시 따라오는 결론을 이끌어 내는 방법이야.",
+    "example": "모든 열쇠가 금색이고 이것도 열쇠라면, 이것은 금색이야."
+  },
+  "terms": [
+    "조건",
+    "명제",
+    "참",
+    "거짓",
+    "모순",
+    "연역"
+  ],
+  "scenes": {
+    "s1": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "망곰이",
+      "caption": "카운트다운 시작! 틀린 상자를 열면 얼굴에 생크림이 터집니다!",
+      "audio": "audio/s1.mp3",
+      "pose": "none",
+      "next": "s2"
+    },
+    "s2": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "짱구",
+      "caption": "생크림? 그냥 세 개 다 열면 안 돼?",
+      "audio": "audio/s2.mp3",
+      "pose": "none",
+      "next": "s3"
+    },
+    "s3": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "피카츄",
+      "caption": "안 돼! 단 하나에만 탈출 열쇠가 들어 있어.",
+      "audio": "audio/s3.mp3",
+      "pose": "none",
+      "next": "s4"
+    },
+    "s4": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "망곰이",
+      "caption": "빨강, 파랑, 노랑. 셋 중 하나에 열쇠가 있어.",
+      "audio": "audio/s4.mp3",
+      "pose": "none",
+      "next": "s5"
+    },
+    "s5": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "피카츄",
+      "caption": "우리가 카드에 적힌 문장을 하나씩 읽을게. 딱 한 문장만 거짓이야.",
+      "audio": "audio/s5.mp3",
+      "pose": "none",
+      "next": "s6"
+    },
+    "s6": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "짱구",
+      "caption": "첫 번째! 열쇠는 빨간 상자에 있다.",
+      "audio": "audio/s6.mp3",
+      "pose": "none",
+      "next": "s7"
+    },
+    "s7": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "피카츄",
+      "caption": "두 번째! 열쇠는 파란 상자에 없다.",
+      "audio": "audio/s7.mp3",
+      "pose": "none",
+      "next": "s8"
+    },
+    "s8": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "망곰이",
+      "caption": "세 번째! 열쇠는 빨간 상자에 없다.",
+      "audio": "audio/s8.mp3",
+      "pose": "none",
+      "next": "s9"
+    },
+    "s9": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "짱구",
+      "caption": "야! 나랑 망곰이 말은 정반대잖아!",
+      "audio": "audio/s9.mp3",
+      "pose": "none",
+      "next": "s10"
+    },
+    "s10": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "피카츄",
+      "caption": "맞아. 이렇게 참과 거짓을 따질 수 있는 문장을 명제라고 해.",
+      "audio": "audio/s10.mp3",
+      "pose": "none",
+      "next": "s11"
+    },
+    "s11": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "망곰이",
+      "caption": "남은 시간은 30초! 누구 말이 거짓일까?",
+      "audio": "audio/s11.mp3",
+      "pose": "none",
+      "next": "s12"
+    },
+    "s12": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "짱구",
+      "caption": "잠깐, 그 조건만으로 열쇠가 든 상자를 딱 하나 고를 수 있을까?",
+      "audio": "audio/s12.mp3",
+      "pose": "none",
+      "next": "s13"
+    },
+    "s13": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "잠깐!",
+      "caption": "잠깐, 그 조건만으로 열쇠가 든 상자를 딱 하나 고를 수 있을까?",
+      "audio": "audio/s13.mp3",
+      "pose": "none",
+      "hint": "첫 번째와 세 번째 문장은 항상 반대야. 파랑만 빼면 한 가지가 남을까?",
+      "choices": [
+        {
+          "label": "빨강이 확실하다",
+          "to": "s13"
+        },
+        {
+          "label": "노랑이 확실하다",
+          "to": "s13"
+        },
+        {
+          "label": "아직 빨강과 노랑이 모두 가능하다",
+          "to": "s14"
+        }
+      ]
+    },
+    "s14": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "피카츄",
+      "caption": "첫 번째와 세 번째는 서로 모순이야. 둘 중 하나는 반드시 거짓이지.",
+      "audio": "audio/s14.mp3",
+      "pose": "none",
+      "next": "s15"
+    },
+    "s15": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "망곰이",
+      "caption": "거짓은 딱 하나니까, 두 번째는 무조건 참이네!",
+      "audio": "audio/s15.mp3",
+      "pose": "none",
+      "next": "s16"
+    },
+    "s16": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "짱구",
+      "caption": "그럼 파란 상자엔 열쇠가 없어. 근데 빨강이랑 노랑은?",
+      "audio": "audio/s16.mp3",
+      "pose": "none",
+      "next": "s17"
+    },
+    "s17": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "피카츄",
+      "caption": "빨강에 있으면 세 번째만 거짓. 노랑에 있으면 첫 번째만 거짓이야.",
+      "audio": "audio/s17.mp3",
+      "pose": "none",
+      "next": "s18"
+    },
+    "s18": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "짱구",
+      "caption": "이거 만든 사람 나와! 답이 두 개잖아!",
+      "audio": "audio/s18.mp3",
+      "pose": "none",
+      "next": "s19"
+    },
+    "s19": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "망곰이",
+      "caption": "어? 카드 뒷면에 마지막 조건이 하나 더 있어!",
+      "audio": "audio/s19.mp3",
+      "pose": "none",
+      "next": "s20"
+    },
+    "s20": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "망곰이",
+      "caption": "열쇠는 짱구가 입은 바지와 같은 색 상자에 있다.",
+      "audio": "audio/s20.mp3",
+      "pose": "none",
+      "next": "s21"
+    },
+    "s21": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "짱구",
+      "caption": "다들 내 바지 보여? 이제 어떤 상자를 열까?",
+      "audio": "audio/s21.mp3",
+      "pose": "none",
+      "next": "s22"
+    },
+    "s22": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "잠깐!",
+      "caption": "다들 내 바지 보여? 이제 어떤 상자를 열까?",
+      "audio": "audio/s22.mp3",
+      "pose": "none",
+      "hint": "짱구가 지금 입은 바지 색을 떠올려 봐.",
+      "choices": [
+        {
+          "label": "빨강",
+          "to": "s22"
+        },
+        {
+          "label": "노랑",
+          "to": "s23"
+        },
+        {
+          "label": "파랑",
+          "to": "s22"
+        }
+      ]
+    },
+    "s23": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "피카츄",
+      "caption": "노란 바지니까 노란 상자! 따라서 첫 번째 문장만 거짓이야.",
+      "audio": "audio/s23.mp3",
+      "pose": "none",
+      "next": "s24"
+    },
+    "s24": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "망곰이",
+      "caption": "이렇게 주어진 조건에서 반드시 맞는 결론을 이끌어 내는 게 연역이야.",
+      "audio": "audio/s24.mp3",
+      "pose": "none",
+      "next": "s25"
+    },
+    "s25": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "짱구",
+      "caption": "탈출 열쇠 찾았다! 이제 딱 하나만 더 확인하면 돼.",
+      "audio": "audio/s25.mp3",
+      "pose": "none",
+      "next": "s26"
+    },
+    "s26": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "피카츄",
+      "caption": "뭘 확인해?",
+      "audio": "audio/s26.mp3",
+      "pose": "none",
+      "next": "s27"
+    },
+    "s27": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "짱구",
+      "caption": "생크림이 진짜 생크림인지!",
+      "audio": "audio/s27.mp3",
+      "pose": "none",
+      "next": "s28"
+    },
+    "s28": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "망곰이",
+      "caption": "짱구야, 그거 열면 안 돼!",
+      "audio": "audio/s28.mp3",
+      "pose": "none",
+      "next": "s29"
+    },
+    "s29": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "피카츄",
+      "caption": "생크림 맛이 어때?",
+      "audio": "audio/s29.mp3",
+      "pose": "none",
+      "next": "s30"
+    },
+    "s30": {
+      "chapter": "시계탑 탈출방",
+      "speaker": "짱구",
+      "caption": "거짓말이었어. 이거 감자 샐러드야!",
+      "audio": "audio/s30.mp3",
+      "pose": "none"
+    }
+  }
+}

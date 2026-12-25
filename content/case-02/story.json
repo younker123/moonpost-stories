@@ -1,0 +1,244 @@
+{
+  "format": 1,
+  "id": "case-02",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "2화. 전교생의 99%가 속은 가짜 뉴스?",
+  "summary": "햇살 매점 · 사실 · 의견 · 왜곡 · 검증 · 출처",
+  "start": "s1",
+  "word": {
+    "term": "왜곡",
+    "meaning": "원래의 사실이나 뜻이 달라지도록 바꾸어 전하는 거야.",
+    "example": "동아리 설문을 전교생의 의견으로 바꾸면 결과가 왜곡돼."
+  },
+  "terms": [
+    "사실",
+    "의견",
+    "왜곡",
+    "검증",
+    "출처"
+  ],
+  "scenes": {
+    "s1": {
+      "chapter": "햇살 매점",
+      "speaker": "짱구",
+      "caption": "내일 매점이 영원히 문을 닫는다고? 내 마지막 소시지 빵!",
+      "audio": "audio/s1.mp3",
+      "pose": "none",
+      "next": "s2"
+    },
+    "s2": {
+      "chapter": "햇살 매점",
+      "speaker": "망곰이",
+      "caption": "지금 복도에 줄이 운동장까지 늘어섰어!",
+      "audio": "audio/s2.mp3",
+      "pose": "none",
+      "next": "s3"
+    },
+    "s3": {
+      "chapter": "햇살 매점",
+      "speaker": "피카츄",
+      "caption": "잠깐. 누가 그런 얘기를 했어?",
+      "audio": "audio/s3.mp3",
+      "pose": "none",
+      "next": "s4"
+    },
+    "s4": {
+      "chapter": "햇살 매점",
+      "speaker": "짱구",
+      "caption": "이거 봐. 전교생의 99%가 믿는대!",
+      "audio": "audio/s4.mp3",
+      "pose": "none",
+      "next": "s5"
+    },
+    "s5": {
+      "chapter": "햇살 매점",
+      "speaker": "망곰이",
+      "caption": "나도 봤어. 친구가 보내 줬거든.",
+      "audio": "audio/s5.mp3",
+      "pose": "none",
+      "next": "s6"
+    },
+    "s6": {
+      "chapter": "햇살 매점",
+      "speaker": "피카츄",
+      "caption": "그 친구는? 직접 들었대?",
+      "audio": "audio/s6.mp3",
+      "pose": "none",
+      "next": "s7"
+    },
+    "s7": {
+      "chapter": "햇살 매점",
+      "speaker": "망곰이",
+      "caption": "어? 원래 보낸 사람이 짱구네?",
+      "audio": "audio/s7.mp3",
+      "pose": "none",
+      "next": "s8"
+    },
+    "s8": {
+      "chapter": "햇살 매점",
+      "speaker": "짱구",
+      "caption": "뭐야! 내 소식이 나한테 돌아왔어?",
+      "audio": "audio/s8.mp3",
+      "pose": "none",
+      "next": "s9"
+    },
+    "s9": {
+      "chapter": "햇살 매점",
+      "speaker": "피카츄",
+      "caption": "소식이 처음 나온 곳, 그러니까 출처부터 확인하자.",
+      "audio": "audio/s9.mp3",
+      "pose": "none",
+      "next": "s10"
+    },
+    "s10": {
+      "chapter": "햇살 매점",
+      "speaker": "망곰이",
+      "caption": "원래 설문 찾았다. 매점이 없어지면 아쉽나요?",
+      "audio": "audio/s10.mp3",
+      "pose": "none",
+      "next": "s11"
+    },
+    "s11": {
+      "chapter": "햇살 매점",
+      "speaker": "짱구",
+      "caption": "아쉬운 정도가 아니지. 내 마음이 무너지지!",
+      "audio": "audio/s11.mp3",
+      "pose": "none",
+      "next": "s12"
+    },
+    "s12": {
+      "chapter": "햇살 매점",
+      "speaker": "망곰이",
+      "caption": "매점 동아리 백 명 중 아흔아홉 명이 아쉽다고 답했어.",
+      "audio": "audio/s12.mp3",
+      "pose": "none",
+      "next": "s13"
+    },
+    "s13": {
+      "chapter": "햇살 매점",
+      "speaker": "피카츄",
+      "caption": "그런데 이게 왜 전교생이 폐점을 믿는다는 말로 바뀌었지?",
+      "audio": "audio/s13.mp3",
+      "pose": "none",
+      "next": "s14"
+    },
+    "s14": {
+      "chapter": "햇살 매점",
+      "speaker": "짱구",
+      "caption": "으악! 물어본 사람도, 물어본 내용도 바뀌었어!",
+      "audio": "audio/s14.mp3",
+      "pose": "none",
+      "next": "s15"
+    },
+    "s15": {
+      "chapter": "햇살 매점",
+      "speaker": "망곰이",
+      "caption": "숫자는 맞아도 뜻을 바꾸면 왜곡이구나.",
+      "audio": "audio/s15.mp3",
+      "pose": "none",
+      "next": "s16"
+    },
+    "s16": {
+      "chapter": "햇살 매점",
+      "speaker": "피카츄",
+      "caption": "그럼 진짜 문을 닫는지 검증하려면, 뭘 확인해야 할까?",
+      "audio": "audio/s16.mp3",
+      "pose": "none",
+      "next": "s17"
+    },
+    "s17": {
+      "chapter": "햇살 매점",
+      "speaker": "잠깐!",
+      "caption": "그럼 진짜 문을 닫는지 검증하려면, 뭘 확인해야 할까?",
+      "audio": "audio/s17.mp3",
+      "pose": "none",
+      "hint": "매점이 쉬는 날을 직접 알릴 수 있는 곳은 어디일까?",
+      "choices": [
+        {
+          "label": "가장 많이 공유된 글",
+          "to": "s17"
+        },
+        {
+          "label": "매점에서 올린 공지 원문",
+          "to": "s18"
+        },
+        {
+          "label": "친구들의 인기 투표",
+          "to": "s17"
+        }
+      ]
+    },
+    "s18": {
+      "chapter": "햇살 매점",
+      "speaker": "망곰이",
+      "caption": "공지 발견! 내일은 냉장고 수리로 하루만 쉽니다.",
+      "audio": "audio/s18.mp3",
+      "pose": "none",
+      "next": "s19"
+    },
+    "s19": {
+      "chapter": "햇살 매점",
+      "speaker": "짱구",
+      "caption": "하루! 영원히랑 딱 하루는 완전히 다르잖아!",
+      "audio": "audio/s19.mp3",
+      "pose": "none",
+      "next": "s20"
+    },
+    "s20": {
+      "chapter": "햇살 매점",
+      "speaker": "피카츄",
+      "caption": "내일 매점이 쉰다는 건 확인된 사실이야.",
+      "audio": "audio/s20.mp3",
+      "pose": "none",
+      "next": "s21"
+    },
+    "s21": {
+      "chapter": "햇살 매점",
+      "speaker": "짱구",
+      "caption": "소시지 빵이 세상에서 제일 맛있다는 것도 사실이야!",
+      "audio": "audio/s21.mp3",
+      "pose": "none",
+      "next": "s22"
+    },
+    "s22": {
+      "chapter": "햇살 매점",
+      "speaker": "망곰이",
+      "caption": "그건 네 의견이지. 난 딸기 빵이 더 맛있어.",
+      "audio": "audio/s22.mp3",
+      "pose": "none",
+      "next": "s23"
+    },
+    "s23": {
+      "chapter": "햇살 매점",
+      "speaker": "짱구",
+      "caption": "정정할게! 매점은 하루만 쉬어요. 내가 잘못 전했어.",
+      "audio": "audio/s23.mp3",
+      "pose": "none",
+      "next": "s24"
+    },
+    "s24": {
+      "chapter": "햇살 매점",
+      "speaker": "피카츄",
+      "caption": "근데 짱구야, 뒤에 숨긴 그 봉투는 뭐야?",
+      "audio": "audio/s24.mp3",
+      "pose": "none",
+      "next": "s25"
+    },
+    "s25": {
+      "chapter": "햇살 매점",
+      "speaker": "짱구",
+      "caption": "소시지 빵 서른 개. 내일 하루치야.",
+      "audio": "audio/s25.mp3",
+      "pose": "none",
+      "next": "s26"
+    },
+    "s26": {
+      "chapter": "햇살 매점",
+      "speaker": "망곰이",
+      "caption": "하루치라고? 네 배가 제일 의심스러운데?",
+      "audio": "audio/s26.mp3",
+      "pose": "none"
+    }
+  }
+}

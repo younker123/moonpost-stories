@@ -1,0 +1,224 @@
+{
+  "format": 1,
+  "id": "case-05",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "5화. 내일 학교에 안 가면 지구가 멸망한다?",
+  "summary": "학교 앞 등굣길 · 원인 · 결과 · 인과관계 · 비약 · 검증",
+  "start": "s1",
+  "word": {
+    "term": "인과관계",
+    "meaning": "어떤 일이 다른 일을 일으킬 때, 두 일 사이의 관계야.",
+    "example": "등교한 뒤 해가 떴다는 사실만으로 인과관계를 알 수는 없어."
+  },
+  "terms": [
+    "원인",
+    "결과",
+    "인과관계",
+    "비약",
+    "검증"
+  ],
+  "scenes": {
+    "s1": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "짱구",
+      "caption": "큰일 났어! 내일 내가 늦잠 자면 지구가 멸망해!",
+      "audio": "audio/s1.mp3",
+      "pose": "none",
+      "next": "s2"
+    },
+    "s2": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "망곰이",
+      "caption": "뭐? 방금 전까지 숙제 안 했다고 결석한다며!",
+      "audio": "audio/s2.mp3",
+      "pose": "none",
+      "next": "s3"
+    },
+    "s3": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "짱구",
+      "caption": "월요일 아침 내가 교문을 통과했어. 그러자 해가 떴어.",
+      "audio": "audio/s3.mp3",
+      "pose": "none",
+      "next": "s4"
+    },
+    "s4": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "짱구",
+      "caption": "화요일도 수요일도! 무려 사흘 연속이야!",
+      "audio": "audio/s4.mp3",
+      "pose": "none",
+      "next": "s5"
+    },
+    "s5": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "피카츄",
+      "caption": "잠깐, 네가 해를 띄웠다는 거야?",
+      "audio": "audio/s5.mp3",
+      "pose": "none",
+      "next": "s6"
+    },
+    "s6": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "짱구",
+      "caption": "맞아. 내가 등교하지 않으면 지구는 영원한 밤이 돼.",
+      "audio": "audio/s6.mp3",
+      "pose": "none",
+      "next": "s7"
+    },
+    "s7": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "망곰이",
+      "caption": "그럼 내일 내가 업고 갈게. 몇 시에 깨워?",
+      "audio": "audio/s7.mp3",
+      "pose": "none",
+      "next": "s8"
+    },
+    "s8": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "피카츄",
+      "caption": "망곰아, 일단 짱구를 내려놔.",
+      "audio": "audio/s8.mp3",
+      "pose": "none",
+      "next": "s9"
+    },
+    "s9": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "피카츄",
+      "caption": "등교가 먼저고 해가 뜬 게 나중이라는 건 알겠어.",
+      "audio": "audio/s9.mp3",
+      "pose": "none",
+      "next": "s10"
+    },
+    "s10": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "피카츄",
+      "caption": "그런데 먼저 일어난 일이 꼭 다음 일의 원인일까?",
+      "audio": "audio/s10.mp3",
+      "pose": "none",
+      "next": "s11"
+    },
+    "s11": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "짱구",
+      "caption": "내가 양말을 신으면 그다음에 꼭 엄마가 소리치는데?",
+      "audio": "audio/s11.mp3",
+      "pose": "none",
+      "next": "s12"
+    },
+    "s12": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "망곰이",
+      "caption": "양말을 식탁 위에서 신으니까 그렇지!",
+      "audio": "audio/s12.mp3",
+      "pose": "none",
+      "next": "s13"
+    },
+    "s13": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "피카츄",
+      "caption": "원인 때문에 결과가 생기는 걸 인과관계라고 해.",
+      "audio": "audio/s13.mp3",
+      "pose": "none",
+      "next": "s14"
+    },
+    "s14": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "망곰이",
+      "caption": "짱구가 등교해야만 해가 뜬다는 말을 검증하려면 뭘 볼까?",
+      "audio": "audio/s14.mp3",
+      "pose": "none",
+      "next": "s15"
+    },
+    "s15": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "잠깐!",
+      "caption": "짱구가 등교해야만 해가 뜬다는 말을 검증하려면 뭘 볼까?",
+      "audio": "audio/s15.mp3",
+      "pose": "none",
+      "hint": "짱구가 등교하지 않은 날을 생각해 봐.",
+      "choices": [
+        {
+          "label": "등교한 날의 일출 사진만 더 모은다",
+          "to": "s15"
+        },
+        {
+          "label": "학교에 안 간 날에도 해가 떴는지 본다",
+          "to": "s16"
+        }
+      ]
+    },
+    "s16": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "피카츄",
+      "caption": "이건 일요일에 찍은 사진이야. 해는 벌써 높이 떠 있어.",
+      "audio": "audio/s16.mp3",
+      "pose": "none",
+      "next": "s17"
+    },
+    "s17": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "망곰이",
+      "caption": "저기 창문 안에 누가 이불을 돌돌 말고 자고 있는데?",
+      "audio": "audio/s17.mp3",
+      "pose": "none",
+      "next": "s18"
+    },
+    "s18": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "짱구",
+      "caption": "내 잠옷! 나 저날 점심때까지 잤어!",
+      "audio": "audio/s18.mp3",
+      "pose": "none",
+      "next": "s19"
+    },
+    "s19": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "피카츄",
+      "caption": "등교 다음에 해가 떴다고 네가 해를 띄웠다는 건 논리의 비약이야.",
+      "audio": "audio/s19.mp3",
+      "pose": "none",
+      "next": "s20"
+    },
+    "s20": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "짱구",
+      "caption": "그럼 지구를 구하느라 숙제 못 했다는 말은 안 통하겠네?",
+      "audio": "audio/s20.mp3",
+      "pose": "none",
+      "next": "s21"
+    },
+    "s21": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "망곰이",
+      "caption": "아주 중요한 원인 하나는 찾았어.",
+      "audio": "audio/s21.mp3",
+      "pose": "none",
+      "next": "s22"
+    },
+    "s22": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "짱구",
+      "caption": "무슨 원인?",
+      "audio": "audio/s22.mp3",
+      "pose": "none",
+      "next": "s23"
+    },
+    "s23": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "망곰이",
+      "caption": "네가 지구 멸망설을 퍼뜨린 원인. 밀린 숙제!",
+      "audio": "audio/s23.mp3",
+      "pose": "none",
+      "next": "s24"
+    },
+    "s24": {
+      "chapter": "학교 앞 등굣길",
+      "speaker": "짱구",
+      "caption": "지구는 살았는데, 난 큰일 났다.",
+      "audio": "audio/s24.mp3",
+      "pose": "none"
+    }
+  }
+}

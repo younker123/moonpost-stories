@@ -1,0 +1,232 @@
+{
+  "format": 1,
+  "id": "case-03",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "3화. 피카츄가 범인일 확률 100%?",
+  "summary": "시상식장과 감시실 · 가능성 · 확률 · 확신 · 오류 · 단서",
+  "start": "s1",
+  "word": {
+    "term": "확신",
+    "meaning": "어떤 생각이 틀림없다고 굳게 믿는 거야.",
+    "example": "두 가지 단서만으로 피카츄가 범인이라고 확신해도 될까?"
+  },
+  "terms": [
+    "가능성",
+    "확률",
+    "확신",
+    "오류",
+    "단서"
+  ],
+  "scenes": {
+    "s1": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "망곰이",
+      "caption": "불이 꺼진 10초 사이, 황금 트로피가 사라졌습니다!",
+      "audio": "audio/s1.mp3",
+      "pose": "none",
+      "next": "s2"
+    },
+    "s2": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "짱구",
+      "caption": "범인은 피카츄! 확률 백 퍼센트!",
+      "audio": "audio/s2.mp3",
+      "pose": "none",
+      "next": "s3"
+    },
+    "s3": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "피카츄",
+      "caption": "피카? 내가 내 우승컵을 왜 훔쳐?",
+      "audio": "audio/s3.mp3",
+      "pose": "none",
+      "next": "s4"
+    },
+    "s4": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "짱구",
+      "caption": "첫 번째 단서. 현장에 노란 털이 하나 있었어.",
+      "audio": "audio/s4.mp3",
+      "pose": "none",
+      "next": "s5"
+    },
+    "s5": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "짱구",
+      "caption": "두 번째 단서. 감시 카메라에 번개 모양 그림자가 찍혔지.",
+      "audio": "audio/s5.mp3",
+      "pose": "none",
+      "next": "s6"
+    },
+    "s6": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "망곰이",
+      "caption": "노란 털에 번개 꼬리. 너랑 똑같은데?",
+      "audio": "audio/s6.mp3",
+      "pose": "none",
+      "next": "s7"
+    },
+    "s7": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "피카츄",
+      "caption": "나도 나인 줄 알았어. 근데 저 그림자 좀 확대해 봐.",
+      "audio": "audio/s7.mp3",
+      "pose": "none",
+      "next": "s8"
+    },
+    "s8": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "망곰이",
+      "caption": "어라? 번개 끝에 구멍이 뚫려 있어!",
+      "audio": "audio/s8.mp3",
+      "pose": "none",
+      "next": "s9"
+    },
+    "s9": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "피카츄",
+      "caption": "내 꼬리 좀 봐. 어디에 구멍이 있지?",
+      "audio": "audio/s9.mp3",
+      "pose": "none",
+      "next": "s10"
+    },
+    "s10": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "짱구",
+      "caption": "없어. 혹시 귀걸이 하려고 뚫었다가 막았어?",
+      "audio": "audio/s10.mp3",
+      "pose": "none",
+      "next": "s11"
+    },
+    "s11": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "피카츄",
+      "caption": "네가 아까부터 흔들고 있는 열쇠고리나 좀 봐!",
+      "audio": "audio/s11.mp3",
+      "pose": "none",
+      "next": "s12"
+    },
+    "s12": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "짱구",
+      "caption": "어? 나도 노란 털에 번개 장식이 있네?",
+      "audio": "audio/s12.mp3",
+      "pose": "none",
+      "next": "s13"
+    },
+    "s13": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "망곰이",
+      "caption": "우리 반 서른 명이 다 받은 응원 열쇠고리야!",
+      "audio": "audio/s13.mp3",
+      "pose": "none",
+      "next": "s14"
+    },
+    "s14": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "짱구",
+      "caption": "그렇다면 범인일 확률은 각자 30분의 1이네!",
+      "audio": "audio/s14.mp3",
+      "pose": "none",
+      "next": "s15"
+    },
+    "s15": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "피카츄",
+      "caption": "잠깐! 서른 명이 같은 걸 가졌다고, 모두 가능성이 똑같을까?",
+      "audio": "audio/s15.mp3",
+      "pose": "none",
+      "next": "s16"
+    },
+    "s16": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "잠깐!",
+      "caption": "잠깐! 서른 명이 같은 걸 가졌다고, 모두 가능성이 똑같을까?",
+      "audio": "audio/s16.mp3",
+      "pose": "none",
+      "hint": "같은 물건을 가진 사람이 그 자리에 모두 있었을까?",
+      "choices": [
+        {
+          "label": "누가 현장에 있었는지 더 알아봐야 한다",
+          "to": "s17"
+        },
+        {
+          "label": "서른 명이니까 확률은 무조건 같다",
+          "to": "s16"
+        }
+      ]
+    },
+    "s17": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "망곰이",
+      "caption": "난 그때 무대 위에서 사회를 봤어. 영상에도 나와!",
+      "audio": "audio/s17.mp3",
+      "pose": "none",
+      "next": "s18"
+    },
+    "s18": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "피카츄",
+      "caption": "맞아. 가능성이 다를 수 있는데 전부 같다고 계산한 게 오류야.",
+      "audio": "audio/s18.mp3",
+      "pose": "none",
+      "next": "s19"
+    },
+    "s19": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "짱구",
+      "caption": "미안해. 단서 두 개만 보고 너무 빨리 확신했어.",
+      "audio": "audio/s19.mp3",
+      "pose": "none",
+      "next": "s20"
+    },
+    "s20": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "망곰이",
+      "caption": "불 꺼지기 직전 영상이다. 트로피 받침대가 내려가잖아!",
+      "audio": "audio/s20.mp3",
+      "pose": "none",
+      "next": "s21"
+    },
+    "s21": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "피카츄",
+      "caption": "시상식 연습 때문에 자동으로 무대 밑에 들어간 거였어!",
+      "audio": "audio/s21.mp3",
+      "pose": "none",
+      "next": "s22"
+    },
+    "s22": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "짱구",
+      "caption": "그럼 범인은 처음부터 없었던 거야?",
+      "audio": "audio/s22.mp3",
+      "pose": "none",
+      "next": "s23"
+    },
+    "s23": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "망곰이",
+      "caption": "딱 하나 더 사라진 게 있는데. 내 딸기 빵.",
+      "audio": "audio/s23.mp3",
+      "pose": "none",
+      "next": "s24"
+    },
+    "s24": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "짱구",
+      "caption": "입가에 딸기잼 좀 묻었다고 날 의심하면 그건 오류야!",
+      "audio": "audio/s24.mp3",
+      "pose": "none",
+      "next": "s25"
+    },
+    "s25": {
+      "chapter": "시상식장과 감시실",
+      "speaker": "피카츄",
+      "caption": "짱구야. 빵 봉투에 네가 이름 써 놨잖아.",
+      "audio": "audio/s25.mp3",
+      "pose": "none"
+    }
+  }
+}

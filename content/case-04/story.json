@@ -1,0 +1,228 @@
+{
+  "format": 1,
+  "id": "case-04",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "4화. 100만 원을 준다는 수상한 문자",
+  "summary": "달밤의 거실 · 의도 · 유인 · 모순 · 판단 · 확인",
+  "start": "s1",
+  "word": {
+    "term": "모순",
+    "meaning": "두 말이나 행동이 서로 맞지 않는 거야.",
+    "example": "무료라고 하면서 돈부터 보내라는 말에는 모순이 있어."
+  },
+  "terms": [
+    "의도",
+    "유인",
+    "모순",
+    "판단",
+    "확인"
+  ],
+  "scenes": {
+    "s1": {
+      "chapter": "달밤의 거실",
+      "speaker": "짱구",
+      "caption": "백만 원이다! 피카츄야, 오늘부터 넌 내 전용 비서야!",
+      "audio": "audio/s1.mp3",
+      "pose": "none",
+      "next": "s2"
+    },
+    "s2": {
+      "chapter": "달밤의 거실",
+      "speaker": "피카츄",
+      "caption": "월급은?",
+      "audio": "audio/s2.mp3",
+      "pose": "none",
+      "next": "s3"
+    },
+    "s3": {
+      "chapter": "달밤의 거실",
+      "speaker": "짱구",
+      "caption": "십만 원! 업무는 나랑 같이 놀기!",
+      "audio": "audio/s3.mp3",
+      "pose": "none",
+      "next": "s4"
+    },
+    "s4": {
+      "chapter": "달밤의 거실",
+      "speaker": "피카츄",
+      "caption": "취직하겠습니다. 근데 그 돈은 어디서 났는데?",
+      "audio": "audio/s4.mp3",
+      "pose": "none",
+      "next": "s5"
+    },
+    "s5": {
+      "chapter": "달밤의 거실",
+      "speaker": "짱구",
+      "caption": "지금 당첨 문자가 왔어. 남은 시간은 딱 일 분!",
+      "audio": "audio/s5.mp3",
+      "pose": "none",
+      "next": "s6"
+    },
+    "s6": {
+      "chapter": "달밤의 거실",
+      "speaker": "망곰이",
+      "caption": "학교 독서왕 특별상? 너 지난주에 책 한 권도 안 읽었잖아.",
+      "audio": "audio/s6.mp3",
+      "pose": "none",
+      "next": "s7"
+    },
+    "s7": {
+      "chapter": "달밤의 거실",
+      "speaker": "짱구",
+      "caption": "어제 만화책 표지 두 번 읽었어.",
+      "audio": "audio/s7.mp3",
+      "pose": "none",
+      "next": "s8"
+    },
+    "s8": {
+      "chapter": "달밤의 거실",
+      "speaker": "피카츄",
+      "caption": "작은 글씨도 읽어 봐. 뭐라고 쓰여 있어?",
+      "audio": "audio/s8.mp3",
+      "pose": "none",
+      "next": "s9"
+    },
+    "s9": {
+      "chapter": "달밤의 거실",
+      "speaker": "짱구",
+      "caption": "상금은 무료입니다. 단, 상금을 받으려면 먼저 돈을 보내세요.",
+      "audio": "audio/s9.mp3",
+      "pose": "none",
+      "next": "s10"
+    },
+    "s10": {
+      "chapter": "달밤의 거실",
+      "speaker": "망곰이",
+      "caption": "무료라면서 돈을 먼저 보내라니, 앞뒤가 모순이잖아.",
+      "audio": "audio/s10.mp3",
+      "pose": "none",
+      "next": "s11"
+    },
+    "s11": {
+      "chapter": "달밤의 거실",
+      "speaker": "짱구",
+      "caption": "헉! 지금 안 누르면 다음 사람한테 넘어간대!",
+      "audio": "audio/s11.mp3",
+      "pose": "none",
+      "next": "s12"
+    },
+    "s12": {
+      "chapter": "달밤의 거실",
+      "speaker": "피카츄",
+      "caption": "왜 생각할 시간을 안 주지? 보낸 사람의 의도가 뭘까?",
+      "audio": "audio/s12.mp3",
+      "pose": "none",
+      "next": "s13"
+    },
+    "s13": {
+      "chapter": "달밤의 거실",
+      "speaker": "망곰이",
+      "caption": "또 왔어. 부모님께 말하면 당첨이 취소됩니다.",
+      "audio": "audio/s13.mp3",
+      "pose": "none",
+      "next": "s14"
+    },
+    "s14": {
+      "chapter": "달밤의 거실",
+      "speaker": "짱구",
+      "caption": "그럼 아무한테도 말 못 하잖아.",
+      "audio": "audio/s14.mp3",
+      "pose": "none",
+      "next": "s15"
+    },
+    "s15": {
+      "chapter": "달밤의 거실",
+      "speaker": "피카츄",
+      "caption": "상금으로 널 유인하고, 확인도 못 하게 막는 거야.",
+      "audio": "audio/s15.mp3",
+      "pose": "none",
+      "next": "s16"
+    },
+    "s16": {
+      "chapter": "달밤의 거실",
+      "speaker": "망곰이",
+      "caption": "이제 5초 남았어! 어떻게 판단할래?",
+      "audio": "audio/s16.mp3",
+      "pose": "none",
+      "next": "s17"
+    },
+    "s17": {
+      "chapter": "달밤의 거실",
+      "speaker": "잠깐!",
+      "caption": "이제 5초 남았어! 어떻게 판단할래?",
+      "audio": "audio/s17.mp3",
+      "pose": "none",
+      "hint": "문자를 보낸 사람이 정해 준 연락처를 믿어도 될까?",
+      "choices": [
+        {
+          "label": "문자 속 주소를 눌러 보자",
+          "to": "s17"
+        },
+        {
+          "label": "문자에 적힌 번호로 물어보자",
+          "to": "s17"
+        },
+        {
+          "label": "보호자와 학교에 따로 확인하자",
+          "to": "s18"
+        }
+      ]
+    },
+    "s18": {
+      "chapter": "달밤의 거실",
+      "speaker": "피카츄",
+      "caption": "문자에 적힌 연락처도 보낸 사람이 정한 거야.",
+      "audio": "audio/s18.mp3",
+      "pose": "none",
+      "next": "s19"
+    },
+    "s19": {
+      "chapter": "달밤의 거실",
+      "speaker": "짱구",
+      "caption": "아무것도 안 누르고, 엄마랑 학교에 직접 물어봤어.",
+      "audio": "audio/s19.mp3",
+      "pose": "none",
+      "next": "s20"
+    },
+    "s20": {
+      "chapter": "달밤의 거실",
+      "speaker": "망곰이",
+      "caption": "학교에서 답이 왔어. 그런 행사는 없대!",
+      "audio": "audio/s20.mp3",
+      "pose": "none",
+      "next": "s21"
+    },
+    "s21": {
+      "chapter": "달밤의 거실",
+      "speaker": "짱구",
+      "caption": "와, 백만 원 받으려다가 내 용돈까지 날릴 뻔했어!",
+      "audio": "audio/s21.mp3",
+      "pose": "none",
+      "next": "s22"
+    },
+    "s22": {
+      "chapter": "달밤의 거실",
+      "speaker": "피카츄",
+      "caption": "그럼 제 월급은 어떻게 되는 겁니까?",
+      "audio": "audio/s22.mp3",
+      "pose": "none",
+      "next": "s23"
+    },
+    "s23": {
+      "chapter": "달밤의 거실",
+      "speaker": "짱구",
+      "caption": "대신 백만 번 같이 놀아 드립니다!",
+      "audio": "audio/s23.mp3",
+      "pose": "none",
+      "next": "s24"
+    },
+    "s24": {
+      "chapter": "달밤의 거실",
+      "speaker": "피카츄",
+      "caption": "그 계약은 좀 더 생각해 보고 판단할게.",
+      "audio": "audio/s24.mp3",
+      "pose": "none"
+    }
+  }
+}

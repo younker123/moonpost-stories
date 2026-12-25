@@ -1,0 +1,433 @@
+{
+  "format": 1,
+  "id": "case-01",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "1화. 자백 영상에서 사라진 한 글자",
+  "summary": "학교 방송국 · 주장 · 근거 · 가정 · 추론 · 전제 · 반례 · 반박 · 결론",
+  "start": "s1",
+  "word": {
+    "term": "근거",
+    "meaning": "어떤 주장이 맞는지 판단할 때 바탕이 되는 사실이나 자료야.",
+    "example": "짱구의 주장을 뒷받침하는 근거는 편집 전 인터뷰야."
+  },
+  "terms": [
+    "주장",
+    "근거",
+    "가정",
+    "추론",
+    "전제",
+    "반례",
+    "반박",
+    "결론"
+  ],
+  "scenes": {
+    "s1": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "내가 결승 문제를 미리 봤다.",
+      "audio": "audio/s1.mp3",
+      "pose": "none",
+      "next": "s2"
+    },
+    "s2": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "방금 들으셨죠? 퀴즈왕 짱구가 직접 인정했습니다!",
+      "audio": "audio/s2.mp3",
+      "pose": "none",
+      "next": "s3"
+    },
+    "s3": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "짱구야. 저거 네 목소리야?",
+      "audio": "audio/s3.mp3",
+      "pose": "none",
+      "next": "s4"
+    },
+    "s4": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "응. 근데 내 말에서 딱 한 글자를 잘라 냈어.",
+      "audio": "audio/s4.mp3",
+      "pose": "none",
+      "next": "s5"
+    },
+    "s5": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "한 글자? 그거 하나 붙인다고 네 말이 달라져?",
+      "audio": "audio/s5.mp3",
+      "pose": "none",
+      "next": "s6"
+    },
+    "s6": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "응. 지금 전교생이 그 한 글자 빼고 나머지만 들었잖아.",
+      "audio": "audio/s6.mp3",
+      "pose": "none",
+      "next": "s7"
+    },
+    "s7": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "망곰아, 짱구가 반칙했다는 근거가 저 영상이야?",
+      "audio": "audio/s7.mp3",
+      "pose": "none",
+      "next": "s8"
+    },
+    "s8": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "응. 우리 방송부 인터뷰가 3초짜리 영상으로 퍼졌어.",
+      "audio": "audio/s8.mp3",
+      "pose": "none",
+      "next": "s9"
+    },
+    "s9": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "얼굴도 목소리도 진짜야.",
+      "audio": "audio/s9.mp3",
+      "pose": "none",
+      "next": "s10"
+    },
+    "s10": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "그럼 원본도 있겠네. 끊긴 데서 1초만 더 틀어 봐.",
+      "audio": "audio/s10.mp3",
+      "pose": "none",
+      "next": "s11"
+    },
+    "s11": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "내가 결승 문제를 미리 봤다면, 첫 문제에 그런 답을 썼겠어?",
+      "audio": "audio/s11.mp3",
+      "pose": "none",
+      "next": "s12"
+    },
+    "s12": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "눈 깜짝할 새! 한번 깜짝해 봐. 벌써 지나갔지?",
+      "audio": "audio/s12.mp3",
+      "pose": "none",
+      "next": "s13"
+    },
+    "s13": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "원본을 듣고 나서, 우리가 확실히 말할 수 있는 건 어느 쪽일까?",
+      "audio": "audio/s13.mp3",
+      "pose": "none",
+      "next": "s14"
+    },
+    "s14": {
+      "chapter": "학교 방송국",
+      "speaker": "잠깐!",
+      "caption": "원본을 듣고 나서, 우리가 확실히 말할 수 있는 건 어느 쪽일까?",
+      "audio": "audio/s14.mp3",
+      "pose": "none",
+      "hint": "인정하지 않았다는 말과 실제로 하지 않았다는 말은 같을까?",
+      "choices": [
+        {
+          "label": "짱구는 문제를 미리 보지 않았다.",
+          "to": "s14"
+        },
+        {
+          "label": "이 인터뷰에서 반칙을 인정하지 않았다.",
+          "to": "s15"
+        }
+      ]
+    },
+    "s15": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "아, 봤다면! 그렇게 가정해 본 거구나. 내가 그걸 자백이라고 방송했어.",
+      "audio": "audio/s15.mp3",
+      "pose": "none",
+      "next": "s16"
+    },
+    "s16": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "그럼 사건 끝! 놀이공원 가실 분?",
+      "audio": "audio/s16.mp3",
+      "pose": "none",
+      "next": "s17"
+    },
+    "s17": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "잠깐. 자백이 아닌 건 확인했어. 그래도 문제를 미리 봤는지는 아직 몰라.",
+      "audio": "audio/s17.mp3",
+      "pose": "none",
+      "next": "s18"
+    },
+    "s18": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "너, 오늘 어느 팀이야?",
+      "audio": "audio/s18.mp3",
+      "pose": "none",
+      "next": "s19"
+    },
+    "s19": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "네 팀. 그래서 제일 수상한 것부터 확인하려고.",
+      "audio": "audio/s19.mp3",
+      "pose": "none",
+      "next": "s20"
+    },
+    "s20": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "넌 10초에 답을 썼어. 그런데 문제는 15초에 나왔어.",
+      "audio": "audio/s20.mp3",
+      "pose": "none",
+      "next": "s21"
+    },
+    "s21": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "문제가 나오기도 전에 맞혔잖아. 이건 어떻게 반박할 건데?",
+      "audio": "audio/s21.mp3",
+      "pose": "none",
+      "next": "s22"
+    },
+    "s22": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "내가 5초 뒤의 미래를 봤나?",
+      "audio": "audio/s22.mp3",
+      "pose": "none",
+      "next": "s23"
+    },
+    "s23": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "그럼 5초 뒤에 내가 뭘 할지 맞혀 봐.",
+      "audio": "audio/s23.mp3",
+      "pose": "none",
+      "next": "s24"
+    },
+    "s24": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "내 볼을 꼬집을 거야.",
+      "audio": "audio/s24.mp3",
+      "pose": "none",
+      "next": "s25"
+    },
+    "s25": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "일단 그건 넘어가자. 망곰아, 네 추론에는 전제가 하나 있어.",
+      "audio": "audio/s25.mp3",
+      "pose": "none",
+      "next": "s26"
+    },
+    "s26": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "내가 뭘 당연하게 여겼는데?",
+      "audio": "audio/s26.mp3",
+      "pose": "none",
+      "next": "s27"
+    },
+    "s27": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "강당이랑 교실에 문제가 동시에 떴다는 거. 그거 확인했어?",
+      "audio": "audio/s27.mp3",
+      "pose": "none",
+      "next": "s28"
+    },
+    "s28": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "생방송이잖아. 강당에서 일어난 일은 전부 교실에 바로 보이지!",
+      "audio": "audio/s28.mp3",
+      "pose": "none",
+      "next": "s29"
+    },
+    "s29": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "전부? 그럼 반례 하나 보여 줄게. 내 재채기야.",
+      "audio": "audio/s29.mp3",
+      "pose": "none",
+      "next": "s30"
+    },
+    "s30": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "피… 카아아… 츄우우!",
+      "audio": "audio/s30.mp3",
+      "pose": "none",
+      "next": "s31"
+    },
+    "s31": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "내 눈썹이 저렇게 서는 건 딱 한 번이면 충분해.",
+      "audio": "audio/s31.mp3",
+      "pose": "none",
+      "next": "s32"
+    },
+    "s32": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "같은 재채기인데, 강당은 정각, 교실은 8초 뒤네?",
+      "audio": "audio/s32.mp3",
+      "pose": "none",
+      "next": "s33"
+    },
+    "s33": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "결승전 내내 교실 화면이 8초씩 늦게 나갔어!",
+      "audio": "audio/s33.mp3",
+      "pose": "none",
+      "next": "s34"
+    },
+    "s34": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "내가 진짜 문제보다 먼저 답을 썼어? 너라면 어떻게 결론 내릴래?",
+      "audio": "audio/s34.mp3",
+      "pose": "none",
+      "next": "s35"
+    },
+    "s35": {
+      "chapter": "학교 방송국",
+      "speaker": "잠깐!",
+      "caption": "내가 진짜 문제보다 먼저 답을 썼어? 너라면 어떻게 결론 내릴래?",
+      "audio": "audio/s35.mp3",
+      "pose": "none",
+      "hint": "교실에 뜬 15초에서 지연된 8초를 먼저 빼 봐.",
+      "choices": [
+        {
+          "label": "문제보다 5초 먼저",
+          "to": "s35"
+        },
+        {
+          "label": "문제가 나온 지 8초 뒤",
+          "to": "s35"
+        },
+        {
+          "label": "문제가 나온 지 3초 뒤",
+          "to": "s36"
+        }
+      ]
+    },
+    "s36": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "교실에 15초에 떴으니까, 강당에선 8초 전인 7초에 문제가 나왔어.",
+      "audio": "audio/s36.mp3",
+      "pose": "none",
+      "next": "s37"
+    },
+    "s37": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "내가 답을 쓴 건 10초! 그럼 문제를 보고 3초 뒤에 썼잖아!",
+      "audio": "audio/s37.mp3",
+      "pose": "none",
+      "next": "s38"
+    },
+    "s38": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "맞아. 서로 다른 곳의 기록을 비교했어. 내 주장이 틀렸어.",
+      "audio": "audio/s38.mp3",
+      "pose": "none",
+      "next": "s39"
+    },
+    "s39": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "망곰아, 아까 내가 반칙했다고 쓸 때는 내 얼굴이 다 가려졌거든.",
+      "audio": "audio/s39.mp3",
+      "pose": "none",
+      "next": "s40"
+    },
+    "s40": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "틀렸다고 쓸 때도 그만큼 크게 써 줄래?",
+      "audio": "audio/s40.mp3",
+      "pose": "none",
+      "next": "s41"
+    },
+    "s41": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "정정합니다. 짱구가 인터뷰에서 반칙을 인정했다는 보도는 틀렸습니다.",
+      "audio": "audio/s41.mp3",
+      "pose": "none",
+      "next": "s42"
+    },
+    "s42": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "답을 입력한 시각도 문제가 나온 지 3초 뒤였습니다.",
+      "audio": "audio/s42.mp3",
+      "pose": "none",
+      "next": "s43"
+    },
+    "s43": {
+      "chapter": "학교 방송국",
+      "speaker": "망곰이",
+      "caption": "원본을 확인하지 않고 방송해서 미안해, 짱구야.",
+      "audio": "audio/s43.mp3",
+      "pose": "none",
+      "next": "s44"
+    },
+    "s44": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "좋았어! 그럼 우리 반 전원 놀이공원으로 출발!",
+      "audio": "audio/s44.mp3",
+      "pose": "none",
+      "next": "s45"
+    },
+    "s45": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "의자 소리야.",
+      "audio": "audio/s45.mp3",
+      "pose": "none",
+      "next": "s46"
+    },
+    "s46": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "근거는?",
+      "audio": "audio/s46.mp3",
+      "pose": "none",
+      "next": "s47"
+    },
+    "s47": {
+      "chapter": "학교 방송국",
+      "speaker": "짱구",
+      "caption": "잠깐! 교실에 이거 나가려면 아직 8초 남았지?!",
+      "audio": "audio/s47.mp3",
+      "pose": "none",
+      "next": "s48"
+    },
+    "s48": {
+      "chapter": "학교 방송국",
+      "speaker": "피카츄",
+      "caption": "그런데 소리를 낸 게 꼭 짱구라고 할 수 있을까?",
+      "audio": "audio/s48.mp3",
+      "pose": "none"
+    }
+  }
+}
