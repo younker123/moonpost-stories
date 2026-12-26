@@ -1,0 +1,413 @@
+{
+  "format": 1,
+  "id": "nae-10",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "10화. 2,416장 속에 내가 없다",
+  "summary": "전제 · 종합 · 반박 · 결론",
+  "start": "s1",
+  "terms": [
+    "전제",
+    "종합",
+    "반박",
+    "결론"
+  ],
+  "word": {
+    "term": "종합",
+    "meaning": "여러 단서를 한데 모아 생각하는 것",
+    "example": "사진에 보이는 단서를 종합하면 누가 사진을 찍었는지 알 수 있어."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "가나디",
+      "caption": "2,416장이야. 네 얼굴까지 나온 게 어떻게 한 장도 없어?",
+      "next": "s2",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s1.mp3"
+    },
+    "s2": {
+      "speaker": "치이카와",
+      "caption": "내가 나온 것도 있어. 봐, 이거 일 학년 운동회.",
+      "next": "s3",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s2.mp3"
+    },
+    "s3": {
+      "speaker": "미미치",
+      "caption": "치이카와. 이건 네 발끝이야.",
+      "next": "s4",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s3.mp3"
+    },
+    "s4": {
+      "speaker": "치이카와",
+      "caption": "이건 수학여행!",
+      "next": "s5",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s4.mp3"
+    },
+    "s5": {
+      "speaker": "가나디",
+      "caption": "이건 창문에 비친 네 뒤통수.",
+      "next": "s6",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s5.mp3"
+    },
+    "s6": {
+      "speaker": "미미치",
+      "caption": "이 날 기억나? 우리 둘 다 자기 쪽 어깨가 다 젖었잖아.",
+      "next": "s7",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s6.mp3"
+    },
+    "s7": {
+      "speaker": "치이카와",
+      "caption": "응. 이 사진이 내가 제일 좋아하는 사진이야.",
+      "next": "s8",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s7.mp3"
+    },
+    "s8": {
+      "speaker": "가나디",
+      "caption": "그럼 너는?",
+      "next": "s9",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s8.mp3"
+    },
+    "s9": {
+      "speaker": "치이카와",
+      "caption": "뭐가?",
+      "next": "s10",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s9.mp3"
+    },
+    "s10": {
+      "speaker": "가나디",
+      "caption": "너 우산 없었잖아. 그럼 넌 얼마나 젖은 거야?",
+      "next": "s11",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s10.mp3"
+    },
+    "s11": {
+      "speaker": "미미치",
+      "caption": "그 반달! 우리 둘이 우는 사진에도 있어.",
+      "next": "s12",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s11.mp3"
+    },
+    "s12": {
+      "speaker": "가나디",
+      "caption": "네가 찍을 때마다 끼어드는 빨간 끈이잖아.",
+      "next": "s13",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s12.mp3"
+    },
+    "s13": {
+      "speaker": "치이카와",
+      "caption": "…우리 처음에 뭐라고 했더라?",
+      "next": "s14",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s13.mp3"
+    },
+    "s14": {
+      "speaker": "가나디",
+      "caption": "사진에 둘만 나왔으니까 둘만 돌아왔다고 했어.",
+      "next": "s15",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s14.mp3"
+    },
+    "s15": {
+      "speaker": "미미치",
+      "caption": "그 결론엔 숨은 전제가 하나 있어. 부스에 돌아온 친구는 전부 사진에 나온다는 거.",
+      "next": "s16",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s15.mp3"
+    },
+    "s16": {
+      "speaker": "치이카와",
+      "caption": "그 전제를 반박할 수 있는 증거, 여기서 찾을 수 있을까?",
+      "next": "s17",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s16.mp3"
+    },
+    "s17": {
+      "speaker": "미미치",
+      "caption": "잠깐. 손잡이 표면이 둥근 거울이야. 여기 뭐가 비쳤어!",
+      "next": "s18",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s17.mp3"
+    },
+    "s18": {
+      "speaker": "가나디",
+      "caption": "빨간 끈, 손잡이에 비친 얼굴, 늘 네가 찍어 준 사진들… 전부 종합해 봐.",
+      "next": "s19",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s18.mp3"
+    },
+    "s19": {
+      "speaker": "잠깐!",
+      "caption": "‘사진에 두 명만 크게 보이니 두 명만 돌아왔다’는 주장을 가장 확실하게 반박하는 단서는?",
+      "hint": "다른 친구가 빨간 카메라를 들어도 나올 수 있는 단서와 치이카와 본인이 보여야 하는 단서를 구별해 봐.",
+      "choices": [
+        {
+          "label": "사진 한쪽에 빨간 끈이 걸려 있다.",
+          "to": "s19"
+        },
+        {
+          "label": "손잡이에 사진을 찍는 치이카와의 얼굴이 비쳤다.",
+          "to": "s20"
+        },
+        {
+          "label": "가나디와 미미치가 둘 다 눈물을 흘린다.",
+          "to": "s19"
+        }
+      ],
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s19.mp3"
+    },
+    "s20": {
+      "speaker": "잠깐!",
+      "caption": "손잡이에 비친 치이카와는 그 순간 같은 부스에 있었다. 끈만으로는 누가 찍었는지, 눈물만으로는 왜 울었는지 알 수 없다.",
+      "nextLabel": "이어서 보기",
+      "next": "s21",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s20.mp3"
+    },
+    "s21": {
+      "speaker": "치이카와",
+      "caption": "아… 나 돌아왔네. 사진 찍어 주느라 여기 서 있었네.",
+      "next": "s22",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s21.mp3"
+    },
+    "s22": {
+      "speaker": "가나디",
+      "caption": "응. 매번 우리 둘만 제일 잘 보이는 자리에 세워 놓고.",
+      "next": "s23",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s22.mp3"
+    },
+    "s23": {
+      "speaker": "미미치",
+      "caption": "이사 가면 나 이 카메라 사진들 보면서 지내려고 했는데…",
+      "next": "s24",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s23.mp3"
+    },
+    "s24": {
+      "speaker": "미미치",
+      "caption": "아무리 넘겨도 네가 자꾸 안 나와.",
+      "next": "s25",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s24.mp3"
+    },
+    "s25": {
+      "speaker": "치이카와",
+      "caption": "울지 마. 찍힌다.",
+      "next": "s26",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s25.mp3"
+    },
+    "s26": {
+      "speaker": "가나디",
+      "caption": "찍어. 나중에 내가 너 얼마나 보고 싶어 했는지 꼭 봐.",
+      "next": "s27",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s26.mp3"
+    },
+    "s27": {
+      "speaker": "치이카와",
+      "caption": "사진 네 장은 하나도 안 틀렸어. 내가 상상한 뒷얘기가 다 틀렸지.",
+      "next": "s28",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s27.mp3"
+    },
+    "s28": {
+      "speaker": "미미치",
+      "caption": "응. 근데 너는 여기 있고, 가나디도 여기 있고…",
+      "next": "s29",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s28.mp3"
+    },
+    "s29": {
+      "speaker": "가나디",
+      "caption": "그래서 말인데. 다섯 번째는 내가 찍어도 돼?",
+      "next": "s30",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s29.mp3"
+    },
+    "s30": {
+      "speaker": "치이카와",
+      "caption": "잠깐! 끈은 그냥 두자.",
+      "next": "s31",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s30.mp3"
+    },
+    "s31": {
+      "speaker": "미미치",
+      "caption": "왜? 또 빨간 반달 생기잖아.",
+      "next": "s32",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s31.mp3"
+    },
+    "s32": {
+      "speaker": "치이카와",
+      "caption": "그게 있으면 내가 거기 있었다는 걸 알 수 있잖아.",
+      "next": "s33",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s32.mp3"
+    },
+    "s33": {
+      "speaker": "가나디",
+      "caption": "오늘은 네 얼굴로 알게 해 줄게. 십 초 뒤에 찍힌다. 이리 와!",
+      "next": "s34",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s33.mp3"
+    },
+    "s34": {
+      "speaker": "미미치",
+      "caption": "내일도 같이 놀래?",
+      "next": "s35",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s34.mp3"
+    },
+    "s35": {
+      "speaker": "치이카와",
+      "caption": "응!",
+      "next": "s36",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s35.mp3"
+    },
+    "s36": {
+      "speaker": "가나디",
+      "caption": "당연하… 하… 에취!",
+      "next": "s37",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s36.mp3"
+    },
+    "s37": {
+      "speaker": "치이카와",
+      "caption": "이거 한 장씩 갖자.",
+      "next": "s38",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s37.mp3"
+    },
+    "s38": {
+      "speaker": "미미치",
+      "caption": "나 이거 기차에서 보면 또 울 것 같은데.",
+      "next": "s39",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s38.mp3"
+    },
+    "s39": {
+      "speaker": "가나디",
+      "caption": "그럼 내일 저녁 여덟 시에 나 불러. 내가 또 재채기해 줄게.",
+      "next": "s40",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s39.mp3"
+    },
+    "s40": {
+      "speaker": "치이카와",
+      "caption": "가나디, 미미치. 나 오늘은 카메라 안 가져왔어.",
+      "next": "s41",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s40.mp3"
+    },
+    "s41": {
+      "speaker": "가나디",
+      "caption": "잘했어. 그럼 오늘은 뭐 하고 놀까?",
+      "next": "s42",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s41.mp3"
+    },
+    "s42": {
+      "speaker": "미미치",
+      "caption": "어제 네가 독창한다던 거. 거기서부터 다시 해 봐.",
+      "next": "s43",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s42.mp3"
+    },
+    "s43": {
+      "speaker": "가나디",
+      "caption": "…소리 안 나는데요? 여보세요? 여보세요?",
+      "next": "s44",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s43.mp3"
+    },
+    "s44": {
+      "speaker": "치이카와",
+      "caption": "가나디. 네가 음소거 버튼 누르는 거 다 보였어.",
+      "next": "s45",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s44.mp3"
+    },
+    "s45": {
+      "speaker": "치이카와",
+      "caption": "♪ 내일도 내 옆에… ♪",
+      "next": "s46",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s45.mp3"
+    },
+    "s46": {
+      "speaker": "미미치",
+      "caption": "♪ 내일도 내 옆에… ♪",
+      "next": "s47",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s46.mp3"
+    },
+    "s47": {
+      "speaker": "가나디",
+      "caption": "♪ 내일도 내 여어어업에! ♪",
+      "chapter": "처음의 사진 부스 · 졸업식 날",
+      "pose": "none",
+      "audio": "audio/s47.mp3"
+    }
+  }
+}

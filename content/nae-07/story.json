@@ -1,0 +1,309 @@
+{
+  "format": 1,
+  "id": "nae-07",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "7화. 졸업식 끝나면 나, 여기 없어",
+  "summary": "사실 · 해석 · 맥락 · 의도",
+  "start": "s1",
+  "terms": [
+    "사실",
+    "해석",
+    "맥락",
+    "의도"
+  ],
+  "word": {
+    "term": "사실",
+    "meaning": "실제로 일어났거나 확인할 수 있는 일",
+    "example": "편지에 쓰인 사실과 가나디가 짐작한 마음은 다를 수 있어."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "가나디",
+      "caption": "미미치. 이거 왜 가는 표만 있어?",
+      "next": "s2",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s1.mp3"
+    },
+    "s2": {
+      "speaker": "미미치",
+      "caption": "…그거 이리 줘.",
+      "next": "s3",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s2.mp3"
+    },
+    "s3": {
+      "speaker": "치이카와",
+      "caption": "오늘 오후 세 시잖아. 졸업식 끝나자마자 어디 가?",
+      "next": "s4",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s3.mp3"
+    },
+    "s4": {
+      "speaker": "미미치",
+      "caption": "이사 가. 바다 건너서, 기차 두 번 더 타는 데로.",
+      "next": "s5",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s4.mp3"
+    },
+    "s5": {
+      "speaker": "가나디",
+      "caption": "너 아까 내일도 놀자니까… ‘나도’ 그랬잖아.",
+      "next": "s6",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s5.mp3"
+    },
+    "s6": {
+      "speaker": "미미치",
+      "caption": "아침부터 몇 번을 말하려고 했는데, 그게…",
+      "next": "s7",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s6.mp3"
+    },
+    "s7": {
+      "speaker": "가나디",
+      "caption": "우린 벌써 만나기 싫어졌구나.",
+      "next": "s8",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s7.mp3"
+    },
+    "s8": {
+      "speaker": "미미치",
+      "caption": "내가 언제 그랬어?",
+      "next": "s9",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s8.mp3"
+    },
+    "s9": {
+      "speaker": "가나디",
+      "caption": "둘 다 오지 말라며!",
+      "next": "s10",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s9.mp3"
+    },
+    "s10": {
+      "speaker": "치이카와",
+      "caption": "…나, 이럴 때 맨날 사진 찍자고 했는데.",
+      "next": "s11",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s10.mp3"
+    },
+    "s11": {
+      "speaker": "미미치",
+      "caption": "알아. 우리 싸우면 꼭 제일 웃긴 얼굴로 찍었어.",
+      "next": "s12",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s11.mp3"
+    },
+    "s12": {
+      "speaker": "치이카와",
+      "caption": "사실 무슨 말을 해야 할지 몰랐어. 카메라 뒤에 있으면 내 얼굴도 안 보이고.",
+      "next": "s13",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s12.mp3"
+    },
+    "s13": {
+      "speaker": "가나디",
+      "caption": "그럼 넌 저 편지 어떻게 읽혀?",
+      "next": "s14",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s13.mp3"
+    },
+    "s14": {
+      "speaker": "치이카와",
+      "caption": "‘오지 마’라고 쓴 건 사실이야. ‘우릴 싫어해’는 네 해석이고.",
+      "next": "s15",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s14.mp3"
+    },
+    "s15": {
+      "speaker": "미미치",
+      "caption": "읽어도 돼. 거기 접힌 데도 펴 봐.",
+      "next": "s16",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s15.mp3"
+    },
+    "s16": {
+      "speaker": "가나디",
+      "caption": "‘지난번에 치이카와가 일주일 캠프 가던 날, 나는 역에서 집까지 울면서 걸었다.’",
+      "next": "s17",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s16.mp3"
+    },
+    "s17": {
+      "speaker": "치이카와",
+      "caption": "‘이번엔 내가 떠나는 쪽이다.’",
+      "next": "s18",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s17.mp3"
+    },
+    "s18": {
+      "speaker": "치이카와",
+      "caption": "‘너희가 손을 흔들면 난 기차에서 내려 버릴 것 같다.’",
+      "next": "s19",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s18.mp3"
+    },
+    "s19": {
+      "speaker": "가나디",
+      "caption": "‘그러니까 둘 다 역에 오지 마.’",
+      "next": "s20",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s19.mp3"
+    },
+    "s20": {
+      "speaker": "미미치",
+      "caption": "…다 쓰고도 못 줬어.",
+      "next": "s21",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s20.mp3"
+    },
+    "s21": {
+      "speaker": "치이카와",
+      "caption": "앞뒤 맥락을 보니까, 가나디가 처음 읽은 것하고 좀 달라.",
+      "next": "s22",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s21.mp3"
+    },
+    "s22": {
+      "speaker": "가나디",
+      "caption": "미미치가 어떤 의도로 썼는지… 나 이제 조금 알 것 같아.",
+      "next": "s23",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s22.mp3"
+    },
+    "s23": {
+      "speaker": "잠깐!",
+      "caption": "편지 전체를 읽었을 때, 미미치가 쓴 마지막 문장의 의도에 가장 가까운 것은?",
+      "hint": "미미치는 역에서 손을 흔드는 친구들을 보면 자기가 어떻게 할 거라고 썼지?",
+      "choices": [
+        {
+          "label": "오지 말라고 썼지만 사실은 둘이 몰래 따라오길 바란다.",
+          "to": "s23"
+        },
+        {
+          "label": "친구들과 헤어지는 게 벅차서 역에서 작별하는 건 피하고 싶다.",
+          "to": "s24"
+        },
+        {
+          "label": "이미 새 친구가 생겨서 두 친구와 연락을 끊고 싶다.",
+          "to": "s23"
+        }
+      ],
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s23.mp3"
+    },
+    "s24": {
+      "speaker": "잠깐!",
+      "caption": "지난번에도 울며 집에 갔고 이번에는 기차에서 내릴 것 같다고 했다. 새 친구나 몰래 따라오길 바란다는 내용은 없다.",
+      "nextLabel": "이어서 보기",
+      "next": "s25",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s24.mp3"
+    },
+    "s25": {
+      "speaker": "가나디",
+      "caption": "그럼 역에는 안 갈게. 대신… 너 진짜로 어떻게 인사하고 싶어?",
+      "next": "s26",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s25.mp3"
+    },
+    "s26": {
+      "speaker": "미미치",
+      "caption": "평소처럼 하고 싶어. 운동장에서 그네 타고, 신발에 모래 다 들어가고.",
+      "next": "s27",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s26.mp3"
+    },
+    "s27": {
+      "speaker": "치이카와",
+      "caption": "그다음에?",
+      "next": "s28",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s27.mp3"
+    },
+    "s28": {
+      "speaker": "미미치",
+      "caption": "평소처럼 ‘내일 봐’ 해 줘. 근데 이번엔 그 말이 진짜였으면 좋겠어.",
+      "next": "s29",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s28.mp3"
+    },
+    "s29": {
+      "speaker": "가나디",
+      "caption": "그럼 내일 저녁 여덟 시에 영상 통화. 이 칸이 너. 여긴 나.",
+      "next": "s30",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s29.mp3"
+    },
+    "s30": {
+      "speaker": "치이카와",
+      "caption": "난 왜 이렇게 조그매?",
+      "next": "s31",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s30.mp3"
+    },
+    "s31": {
+      "speaker": "가나디",
+      "caption": "네 칸에 카메라도 그려야 되거든.",
+      "next": "s32",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s31.mp3"
+    },
+    "s32": {
+      "speaker": "미미치",
+      "caption": "…치이카와. 내일은 카메라 없이 네 얼굴만 보여 줘.",
+      "next": "s33",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s32.mp3"
+    },
+    "s33": {
+      "speaker": "가나디",
+      "caption": "지금 14분이야! 우리 진지한 얘기 하느라 3분밖에 안 남았어!",
+      "next": "s34",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s33.mp3"
+    },
+    "s34": {
+      "speaker": "미미치",
+      "caption": "뛰어! 나 오늘 헤어질 준비는 해 왔어도, 저 탑에서 살 준비는 안 해 왔어!",
+      "chapter": "꼭대기에서 멈춘 대관람차",
+      "pose": "none",
+      "audio": "audio/s34.mp3"
+    }
+  }
+}

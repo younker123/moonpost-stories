@@ -36,6 +36,19 @@
       "description": "단서를 찾고 망곰이와 함께 사건을 풀어 봐!",
       "prefix": "case-",
       "books": ["case-01", "case-02", "case-03", "case-04", "case-05", "case-06", "case-07"]
+    },
+    {
+      "id": "nae",
+      "label": "내일네컷",
+      "icon": "movie",
+      "color": "#654095",
+      "layout": "wide",
+      "eyebrow": "초등 6학년   ·   논리와 추리",
+      "title": "내일네컷",
+      "description": "내일 찍을 사진이 오늘 나왔다! 치이카와, 가나디, 미미치와 함께 사진 속 비밀을 풀어 봐.",
+      "banner": "nae.jpg",
+      "prefix": "nae-",
+      "books": ["nae-01", "nae-02", "nae-03", "nae-04", "nae-05", "nae-06", "nae-07", "nae-08", "nae-09", "nae-10"]
     }
   ]
 }

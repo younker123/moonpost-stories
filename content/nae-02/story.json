@@ -1,0 +1,269 @@
+{
+  "format": 1,
+  "id": "nae-02",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "2화. 소리 안 지르면 선로가 끝난다",
+  "summary": "가설 · 검증 · 원인 · 결과",
+  "start": "s1",
+  "terms": [
+    "가설",
+    "검증",
+    "원인",
+    "결과"
+  ],
+  "word": {
+    "term": "가설",
+    "meaning": "맞는지 시험해 볼 수 있게 세운 임시 설명",
+    "example": "소리를 내면 선로가 생긴다는 가설을 어떻게 시험할까?"
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "가나디",
+      "caption": "잠깐! 나 아직 졸업도 못 했어어어!",
+      "next": "s2",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s1.mp3"
+    },
+    "s2": {
+      "speaker": "미미치",
+      "caption": "방금 네가 소리 지르니까 길이 생겼어!",
+      "next": "s3",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s2.mp3"
+    },
+    "s3": {
+      "speaker": "치이카와",
+      "caption": "가나디, 한 번 더!",
+      "next": "s4",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s3.mp3"
+    },
+    "s4": {
+      "speaker": "가나디",
+      "caption": "으아아아악!",
+      "next": "s5",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s4.mp3"
+    },
+    "s5": {
+      "speaker": "가나디",
+      "caption": "내 비명이 이렇게 쓸모 있을 줄이야.",
+      "next": "s6",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s5.mp3"
+    },
+    "s6": {
+      "speaker": "미미치",
+      "caption": "좋아. 시계탑까지 계속 질러!",
+      "next": "s7",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s6.mp3"
+    },
+    "s7": {
+      "speaker": "가나디",
+      "caption": "나 지금부터 목소리 아껴야 돼. 나 졸업식 때 독창이야!",
+      "next": "s8",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s7.mp3"
+    },
+    "s8": {
+      "speaker": "치이카와",
+      "caption": "거울 봐. 가나디, 소리 지를 때 손도 같이 들었어.",
+      "next": "s9",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s8.mp3"
+    },
+    "s9": {
+      "speaker": "가나디",
+      "caption": "무서우면 원래 손이 귀를 버리고 도망가.",
+      "next": "s10",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s9.mp3"
+    },
+    "s10": {
+      "speaker": "미미치",
+      "caption": "그럼 가설이 둘이네. 소리가 선로를 만든다. 아니면 두 손을 들면 생긴다.",
+      "next": "s11",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s10.mp3"
+    },
+    "s11": {
+      "speaker": "치이카와",
+      "caption": "아까는 둘 다 했어. 뭘 해도 결과가 똑같았고.",
+      "next": "s12",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s11.mp3"
+    },
+    "s12": {
+      "speaker": "가나디",
+      "caption": "그럼 이번엔 셋이 일어나서 노래도 부르고 춤도 춰 보자!",
+      "next": "s13",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s12.mp3"
+    },
+    "s13": {
+      "speaker": "미미치",
+      "caption": "얌전히 앉아 계세요, 독창 선생님.",
+      "next": "s14",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s13.mp3"
+    },
+    "s14": {
+      "speaker": "치이카와",
+      "caption": "소리가 없어도 되는지부터 검증해 보자. 어떻게 할까?",
+      "next": "s15",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s14.mp3"
+    },
+    "s15": {
+      "speaker": "잠깐!",
+      "caption": "소리를 내지 않아도 두 손만 들면 길이 생기는지 알아보려면?",
+      "hint": "확인할 행동 하나만 남겨. 이번에 없어야 하는 건 뭐였지?",
+      "choices": [
+        {
+          "label": "가만히 앉아 비명만 지른다.",
+          "to": "s15"
+        },
+        {
+          "label": "더 크게 소리치며 양손을 든다.",
+          "to": "s15"
+        },
+        {
+          "label": "모두 조용히 있고 가나디만 양손을 든다.",
+          "to": "s16"
+        }
+      ],
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s15.mp3"
+    },
+    "s16": {
+      "speaker": "잠깐!",
+      "caption": "소리를 뺀 채 양손을 드는 행동만 남기면, 그 행동만으로도 선로가 생기는지 볼 수 있다.",
+      "nextLabel": "이어서 보기",
+      "next": "s17",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s16.mp3"
+    },
+    "s17": {
+      "speaker": "가나디",
+      "caption": "…나 지금 속으로만 소리 질렀는데.",
+      "next": "s18",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s17.mp3"
+    },
+    "s18": {
+      "speaker": "치이카와",
+      "caption": "비명을 안 질러도 생겨! 이번엔 손은 내리고 소리만 내 봐.",
+      "next": "s19",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s18.mp3"
+    },
+    "s19": {
+      "speaker": "가나디",
+      "caption": "아아아아아!",
+      "next": "s20",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s19.mp3"
+    },
+    "s20": {
+      "speaker": "미미치",
+      "caption": "이 정도면 합창단도 붙을 텐데. 한 칸도 안 생겨.",
+      "next": "s21",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s20.mp3"
+    },
+    "s21": {
+      "speaker": "치이카와",
+      "caption": "적어도 여기선 비명만으로는 안 돼. 손을 드는 게 길이 생긴 원인 같아.",
+      "next": "s22",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s21.mp3"
+    },
+    "s22": {
+      "speaker": "가나디",
+      "caption": "양손 계속 들고 있으면 되겠네?",
+      "next": "s23",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s22.mp3"
+    },
+    "s23": {
+      "speaker": "가나디",
+      "caption": "아, 이거 한 번 들 때마다 열 칸이야!",
+      "next": "s24",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s23.mp3"
+    },
+    "s24": {
+      "speaker": "미미치",
+      "caption": "그럼 번갈아 하자. 치이카와, 나, 가나디. 박자 놓치면 안 돼!",
+      "next": "s25",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s24.mp3"
+    },
+    "s25": {
+      "speaker": "치이카와",
+      "caption": "하나, 둘, 셋! 하나, 둘, 셋!",
+      "next": "s26",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s25.mp3"
+    },
+    "s26": {
+      "speaker": "가나디",
+      "caption": "됐다! 나 졸업식 독창 할 수 있어!",
+      "next": "s27",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s26.mp3"
+    },
+    "s27": {
+      "speaker": "미미치",
+      "caption": "근데 너 독창 무슨 노래야?",
+      "next": "s28",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s27.mp3"
+    },
+    "s28": {
+      "speaker": "가나디",
+      "caption": "…나 지금 너무 무서워서 잊어버렸어.",
+      "next": "s29",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s28.mp3"
+    },
+    "s29": {
+      "speaker": "치이카와",
+      "caption": "미미치! 첫 번째 사진이야!",
+      "chapter": "구름 위 롤러코스터",
+      "pose": "none",
+      "audio": "audio/s29.mp3"
+    }
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "format": 1,
+  "id": "nae-01",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "1화. 내일 새벽, 네가 날 밀어",
+  "summary": "관찰 · 추측 · 근거 · 판단",
+  "start": "s1",
+  "terms": [
+    "관찰",
+    "추측",
+    "근거",
+    "판단"
+  ],
+  "word": {
+    "term": "관찰",
+    "meaning": "눈이나 귀로 자세히 살펴 알아내는 일",
+    "example": "사진 속 가나디의 앞발이 어디에 닿았는지 관찰해 봐."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "치이카와",
+      "caption": "가나디. 내일 새벽 0시 17분에… 넌 왜 날 밀어?",
+      "next": "s2",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s1.mp3"
+    },
+    "s2": {
+      "speaker": "가나디",
+      "caption": "뭐?",
+      "next": "s3",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s2.mp3"
+    },
+    "s3": {
+      "speaker": "치이카와",
+      "caption": "여기 봐. 네가 웃으면서 날 밀잖아.",
+      "next": "s4",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s3.mp3"
+    },
+    "s4": {
+      "speaker": "가나디",
+      "caption": "내 얼굴 좀 봐. 이건 웃는 게 아니라…",
+      "next": "s5",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s4.mp3"
+    },
+    "s5": {
+      "speaker": "미미치",
+      "caption": "잠깐. 우리 아직 사진 찍는 돈도 안 넣었어.",
+      "next": "s6",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s5.mp3"
+    },
+    "s6": {
+      "speaker": "가나디",
+      "caption": "이거 장난이지? 치이카와, 네가 꾸민 거지?",
+      "next": "s7",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s6.mp3"
+    },
+    "s7": {
+      "speaker": "치이카와",
+      "caption": "나도 그랬으면 좋겠어. 마지막 장 좀 봐.",
+      "next": "s8",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s7.mp3"
+    },
+    "s8": {
+      "speaker": "미미치",
+      "caption": "0시 20분. 우리 둘만 돌아왔어.",
+      "next": "s9",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s8.mp3"
+    },
+    "s9": {
+      "speaker": "가나디",
+      "caption": "그럼 내가 진짜로…?",
+      "next": "s10",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s9.mp3"
+    },
+    "s10": {
+      "speaker": "치이카와",
+      "caption": "나 여기 있는데. 사진 한 장 봤다고 벌써 그렇게 울면 어떡해.",
+      "next": "s11",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s10.mp3"
+    },
+    "s11": {
+      "speaker": "가나디",
+      "caption": "안 울어. 지금 코가 눈으로 나오는 거야.",
+      "next": "s12",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s11.mp3"
+    },
+    "s12": {
+      "speaker": "가나디",
+      "caption": "어? 너도 날 지우잖아!",
+      "next": "s13",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s12.mp3"
+    },
+    "s13": {
+      "speaker": "미미치",
+      "caption": "난 빨간 줄을 가위로 자르고 있어. 우리 우정 오늘 왜 이래?",
+      "next": "s14",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s13.mp3"
+    },
+    "s14": {
+      "speaker": "치이카와",
+      "caption": "일단 셋째 장부터. 미미치, 네가 관찰한 걸 딱 한 가지만 말해 줘.",
+      "next": "s15",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s14.mp3"
+    },
+    "s15": {
+      "speaker": "미미치",
+      "caption": "가나디의 앞발이 네 등에 닿아 있어.",
+      "next": "s16",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s15.mp3"
+    },
+    "s16": {
+      "speaker": "치이카와",
+      "caption": "응. 근데 ‘가나디가 일부러 나를 떨어뜨리려 해’도 보여?",
+      "next": "s17",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s16.mp3"
+    },
+    "s17": {
+      "speaker": "가나디",
+      "caption": "그게 보이면 내가 진짜 억울하지.",
+      "next": "s18",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s17.mp3"
+    },
+    "s18": {
+      "speaker": "미미치",
+      "caption": "그러네. 마음까지 읽었다는 건 내 추측이야.",
+      "next": "s19",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s18.mp3"
+    },
+    "s19": {
+      "speaker": "가나디",
+      "caption": "야, 불꽃이 공중에 멈췄어!",
+      "next": "s20",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s19.mp3"
+    },
+    "s20": {
+      "speaker": "미미치",
+      "caption": "사진을 내리면… 펑! 다시 들면… 멈춰! 우리 셋은 계속 말할 수 있는데?",
+      "next": "s21",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s20.mp3"
+    },
+    "s21": {
+      "speaker": "치이카와",
+      "caption": "잠깐만 이대로 있자. 생각할 시간이 필요해.",
+      "next": "s22",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s21.mp3"
+    },
+    "s22": {
+      "speaker": "치이카와",
+      "caption": "그럼 마지막 장은? 우리가 겁먹은 데도 근거는 있잖아.",
+      "next": "s23",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s22.mp3"
+    },
+    "s23": {
+      "speaker": "잠깐!",
+      "caption": "마지막 사진 한 장만 보고 확실히 말할 수 있는 건 뭘까?",
+      "hint": "사진 위에 손가락을 대고 짚을 수 있는 것만 골라 봐.",
+      "choices": [
+        {
+          "label": "시계탑에서 치이카와가 떨어졌다.",
+          "to": "s23"
+        },
+        {
+          "label": "사진 한가운데에서 두 친구가 울고 있다.",
+          "to": "s24"
+        },
+        {
+          "label": "가나디와 미미치는 치이카와 때문에 울었다.",
+          "to": "s23"
+        }
+      ],
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s23.mp3"
+    },
+    "s24": {
+      "speaker": "잠깐!",
+      "caption": "한가운데서 우는 두 친구는 직접 확인할 수 있다. 그 직전에 일어난 일이나 눈물이 난 이유는 한 장만으로 알 수 없다.",
+      "nextLabel": "이어서 보기",
+      "next": "s25",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s24.mp3"
+    },
+    "s25": {
+      "speaker": "가나디",
+      "caption": "둘이 보인다는 거랑… 둘만 돌아왔다는 거랑 다르네.",
+      "next": "s26",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s25.mp3"
+    },
+    "s26": {
+      "speaker": "미미치",
+      "caption": "응. ‘만’을 어디 붙이느냐에 따라 이렇게 무서울 줄이야.",
+      "next": "s27",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s26.mp3"
+    },
+    "s27": {
+      "speaker": "치이카와",
+      "caption": "나도 미안해. 네가 왜 그랬는지 너무 빨리 판단했어.",
+      "next": "s28",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s27.mp3"
+    },
+    "s28": {
+      "speaker": "가나디",
+      "caption": "또 끈! 네가 찍으면 맨날 사진 귀퉁이에 빨간 게 나와.",
+      "next": "s29",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s28.mp3"
+    },
+    "s29": {
+      "speaker": "치이카와",
+      "caption": "알아. 졸업 기념으로 오늘은 진짜 잘 찍을게. 하나, 둘…",
+      "next": "s30",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s29.mp3"
+    },
+    "s30": {
+      "speaker": "치이카와",
+      "caption": "안 돼! 거기 우리 1학년 때부터 찍은 사진 다 들었단 말이야!",
+      "next": "s31",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s30.mp3"
+    },
+    "s31": {
+      "speaker": "미미치",
+      "caption": "‘분실물은 시계탑 꼭대기에서 찾으세요. 0시 20분에 보관함을 비웁니다.’",
+      "next": "s32",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s31.mp3"
+    },
+    "s32": {
+      "speaker": "가나디",
+      "caption": "그 시계탑? 내가 널 미는 데?",
+      "next": "s33",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s32.mp3"
+    },
+    "s33": {
+      "speaker": "치이카와",
+      "caption": "…나 저기 가기 무서워.",
+      "next": "s34",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s33.mp3"
+    },
+    "s34": {
+      "speaker": "가나디",
+      "caption": "그럼 내 앞에 타. 내 두 손이 어디 있는지 계속 보이게.",
+      "next": "s35",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s34.mp3"
+    },
+    "s35": {
+      "speaker": "치이카와",
+      "caption": "아니. 옆에 타 줘. 나 손잡아야 돼.",
+      "chapter": "졸업 전날 밤 · 무인 사진 부스",
+      "pose": "none",
+      "audio": "audio/s35.mp3"
+    }
+  }
+}

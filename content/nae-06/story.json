@@ -1,0 +1,293 @@
+{
+  "format": 1,
+  "id": "nae-06",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "6화. 내가 가나디를 지웠다",
+  "summary": "전제 · 모순 · 소거 · 결론",
+  "start": "s1",
+  "terms": [
+    "전제",
+    "모순",
+    "소거",
+    "결론"
+  ],
+  "word": {
+    "term": "전제",
+    "meaning": "생각을 이어 갈 때 바탕으로 삼는 내용",
+    "example": "참인 문장이 하나라는 전제에서 출발해 보자."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "가나디",
+      "caption": "♪ 내일도 내 옆에, 내일도 내 여어어업에… ♪",
+      "next": "s2",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s1.mp3"
+    },
+    "s2": {
+      "speaker": "가나디",
+      "caption": "아악! 제발 꺼! 마지막에 음이 세 갈래로 찢어진단 말이야!",
+      "next": "s3",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s2.mp3"
+    },
+    "s3": {
+      "speaker": "미미치",
+      "caption": "근데 이 노래, 나 들어 봤어. 우리 처음 만난 날 네가 책상 밑에서 불렀잖아.",
+      "next": "s4",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s3.mp3"
+    },
+    "s4": {
+      "speaker": "가나디",
+      "caption": "어떻게 알아? 너 그때 나한테 한마디도 안 했는데.",
+      "next": "s5",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s4.mp3"
+    },
+    "s5": {
+      "speaker": "미미치",
+      "caption": "같이 불러도 되냐고 물어보고 싶어서 종 칠 때까지 네 옆에 있었어.",
+      "next": "s6",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s5.mp3"
+    },
+    "s6": {
+      "speaker": "치이카와",
+      "caption": "네가 지운 노래, 내 카메라에도 남아 있었나 봐.",
+      "next": "s7",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s6.mp3"
+    },
+    "s7": {
+      "speaker": "치이카와",
+      "caption": "내가 그날 운동장에서부터 계속 동영상을 찍었거든.",
+      "next": "s8",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s7.mp3"
+    },
+    "s8": {
+      "speaker": "가나디",
+      "caption": "그럼 마지막에 내가 한 말도… 남았어?",
+      "next": "s9",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s8.mp3"
+    },
+    "s9": {
+      "speaker": "치이카와",
+      "caption": "들어 볼래?",
+      "next": "s10",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s9.mp3"
+    },
+    "s10": {
+      "speaker": "가나디",
+      "caption": "응. 나 이제 그 말, 너희한테 들려주고 싶어.",
+      "next": "s11",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s10.mp3"
+    },
+    "s11": {
+      "speaker": "미미치",
+      "caption": "셋 중 하나가 원본이야. 나머지 둘은 노래 끝에서 끊긴 복사본이래.",
+      "next": "s12",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s11.mp3"
+    },
+    "s12": {
+      "speaker": "치이카와",
+      "caption": "원본만 마지막 말까지 들어 있구나.",
+      "next": "s13",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s12.mp3"
+    },
+    "s13": {
+      "speaker": "가나디",
+      "caption": "보관할 거 하나를 홈에 넣고 발판을 밟으면, 나머지 둘이 지워져.",
+      "next": "s14",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s13.mp3"
+    },
+    "s14": {
+      "speaker": "치이카와",
+      "caption": "첫째. ‘원본은 3번에 있다.’",
+      "next": "s15",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s14.mp3"
+    },
+    "s15": {
+      "speaker": "미미치",
+      "caption": "둘째. ‘원본은 3번에 없다.’",
+      "next": "s16",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s15.mp3"
+    },
+    "s16": {
+      "speaker": "가나디",
+      "caption": "셋째. ‘원본은 1번에 없다.’ …잠깐, 다시 읽을래.",
+      "next": "s17",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s16.mp3"
+    },
+    "s17": {
+      "speaker": "치이카와",
+      "caption": "우리의 전제는 참인 문장이 딱 하나라는 거야.",
+      "next": "s18",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s17.mp3"
+    },
+    "s18": {
+      "speaker": "미미치",
+      "caption": "3번에 있으면서 동시에 3번에 없을 수는 없어. 그건 모순이니까.",
+      "next": "s19",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s18.mp3"
+    },
+    "s19": {
+      "speaker": "가나디",
+      "caption": "그럼 첫째랑 둘째 중 하나는 무조건 참이네? 어디에 있든!",
+      "next": "s20",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s19.mp3"
+    },
+    "s20": {
+      "speaker": "치이카와",
+      "caption": "맞아. 그 두 문장에서 참 하나를 벌써 다 썼어.",
+      "next": "s21",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s20.mp3"
+    },
+    "s21": {
+      "speaker": "미미치",
+      "caption": "셋째 문장은 이제 어떻게 돼야 하지?",
+      "next": "s22",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s21.mp3"
+    },
+    "s22": {
+      "speaker": "잠깐!",
+      "caption": "마지막 말까지 남기려면 몇 번 구슬을 보관해야 할까?",
+      "hint": "셋째 문장 ‘원본은 1번에 없다’가 거짓이라면, 원본은 어디 있을까?",
+      "choices": [
+        {
+          "label": "1번 구슬",
+          "to": "s23"
+        },
+        {
+          "label": "2번 구슬",
+          "to": "s22"
+        },
+        {
+          "label": "3번 구슬",
+          "to": "s22"
+        }
+      ],
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s22.mp3"
+    },
+    "s23": {
+      "speaker": "잠깐!",
+      "caption": "첫째와 둘째 중 하나는 반드시 참이다. 따라서 셋째는 거짓이다. 원본이 1번에 있어야 둘째만 참이 된다.",
+      "nextLabel": "이어서 보기",
+      "next": "s24",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s23.mp3"
+    },
+    "s24": {
+      "speaker": "가나디",
+      "caption": "셋째는 거짓이야. 1번에 없다는 게 거짓이면… 1번에 있다는 거잖아!",
+      "next": "s25",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s24.mp3"
+    },
+    "s25": {
+      "speaker": "미미치",
+      "caption": "2번이랑 3번은 소거! 내 결론도 1번!",
+      "next": "s26",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s25.mp3"
+    },
+    "s26": {
+      "speaker": "치이카와",
+      "caption": "…가나디?",
+      "next": "s27",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s26.mp3"
+    },
+    "s27": {
+      "speaker": "가나디",
+      "caption": "여기 있어. 어, 저 소리 좀 키워 봐.",
+      "next": "s28",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s27.mp3"
+    },
+    "s28": {
+      "speaker": "가나디",
+      "caption": "저기… 치이카와, 미미치. 나랑 내일도 같이 놀래?",
+      "next": "s29",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s28.mp3"
+    },
+    "s29": {
+      "speaker": "치이카와",
+      "caption": "응!",
+      "next": "s30",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s29.mp3"
+    },
+    "s30": {
+      "speaker": "미미치",
+      "caption": "나도! …대답하는 데 6년이나 걸렸네.",
+      "next": "s31",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s30.mp3"
+    },
+    "s31": {
+      "speaker": "가나디",
+      "caption": "야, 이거 내 졸업식 독창으로 할래. 생각났어. 내가 왜 이 노래를 골랐는지.",
+      "next": "s32",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s31.mp3"
+    },
+    "s32": {
+      "speaker": "치이카와",
+      "caption": "근데 미미치, 너 아까부터 왜 자꾸 졸업식 얘기만 나오면 딴 데 봐?",
+      "chapter": "기억 보관실 · 유리 구슬 세 개",
+      "pose": "none",
+      "audio": "audio/s32.mp3"
+    }
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "format": 1,
+  "id": "nae-03",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "3화. 미미치, 빨간 줄을 잘라!",
+  "summary": "대조 · 반면에 · 전자 · 후자",
+  "start": "s1",
+  "terms": [
+    "대조",
+    "반면에",
+    "전자",
+    "후자"
+  ],
+  "word": {
+    "term": "대조",
+    "meaning": "서로 다른 점이 드러나게 나란히 놓는 것",
+    "example": "두 줄이 하는 일을 대조하면 어떤 줄을 잘라야 할지 알 수 있어."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "치이카와",
+      "caption": "미미치! 빨간 줄 잘라! 빨리!",
+      "next": "s2",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s1.mp3"
+    },
+    "s2": {
+      "speaker": "미미치",
+      "caption": "빨간 줄이 두 개야!",
+      "next": "s3",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s2.mp3"
+    },
+    "s3": {
+      "speaker": "가나디",
+      "caption": "한 개는 바구니를 매단 줄이야. 그거 끊으면 우린 딸기 맛 돼!",
+      "next": "s4",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s3.mp3"
+    },
+    "s4": {
+      "speaker": "미미치",
+      "caption": "나까지 딸기 맛 될 뻔했네!",
+      "next": "s5",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s4.mp3"
+    },
+    "s5": {
+      "speaker": "치이카와",
+      "caption": "그럼 가위는?",
+      "next": "s6",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s5.mp3"
+    },
+    "s6": {
+      "speaker": "미미치",
+      "caption": "내 왼손에 꽉 쥐고 있지!",
+      "next": "s7",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s6.mp3"
+    },
+    "s7": {
+      "speaker": "가나디",
+      "caption": "그건 내 귀야. 가위는 네 오른손에 있어.",
+      "next": "s8",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s7.mp3"
+    },
+    "s8": {
+      "speaker": "미미치",
+      "caption": "일단 가위를 잡아 줘. 여기 글씨가 설탕에 덮였어.",
+      "next": "s9",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s8.mp3"
+    },
+    "s9": {
+      "speaker": "치이카와",
+      "caption": "내가 읽을게. ‘별표 줄은 바구니를 받친다.’",
+      "next": "s10",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s9.mp3"
+    },
+    "s10": {
+      "speaker": "치이카와",
+      "caption": "‘반면에 줄무늬 줄은 바구니를 공장으로 끌어당긴다.’",
+      "next": "s11",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s10.mp3"
+    },
+    "s11": {
+      "speaker": "가나디",
+      "caption": "밑에 더 있어. ‘회전통에 끌려갈 때는 전자를 남기고 후자를 끊으시오.’",
+      "next": "s12",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s11.mp3"
+    },
+    "s12": {
+      "speaker": "미미치",
+      "caption": "전자? 전기 통하는 줄이 있어?",
+      "next": "s13",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s12.mp3"
+    },
+    "s13": {
+      "speaker": "가나디",
+      "caption": "전기? 방금 내 귀 쥘 땐 안 찌릿했는데.",
+      "next": "s14",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s13.mp3"
+    },
+    "s14": {
+      "speaker": "치이카와",
+      "caption": "여기선 두 줄이 하는 일을 대조하고 있잖아. ‘반면에’ 앞하고 뒤로.",
+      "next": "s15",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s14.mp3"
+    },
+    "s15": {
+      "speaker": "미미치",
+      "caption": "아, 먼저 설명한 쪽이 전자! 그러면 후자는… 내 오른쪽!",
+      "next": "s16",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s15.mp3"
+    },
+    "s16": {
+      "speaker": "미미치",
+      "caption": "으악! 이제 오른쪽이 별표야. 어떡해?",
+      "next": "s17",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s16.mp3"
+    },
+    "s17": {
+      "speaker": "잠깐!",
+      "caption": "미미치가 끊어야 할 ‘후자’는 어느 줄일까?",
+      "hint": "안내판을 다시 읽어 봐. 바구니가 돌아도 문장의 순서는 그대로야.",
+      "choices": [
+        {
+          "label": "지금 오른쪽에 있는 별표 줄",
+          "to": "s17"
+        },
+        {
+          "label": "두 번째로 설명한 줄무늬 줄",
+          "to": "s18"
+        },
+        {
+          "label": "회전통에서 더 멀리 있는 줄",
+          "to": "s17"
+        }
+      ],
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s17.mp3"
+    },
+    "s18": {
+      "speaker": "잠깐!",
+      "caption": "두 번째로 설명한 줄무늬 줄이 후자다. 서 있는 방향이 바뀌어도 두 줄을 설명한 순서는 달라지지 않는다.",
+      "nextLabel": "이어서 보기",
+      "next": "s19",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s18.mp3"
+    },
+    "s19": {
+      "speaker": "미미치",
+      "caption": "줄무늬! 하얀 줄이 빙빙 감긴 쪽!",
+      "next": "s20",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s19.mp3"
+    },
+    "s20": {
+      "speaker": "가나디",
+      "caption": "와아아! 우리 살았어! …근데 나 왜 한쪽만 푹신하지?",
+      "next": "s21",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s20.mp3"
+    },
+    "s21": {
+      "speaker": "치이카와",
+      "caption": "네 왼쪽 귀에 솜사탕이 이만큼 붙었어.",
+      "next": "s22",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s21.mp3"
+    },
+    "s22": {
+      "speaker": "가나디",
+      "caption": "잠깐만. 이건 나중에 먹게 그대로 둬.",
+      "next": "s23",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s22.mp3"
+    },
+    "s23": {
+      "speaker": "미미치",
+      "caption": "사진 좀 봐. 딱 가위 끝에서 잘렸네. 이쪽에 회전통이 있었는데.",
+      "next": "s24",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s23.mp3"
+    },
+    "s24": {
+      "speaker": "치이카와",
+      "caption": "그러게. 난 네가 줄을 잘라서 우리가 떨어질 줄 알았어.",
+      "next": "s25",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s24.mp3"
+    },
+    "s25": {
+      "speaker": "미미치",
+      "caption": "난 안 자르면 너희를 잃을까 봐 손이 막 떨렸어.",
+      "next": "s26",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s25.mp3"
+    },
+    "s26": {
+      "speaker": "가나디",
+      "caption": "한 입씩만 먹어. 귀까지 가지 말고.",
+      "next": "s27",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s26.mp3"
+    },
+    "s27": {
+      "speaker": "치이카와",
+      "caption": "가나디. 방금 물 내리는 소리 들었어?",
+      "chapter": "솜사탕 공장 상공",
+      "pose": "none",
+      "audio": "audio/s27.mp3"
+    }
+  }
+}

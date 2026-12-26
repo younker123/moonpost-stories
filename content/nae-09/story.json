@@ -1,0 +1,269 @@
+{
+  "format": 1,
+  "id": "nae-09",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "9화. 가나디, 지금 나를 밀어!",
+  "summary": "추론 · 예측 · 변수 · 따라서",
+  "start": "s1",
+  "terms": [
+    "추론",
+    "예측",
+    "변수",
+    "따라서"
+  ],
+  "word": {
+    "term": "추론",
+    "meaning": "알고 있는 단서를 이어서 새로운 사실이나 가능성을 알아내는 것",
+    "example": "양말의 움직임을 보고 카메라가 어디로 갈지 추론해 봐."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "치이카와",
+      "caption": "가나디. 지금 나를 밀어 줘!",
+      "next": "s2",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s1.mp3"
+    },
+    "s2": {
+      "speaker": "가나디",
+      "caption": "싫어! 사진대로 되잖아!",
+      "next": "s3",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s2.mp3"
+    },
+    "s3": {
+      "speaker": "치이카와",
+      "caption": "그래. 저 사진대로 돼야 내가 잡을 수 있어!",
+      "next": "s4",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s3.mp3"
+    },
+    "s4": {
+      "speaker": "미미치",
+      "caption": "어? 바닥에서 발이 떨어졌는데도 안 떨어져!",
+      "next": "s5",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s4.mp3"
+    },
+    "s5": {
+      "speaker": "가나디",
+      "caption": "아, 무중력!",
+      "next": "s6",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s5.mp3"
+    },
+    "s6": {
+      "speaker": "미미치",
+      "caption": "봤지? 여기선 밀어 준 방향으로 쭉 가!",
+      "next": "s7",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s6.mp3"
+    },
+    "s7": {
+      "speaker": "치이카와",
+      "caption": "저기 카메라가 지나간다! 보관함이 움직여!",
+      "next": "s8",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s7.mp3"
+    },
+    "s8": {
+      "speaker": "가나디",
+      "caption": "카메라 보고 똑바로 밀면 되지?",
+      "next": "s9",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s8.mp3"
+    },
+    "s9": {
+      "speaker": "미미치",
+      "caption": "네가 날아가는 동안 카메라도 움직이잖아. 양말이 반대편까지 몇 초 걸렸어?",
+      "next": "s10",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s9.mp3"
+    },
+    "s10": {
+      "speaker": "치이카와",
+      "caption": "4초! 여기 벽에 이동 시간이 적혀 있어. ‘건너편까지 누구나 4초.’",
+      "next": "s11",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s10.mp3"
+    },
+    "s11": {
+      "speaker": "미미치",
+      "caption": "해에서 달까지 4초. 달에서 별까지도 4초.",
+      "next": "s12",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s11.mp3"
+    },
+    "s12": {
+      "speaker": "치이카와",
+      "caption": "같은 빠르기로 한 칸씩 움직인다고 추론할 수 있어.",
+      "next": "s13",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s12.mp3"
+    },
+    "s13": {
+      "speaker": "가나디",
+      "caption": "따라서 지금 별을 향해 보내면… 아, 도착할 땐 이미 거기 없겠네!",
+      "next": "s14",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s13.mp3"
+    },
+    "s14": {
+      "speaker": "미미치",
+      "caption": "속도가 갑자기 바뀌는 게 변수야. 일단 지금까지의 움직임으로 예측하자!",
+      "next": "s15",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s14.mp3"
+    },
+    "s15": {
+      "speaker": "치이카와",
+      "caption": "가나디. 나 너한테 맡길게.",
+      "next": "s16",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s15.mp3"
+    },
+    "s16": {
+      "speaker": "잠깐!",
+      "caption": "지금까지의 방향과 빠르기가 그대로라면 치이카와는 어느 표시를 향해 가야 할까?",
+      "hint": "치이카와가 날아가는 4초 동안 카메라도 몇 칸 움직일까?",
+      "choices": [
+        {
+          "label": "달. 카메라가 조금 전에 있던 곳",
+          "to": "s16"
+        },
+        {
+          "label": "별. 카메라가 지금 있는 곳",
+          "to": "s16"
+        },
+        {
+          "label": "구름. 카메라가 한 칸 더 가면 닿는 곳",
+          "to": "s17"
+        }
+      ],
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s16.mp3"
+    },
+    "s17": {
+      "speaker": "잠깐!",
+      "caption": "4초마다 해에서 달, 달에서 별로 한 칸씩 이동했다. 같은 움직임이 계속되면 16초에는 구름 앞에 도착한다.",
+      "nextLabel": "이어서 보기",
+      "next": "s18",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s17.mp3"
+    },
+    "s18": {
+      "speaker": "가나디",
+      "caption": "구름이야. …근데 나, 손이 너무 떨려.",
+      "next": "s19",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s18.mp3"
+    },
+    "s19": {
+      "speaker": "치이카와",
+      "caption": "아까 내가 네 표정 웃는 것처럼 보인다고 했지?",
+      "next": "s20",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s19.mp3"
+    },
+    "s20": {
+      "speaker": "가나디",
+      "caption": "응.",
+      "next": "s21",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s20.mp3"
+    },
+    "s21": {
+      "speaker": "치이카와",
+      "caption": "그 표정 한번 해 줘. 네가 웃으면 나도 덜 무서울 것 같아.",
+      "next": "s22",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s21.mp3"
+    },
+    "s22": {
+      "speaker": "가나디",
+      "caption": "손님, 구름까지 모시겠습니다. 짐은 두고 타세요!",
+      "next": "s23",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s22.mp3"
+    },
+    "s23": {
+      "speaker": "치이카와",
+      "caption": "나 짐 없는데?",
+      "next": "s24",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s23.mp3"
+    },
+    "s24": {
+      "speaker": "가나디",
+      "caption": "걱정 말이야. 두고 가!",
+      "next": "s25",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s24.mp3"
+    },
+    "s25": {
+      "speaker": "미미치",
+      "caption": "하나! 둘! 셋! 지금!",
+      "next": "s26",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s25.mp3"
+    },
+    "s26": {
+      "speaker": "가나디",
+      "caption": "치이카와! 손가락 몇 개 보여?",
+      "next": "s27",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s26.mp3"
+    },
+    "s27": {
+      "speaker": "치이카와",
+      "caption": "네 귀에 양말 한 짝 보여.",
+      "next": "s28",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s27.mp3"
+    },
+    "s28": {
+      "speaker": "가나디",
+      "caption": "멀쩡하네!",
+      "next": "s29",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s28.mp3"
+    },
+    "s29": {
+      "speaker": "미미치",
+      "caption": "잠깐. 육 년 동안 우리 셋이 같이 찍은 사진이… 하나도 없어?",
+      "chapter": "시계탑 꼭대기 · 구름 보관함",
+      "pose": "none",
+      "audio": "audio/s29.mp3"
+    }
+  }
+}

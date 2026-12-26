@@ -1,0 +1,277 @@
+{
+  "format": 1,
+  "id": "nae-04",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "4화. 도착률 100%의 수상한 워터파크",
+  "summary": "표본 · 편향 · 일반화 · 신뢰도",
+  "start": "s1",
+  "terms": [
+    "표본",
+    "편향",
+    "일반화",
+    "신뢰도"
+  ],
+  "word": {
+    "term": "표본",
+    "meaning": "전체의 특징을 알아보려고 골라 조사한 일부",
+    "example": "도착한 사람만 표본으로 고르면 못 온 사람은 빠져."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "가나디",
+      "caption": "얘들아. 좋은 소식. 내 귀에서 솜사탕 다 빠졌어.",
+      "next": "s2",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s1.mp3"
+    },
+    "s2": {
+      "speaker": "미미치",
+      "caption": "나쁜 소식은?",
+      "next": "s3",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s2.mp3"
+    },
+    "s3": {
+      "speaker": "가나디",
+      "caption": "내 엉덩이가 지금 우리 셋을 변기에 내렸어!",
+      "next": "s4",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s3.mp3"
+    },
+    "s4": {
+      "speaker": "치이카와",
+      "caption": "시계탑 가려면 거울섬에 내려야 돼!",
+      "next": "s5",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s4.mp3"
+    },
+    "s5": {
+      "speaker": "미미치",
+      "caption": "금색 미끄럼틀 봐. ‘거울섬 도착률 백 퍼센트.’",
+      "next": "s6",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s5.mp3"
+    },
+    "s6": {
+      "speaker": "가나디",
+      "caption": "파란 건 아흔 퍼센트래. 내 엉덩이는 금색을 강력히 추천합니다!",
+      "next": "s7",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s6.mp3"
+    },
+    "s7": {
+      "speaker": "치이카와",
+      "caption": "잠깐! 금색 밑에 쪼그만 글씨 있어. 한 바퀴만 더 돌자!",
+      "next": "s8",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s7.mp3"
+    },
+    "s8": {
+      "speaker": "가나디",
+      "caption": "나 벌써 같은 물 세 번 마셨어!",
+      "next": "s9",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s8.mp3"
+    },
+    "s9": {
+      "speaker": "미미치",
+      "caption": "내가 읽었어. ‘거울섬 도착 기념사진을 찍은 열 명에게 물어봄.’",
+      "next": "s10",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s9.mp3"
+    },
+    "s10": {
+      "speaker": "치이카와",
+      "caption": "뭘 물었는데?",
+      "next": "s11",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s10.mp3"
+    },
+    "s11": {
+      "speaker": "미미치",
+      "caption": "‘거울섬에 도착하셨나요?’",
+      "next": "s12",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s11.mp3"
+    },
+    "s12": {
+      "speaker": "가나디",
+      "caption": "도착 기념사진 찍으러 온 애한테 그걸 왜 물어?",
+      "next": "s13",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s12.mp3"
+    },
+    "s13": {
+      "speaker": "치이카와",
+      "caption": "딱 그거야. 표본을 어디서 골랐는지 봐. 못 온 사람은 대답할 수가 없어.",
+      "next": "s14",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s13.mp3"
+    },
+    "s14": {
+      "speaker": "미미치",
+      "caption": "파란 쪽은 ‘어제 출발한 튜브 100개 중 90개가 거울섬에 도착’.",
+      "next": "s15",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s14.mp3"
+    },
+    "s15": {
+      "speaker": "미미치",
+      "caption": "나머지는 여기로 돌아왔대.",
+      "next": "s16",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s15.mp3"
+    },
+    "s16": {
+      "speaker": "가나디",
+      "caption": "그럼 금색으로 도착한 사람은 딱 열 명뿐이야?",
+      "next": "s17",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s16.mp3"
+    },
+    "s17": {
+      "speaker": "치이카와",
+      "caption": "열 명한테 물었다고 도착한 게 딱 열 명이겠어?",
+      "next": "s18",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s17.mp3"
+    },
+    "s18": {
+      "speaker": "미미치",
+      "caption": "한 번 더 돌면 튜브가 터져. 지금 골라야 돼!",
+      "next": "s19",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s18.mp3"
+    },
+    "s19": {
+      "speaker": "잠깐!",
+      "caption": "어제 출발한 튜브 중 몇 퍼센트가 도착했는지 비교하려면 금색 쪽에 어떤 자료가 필요할까?",
+      "hint": "사진을 못 찍고 돌아온 튜브도 조사에 들어갈 수 있을까?",
+      "choices": [
+        {
+          "label": "도착 기념사진을 찍은 백 명의 대답",
+          "to": "s19"
+        },
+        {
+          "label": "어제 두 미끄럼틀에서 출발한 튜브 수의 합",
+          "to": "s19"
+        },
+        {
+          "label": "어제 금색으로 출발한 튜브 수와 그중 도착한 수",
+          "to": "s20"
+        }
+      ],
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s19.mp3"
+    },
+    "s20": {
+      "speaker": "잠깐!",
+      "caption": "전체 출발 수와 그중 도착한 수가 모두 필요하다. 도착한 사람만 더 모으면 조사 대상의 편향은 그대로 남는다.",
+      "nextLabel": "이어서 보기",
+      "next": "s21",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s20.mp3"
+    },
+    "s21": {
+      "speaker": "가나디",
+      "caption": "도착한 사람만 골랐으니까 다 도착했지. 나도 전교 1등 할 방법 찾았다.",
+      "next": "s22",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s21.mp3"
+    },
+    "s22": {
+      "speaker": "미미치",
+      "caption": "너만 시험 보게?",
+      "next": "s23",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s22.mp3"
+    },
+    "s23": {
+      "speaker": "가나디",
+      "caption": "응. 근데 꼴등도 나네.",
+      "next": "s24",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s23.mp3"
+    },
+    "s24": {
+      "speaker": "치이카와",
+      "caption": "저런 편향이 있으면 열 명을 백 명으로 늘려도 똑같아. 전체로 일반화할 수 없어.",
+      "next": "s25",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s24.mp3"
+    },
+    "s25": {
+      "speaker": "미미치",
+      "caption": "어제 기록의 신뢰도는 파란 쪽이 더 높아. 오늘도 꼭 도착할지는 모르지만.",
+      "next": "s26",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s25.mp3"
+    },
+    "s26": {
+      "speaker": "치이카와",
+      "caption": "나도 파랑에 한 표!",
+      "next": "s27",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s26.mp3"
+    },
+    "s27": {
+      "speaker": "가나디",
+      "caption": "내 엉덩이, 추천 철회! 파랑으로 간다!",
+      "next": "s28",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s27.mp3"
+    },
+    "s28": {
+      "speaker": "미미치",
+      "caption": "치이카와 하나. 나 하나. 가나디 하나, 둘, 셋…",
+      "next": "s29",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s28.mp3"
+    },
+    "s29": {
+      "speaker": "치이카와",
+      "caption": "미미치. 이제 그만 세도 돼.",
+      "next": "s30",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s29.mp3"
+    },
+    "s30": {
+      "speaker": "가나디",
+      "caption": "나 지금… 내 코가 백 개나 보여.",
+      "chapter": "소용돌이 워터파크",
+      "pose": "none",
+      "audio": "audio/s30.mp3"
+    }
+  }
+}
