@@ -1,0 +1,284 @@
+{
+  "format": 1,
+  "id": "fest-01",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "1화. 짱구가 둘인데, 한 명은 자고 있다",
+  "summary": "전제 · 모순",
+  "start": "s1",
+  "terms": [
+    "전제",
+    "모순"
+  ],
+  "word": {
+    "term": "전제",
+    "meaning": "판단을 시작할 때 먼저 맞다고 받아들이는 생각이나 조건",
+    "example": "망곰이는 화면이 생방송이라는 전제에서 출발했어."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "망그러진 곰",
+      "caption": "짱구야! 빨리 일어나! 일 분 뒤에 네 잠꼬대가 전교에 나가!",
+      "chapter": "생방송까지 1분",
+      "pose": "none",
+      "audio": "audio/s1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "짱구",
+      "caption": "나 깨어 있는데?",
+      "chapter": "생방송까지 1분",
+      "pose": "none",
+      "audio": "audio/s2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "망그러진 곰",
+      "caption": "으아악! 넌 또 누구야! 저 화면에서도 네가 자고 있잖아!",
+      "chapter": "생방송까지 1분",
+      "pose": "none",
+      "audio": "audio/s3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "리락쿠마",
+      "caption": "잠깐. 화면 속 짱구가 뭐라고 하는데?",
+      "chapter": "생방송까지 1분",
+      "pose": "none",
+      "audio": "audio/s4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "짱구",
+      "caption": "으음… 나 사실… 너희 둘한테… 비밀이…",
+      "chapter": "생방송까지 1분",
+      "pose": "none",
+      "audio": "audio/s5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "짱구",
+      "caption": "어? 내 목소리다. 야, 저거 당장 꺼!",
+      "chapter": "생방송까지 1분",
+      "pose": "none",
+      "audio": "audio/s6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "리락쿠마",
+      "caption": "됐다. 이제 우리만 볼 수 있어.",
+      "chapter": "생방송까지 1분",
+      "pose": "none",
+      "audio": "audio/s7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "짱구",
+      "caption": "나한테도 안 보이게 해 줘. 내가 뭔 말 할지 나도 몰라.",
+      "chapter": "생방송까지 1분",
+      "pose": "none",
+      "audio": "audio/s8.mp3",
+      "next": "s9"
+    },
+    "s9": {
+      "speaker": "망그러진 곰",
+      "caption": "화면에 생방송이라고 써 있잖아. 그것도 빨갛게!",
+      "chapter": "까만 양말 한 짝",
+      "pose": "none",
+      "audio": "audio/s9.mp3",
+      "next": "s10"
+    },
+    "s10": {
+      "speaker": "짱구",
+      "caption": "내가 지금 여기 서 있는데, 동시에 저 책상에서 자고 있다고? 그건 모순이잖아.",
+      "chapter": "까만 양말 한 짝",
+      "pose": "none",
+      "audio": "audio/s10.mp3",
+      "next": "s11"
+    },
+    "s11": {
+      "speaker": "리락쿠마",
+      "caption": "우리, 저게 지금 찍히고 있다는 전제부터 확인해 볼까?",
+      "chapter": "까만 양말 한 짝",
+      "pose": "none",
+      "audio": "audio/s11.mp3",
+      "next": "s12"
+    },
+    "s12": {
+      "speaker": "망그러진 곰",
+      "caption": "아, ‘생방송’이라고 뜨면 당연히 지금 찍는 거라고 생각했어.",
+      "chapter": "까만 양말 한 짝",
+      "pose": "none",
+      "audio": "audio/s12.mp3",
+      "next": "s13"
+    },
+    "s13": {
+      "speaker": "짱구",
+      "caption": "그럼 저 책상 비추는 카메라가 이거지? 잠깐만.",
+      "chapter": "까만 양말 한 짝",
+      "pose": "none",
+      "audio": "audio/s13.mp3",
+      "next": "s14"
+    },
+    "s14": {
+      "speaker": "리락쿠마",
+      "caption": "렌즈를 가리니까 옆에 작은 화면만 까매졌어. 큰 화면은 그대로야.",
+      "chapter": "까만 양말 한 짝",
+      "pose": "none",
+      "audio": "audio/s14.mp3",
+      "next": "s15"
+    },
+    "s15": {
+      "speaker": "짱구",
+      "caption": "근데 왜 코를 막아?",
+      "chapter": "까만 양말 한 짝",
+      "pose": "none",
+      "audio": "audio/s15.mp3",
+      "next": "s16"
+    },
+    "s16": {
+      "speaker": "리락쿠마",
+      "caption": "…양말 좀 빨아.",
+      "chapter": "까만 양말 한 짝",
+      "pose": "none",
+      "audio": "audio/s16.mp3",
+      "next": "s17"
+    },
+    "s17": {
+      "speaker": "망그러진 곰",
+      "caption": "어! 자는 짱구 뒤에 날짜판 좀 봐. 축제까지 여드레 남았대.",
+      "chapter": "까만 양말 한 짝",
+      "pose": "none",
+      "audio": "audio/s17.mp3",
+      "next": "s18"
+    },
+    "s18": {
+      "speaker": "짱구",
+      "caption": "오늘은 일주일 남았잖아. 저거 어제네!",
+      "chapter": "까만 양말 한 짝",
+      "pose": "none",
+      "audio": "audio/s18.mp3",
+      "next": "s19"
+    },
+    "s19": {
+      "speaker": "리락쿠마",
+      "caption": "여기 재생 목록 봐. ‘어제 방송 연습 녹화본’. 빨간 글씨까지 통째로 녹화됐어.",
+      "chapter": "까만 양말 한 짝",
+      "pose": "none",
+      "audio": "audio/s19.mp3",
+      "next": "s20"
+    },
+    "s20": {
+      "speaker": "망그러진 곰",
+      "caption": "아… 내가 아침에 이걸 축제 예고편인 줄 알고 예약했어. 짱구야, 미안해.",
+      "chapter": "까만 양말 한 짝",
+      "pose": "none",
+      "audio": "audio/s20.mp3",
+      "next": "s21"
+    },
+    "s21": {
+      "speaker": "망그러진 곰",
+      "caption": "여기서 지울까?",
+      "chapter": "비밀의 뒷부분",
+      "pose": "none",
+      "audio": "audio/s21.mp3",
+      "next": "s22"
+    },
+    "s22": {
+      "speaker": "짱구",
+      "caption": "응. 잠깐, 나만 먼저 들어 봐도 돼?",
+      "chapter": "비밀의 뒷부분",
+      "pose": "none",
+      "audio": "audio/s22.mp3",
+      "next": "s23"
+    },
+    "s23": {
+      "speaker": "리락쿠마",
+      "caption": "자. 헤드폰. 우린 저기 가서 양말 빨고 있을게.",
+      "chapter": "비밀의 뒷부분",
+      "pose": "none",
+      "audio": "audio/s23.mp3",
+      "next": "s24"
+    },
+    "s24": {
+      "speaker": "망그러진 곰",
+      "caption": "안 물어볼게. 진짜로. 진짜 진짜로.",
+      "chapter": "비밀의 뒷부분",
+      "pose": "none",
+      "audio": "audio/s24.mp3",
+      "next": "s25"
+    },
+    "s25": {
+      "speaker": "짱구",
+      "caption": "나 사실… 너희 둘한테… 비밀이…",
+      "chapter": "비밀의 뒷부분",
+      "pose": "none",
+      "audio": "audio/s25.mp3",
+      "next": "s26"
+    },
+    "s26": {
+      "speaker": "리락쿠마",
+      "caption": "어제랑 똑같이 뜸 들이네.",
+      "chapter": "비밀의 뒷부분",
+      "pose": "none",
+      "audio": "audio/s26.mp3",
+      "next": "s27"
+    },
+    "s27": {
+      "speaker": "짱구",
+      "caption": "나 졸업하기 싫어. 서로 다른 중학교에 가면 이렇게 맨날 못 놀잖아.",
+      "chapter": "비밀의 뒷부분",
+      "pose": "none",
+      "audio": "audio/s27.mp3",
+      "next": "s28"
+    },
+    "s28": {
+      "speaker": "망그러진 곰",
+      "caption": "…나 그 말 듣고 지금 좀 안심했어. 나만 그런 줄 알았거든.",
+      "chapter": "비밀의 뒷부분",
+      "pose": "none",
+      "audio": "audio/s28.mp3",
+      "next": "s29"
+    },
+    "s29": {
+      "speaker": "리락쿠마",
+      "caption": "그럼 마지막 축제 때 셋이 뭐 하나 해 보자. 우리만 쓸 수 있는 축제 신문 어때?",
+      "chapter": "비밀의 뒷부분",
+      "pose": "none",
+      "audio": "audio/s29.mp3",
+      "next": "s30"
+    },
+    "s30": {
+      "speaker": "망그러진 곰",
+      "caption": "좋아. 제목은 ‘특종! 밤도깨비 축제’. 첫 기사는 뭘로 하지?",
+      "chapter": "비밀의 뒷부분",
+      "pose": "none",
+      "audio": "audio/s30.mp3",
+      "next": "s31"
+    },
+    "s31": {
+      "speaker": "짱구",
+      "caption": "‘방송실에서 양말 한 짝 발견. 주인, 끝까지 모른 척.’",
+      "chapter": "비밀의 뒷부분",
+      "pose": "none",
+      "audio": "audio/s31.mp3",
+      "next": "s32"
+    },
+    "s32": {
+      "speaker": "리락쿠마",
+      "caption": "주인 이름 써도 돼?",
+      "chapter": "비밀의 뒷부분",
+      "pose": "none",
+      "audio": "audio/s32.mp3",
+      "next": "s33"
+    },
+    "s33": {
+      "speaker": "짱구",
+      "caption": "야. 벌써 취재를 그렇게 잘하면 어떡해.",
+      "chapter": "비밀의 뒷부분",
+      "pose": "none",
+      "audio": "audio/s33.mp3"
+    }
+  }
+}

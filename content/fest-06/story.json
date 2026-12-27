@@ -1,0 +1,236 @@
+{
+  "format": 1,
+  "id": "fest-06",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "6화. 귀신의 집에서 귀신만 울었다",
+  "summary": "양극화 · 고착화",
+  "start": "s1",
+  "terms": [
+    "양극화",
+    "고착화"
+  ],
+  "word": {
+    "term": "고착화",
+    "meaning": "어떤 상태가 굳어져서 좀처럼 바뀌지 않게 되는 것",
+    "example": "인기 있는 체험만 위에 보이면, 예약 순위가 고착화될 수 있어."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "망그러진 곰",
+      "caption": "야, 울지 마. 우리 귀신의 집도 한 명은 예약했어!",
+      "chapter": "딱 한 명",
+      "pose": "none",
+      "audio": "audio/s1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "짱구",
+      "caption": "나야.",
+      "chapter": "딱 한 명",
+      "pose": "none",
+      "audio": "audio/s2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "망그러진 곰",
+      "caption": "그, 그래도 진짜 용감한 사람 한 명은…",
+      "chapter": "딱 한 명",
+      "pose": "none",
+      "audio": "audio/s3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "짱구",
+      "caption": "잘 눌리나 보려고 내가 눌렀다고!",
+      "chapter": "딱 한 명",
+      "pose": "none",
+      "audio": "audio/s4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "리락쿠마",
+      "caption": "그럼 우리 귀신의 집은 귀신만 들어와서 울고 있는 거야?",
+      "chapter": "딱 한 명",
+      "pose": "none",
+      "audio": "audio/s5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "짱구",
+      "caption": "내가 어제 가짜 눈알을 백 개나 만들었는데. 눈이 이렇게 많은데 봐 줄 눈이 없어.",
+      "chapter": "딱 한 명",
+      "pose": "none",
+      "audio": "audio/s6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "리락쿠마",
+      "caption": "예약 시작하고 오 분 뒤엔 댄스가 셋, 우주 급식이 둘. 나머진 한 명씩이었어.",
+      "chapter": "네 칸 중에 두 칸",
+      "pose": "none",
+      "audio": "audio/s7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "망그러진 곰",
+      "caption": "지금은 댄스 배틀 서른여덟, 우주 급식 서른여섯. 낮잠 대회 둘, 귀신의 집 하나.",
+      "chapter": "네 칸 중에 두 칸",
+      "pose": "none",
+      "audio": "audio/s8.mp3",
+      "next": "s9"
+    },
+    "s9": {
+      "speaker": "짱구",
+      "caption": "위에 둘은 우주까지 가고 우리는 지하실에 처박혔네.",
+      "chapter": "네 칸 중에 두 칸",
+      "pose": "none",
+      "audio": "audio/s9.mp3",
+      "next": "s10"
+    },
+    "s10": {
+      "speaker": "망그러진 곰",
+      "caption": "이거 사회 시간에 배운 양극화 같아. 중간쯤은 비고, 북적이는 쪽이랑 텅 빈 쪽으로 갈렸잖아.",
+      "chapter": "네 칸 중에 두 칸",
+      "pose": "none",
+      "audio": "audio/s10.mp3",
+      "next": "s11"
+    },
+    "s11": {
+      "speaker": "리락쿠마",
+      "caption": "잠깐. 나 귀신의 집 예약 좀 해 보자. 어디 눌러?",
+      "chapter": "네 칸 중에 두 칸",
+      "pose": "none",
+      "audio": "audio/s11.mp3",
+      "next": "s12"
+    },
+    "s12": {
+      "speaker": "짱구",
+      "caption": "첫 화면에서 쭉 내려. 더 내려. 맨 밑에 회색 글씨로 ‘전체 보기’. 누르고 한 번 더 내려.",
+      "chapter": "네 칸 중에 두 칸",
+      "pose": "none",
+      "audio": "audio/s12.mp3",
+      "next": "s13"
+    },
+    "s13": {
+      "speaker": "리락쿠마",
+      "caption": "와, 난이도 실화냐. 찾는 길이 귀신의 집보다 무섭다.",
+      "chapter": "네 칸 중에 두 칸",
+      "pose": "none",
+      "audio": "audio/s13.mp3",
+      "next": "s14"
+    },
+    "s14": {
+      "speaker": "망그러진 곰",
+      "caption": "위에 두 개는 사진도 크고 바로 예약되는데? 누가 이렇게 정했지?",
+      "chapter": "네 칸 중에 두 칸",
+      "pose": "none",
+      "audio": "audio/s14.mp3",
+      "next": "s15"
+    },
+    "s15": {
+      "speaker": "짱구",
+      "caption": "‘현재 예약이 많은 두 곳을 첫 화면에 보여 줍니다.’ 아, 그래서 맨날 저 둘이었구나!",
+      "chapter": "네 칸 중에 두 칸",
+      "pose": "none",
+      "audio": "audio/s15.mp3",
+      "next": "s16"
+    },
+    "s16": {
+      "speaker": "리락쿠마",
+      "caption": "먼저 몇 명만 앞서도 계속 눈에 띄겠네. 그럼 또 예약받기 쉽고.",
+      "chapter": "네 칸 중에 두 칸",
+      "pose": "none",
+      "audio": "audio/s16.mp3",
+      "next": "s17"
+    },
+    "s17": {
+      "speaker": "망그러진 곰",
+      "caption": "계속 이러면 순위가 고착화되겠어. 뒤에 있는 우린 앞에 나올 기회조차 없잖아.",
+      "chapter": "네 칸 중에 두 칸",
+      "pose": "none",
+      "audio": "audio/s17.mp3",
+      "next": "s18"
+    },
+    "s18": {
+      "speaker": "짱구",
+      "caption": "그럼 귀신의 집이 맨 위에 뜨게 해 줘. 딱 졸업할 때까지만.",
+      "chapter": "자리에 따라 달라질까?",
+      "pose": "none",
+      "audio": "audio/s18.mp3",
+      "next": "s19"
+    },
+    "s19": {
+      "speaker": "리락쿠마",
+      "caption": "그렇게 하면 누구 하나 또 책상 밑에서 울 텐데.",
+      "chapter": "자리에 따라 달라질까?",
+      "pose": "none",
+      "audio": "audio/s19.mp3",
+      "next": "s20"
+    },
+    "s20": {
+      "speaker": "짱구",
+      "caption": "…아. 그럼 사진 네 장을 똑같이 줄여서 한 화면에 넣자. 다들 딱 한 번 눌러서 예약하게.",
+      "chapter": "자리에 따라 달라질까?",
+      "pose": "none",
+      "audio": "audio/s20.mp3",
+      "next": "s21"
+    },
+    "s21": {
+      "speaker": "망그러진 곰",
+      "caption": "좋아. 우리 신문에 네 곳 다 예약할 수 있는 안내를 올려 보자.",
+      "chapter": "자리에 따라 달라질까?",
+      "pose": "none",
+      "audio": "audio/s21.mp3",
+      "next": "s22"
+    },
+    "s22": {
+      "speaker": "짱구",
+      "caption": "귀신의 집, 이제 네 명이야! 거봐, 원래 우리 게 제일 재밌었다니까!",
+      "chapter": "자리에 따라 달라질까?",
+      "pose": "none",
+      "audio": "audio/s22.mp3",
+      "next": "s23"
+    },
+    "s23": {
+      "speaker": "망그러진 곰",
+      "caption": "그건 아직 모르지. 너 말고 셋한테 물어보자. 왜 신청했는지.",
+      "chapter": "자리에 따라 달라질까?",
+      "pose": "none",
+      "audio": "audio/s23.mp3",
+      "next": "s24"
+    },
+    "s24": {
+      "speaker": "리락쿠마",
+      "caption": "그전에 우리 귀신한테 물어볼 게 있어.",
+      "chapter": "자리에 따라 달라질까?",
+      "pose": "none",
+      "audio": "audio/s24.mp3",
+      "next": "s25"
+    },
+    "s25": {
+      "speaker": "짱구",
+      "caption": "응?",
+      "chapter": "자리에 따라 달라질까?",
+      "pose": "none",
+      "audio": "audio/s25.mp3",
+      "next": "s26"
+    },
+    "s26": {
+      "speaker": "리락쿠마",
+      "caption": "가짜 눈알 백 개, 왜 다 내 이불 속에 넣어 놨어?",
+      "chapter": "자리에 따라 달라질까?",
+      "pose": "none",
+      "audio": "audio/s26.mp3",
+      "next": "s27"
+    },
+    "s27": {
+      "speaker": "짱구",
+      "caption": "…걔네도 눈 좀 붙이라고.",
+      "chapter": "자리에 따라 달라질까?",
+      "pose": "none",
+      "audio": "audio/s27.mp3"
+    }
+  }
+}

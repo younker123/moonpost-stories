@@ -1,0 +1,276 @@
+{
+  "format": 1,
+  "id": "fest-07",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "7화. 내 얼굴이 벌써 스티커가 됐어",
+  "summary": "이분법 · 담론",
+  "start": "s1",
+  "terms": [
+    "이분법",
+    "담론"
+  ],
+  "word": {
+    "term": "이분법",
+    "meaning": "여러 가능성이 있는데도 딱 두 편이나 두 가지로만 나누는 생각",
+    "example": "모든 사진을 허용하거나 금지하자는 건 이분법이야."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "리락쿠마",
+      "caption": "와, 이 얼굴 스티커 어디서 뽑아? 나도 한 장만!",
+      "chapter": "나도 한 장만",
+      "pose": "none",
+      "audio": "audio/s1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "망그러진 곰",
+      "caption": "짱구야, 너 이 사진 언제 찍었어?",
+      "chapter": "나도 한 장만",
+      "pose": "none",
+      "audio": "audio/s2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "짱구",
+      "caption": "어제 우리 귀신의 집 홍보 사진 찍을 때. 너도 찍어도 된다고 했잖아.",
+      "chapter": "나도 한 장만",
+      "pose": "none",
+      "audio": "audio/s3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "망그러진 곰",
+      "caption": "사진 찍어도 된다고 했지. 내 얼굴만 잘라서 스티커로 만들어도 된다고 했어?",
+      "chapter": "나도 한 장만",
+      "pose": "none",
+      "audio": "audio/s4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "짱구",
+      "caption": "…어? 나 아직 한 장밖에 안 뽑았어. 그거 어디서 났어?",
+      "chapter": "나도 한 장만",
+      "pose": "none",
+      "audio": "audio/s5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "망그러진 곰",
+      "caption": "프린터에 남아 있던 거. 이게 진짜 전부야?",
+      "chapter": "나도 한 장만",
+      "pose": "none",
+      "audio": "audio/s6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "짱구",
+      "caption": "응. 파일도 지울게. 미안해. 난 네가 보면 빵 터질 줄 알았어.",
+      "chapter": "나도 한 장만",
+      "pose": "none",
+      "audio": "audio/s7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "망그러진 곰",
+      "caption": "응. 나 지금 속 터져.",
+      "chapter": "나도 한 장만",
+      "pose": "none",
+      "audio": "audio/s8.mp3",
+      "next": "s9"
+    },
+    "s9": {
+      "speaker": "리락쿠마",
+      "caption": "아… 한 장 달라고 한 거 취소할게.",
+      "chapter": "나도 한 장만",
+      "pose": "none",
+      "audio": "audio/s9.mp3",
+      "next": "s10"
+    },
+    "s10": {
+      "speaker": "망그러진 곰",
+      "caption": "여기 투표 봐. 축제 사진을 맘대로 찍게 하거나, 아예 금지하거나. 난 그냥 금지에 붙일래.",
+      "chapter": "딱 두 칸뿐인 투표",
+      "pose": "none",
+      "audio": "audio/s10.mp3",
+      "next": "s11"
+    },
+    "s11": {
+      "speaker": "짱구",
+      "caption": "그럼 내일 우리 셋이 같이 찍기로 한 졸업 기념사진은?",
+      "chapter": "딱 두 칸뿐인 투표",
+      "pose": "none",
+      "audio": "audio/s11.mp3",
+      "next": "s12"
+    },
+    "s12": {
+      "speaker": "망그러진 곰",
+      "caption": "…그건 찍고 싶어.",
+      "chapter": "딱 두 칸뿐인 투표",
+      "pose": "none",
+      "audio": "audio/s12.mp3",
+      "next": "s13"
+    },
+    "s13": {
+      "speaker": "리락쿠마",
+      "caption": "그럼 어디 붙일까? 넌 지금 자석이 반으로 쪼개져야 되는데.",
+      "chapter": "딱 두 칸뿐인 투표",
+      "pose": "none",
+      "audio": "audio/s13.mp3",
+      "next": "s14"
+    },
+    "s14": {
+      "speaker": "망그러진 곰",
+      "caption": "그러게. ‘뭐든 찍게 두든가, 한 장도 못 찍게 하든가.’ 이거 너무 이분법 아냐?",
+      "chapter": "딱 두 칸뿐인 투표",
+      "pose": "none",
+      "audio": "audio/s14.mp3",
+      "next": "s15"
+    },
+    "s15": {
+      "speaker": "짱구",
+      "caption": "너는 사진은 남기고 싶고, 싫은 사진이 마음대로 돌아다니는 건 막고 싶은 거지?",
+      "chapter": "딱 두 칸뿐인 투표",
+      "pose": "none",
+      "audio": "audio/s15.mp3",
+      "next": "s16"
+    },
+    "s16": {
+      "speaker": "망그러진 곰",
+      "caption": "응. 그 둘은 같이 할 수 있잖아.",
+      "chapter": "딱 두 칸뿐인 투표",
+      "pose": "none",
+      "audio": "audio/s16.mp3",
+      "next": "s17"
+    },
+    "s17": {
+      "speaker": "짱구",
+      "caption": "여기 봐. ‘학교 축제 사진을 둘러싼 담론이 달라졌다.’ 담론? 이거 우리 신문에도 써 보고 싶은데. 뜻은 몰라.",
+      "chapter": "딱 두 칸뿐인 투표",
+      "pose": "none",
+      "audio": "audio/s17.mp3",
+      "next": "s18"
+    },
+    "s18": {
+      "speaker": "리락쿠마",
+      "caption": "작년에는 다들 ‘축제에서 폰을 꺼내도 되나’ 얘기만 했대. 그런데 올해는 옆 학교도 우리도…",
+      "chapter": "딱 두 칸뿐인 투표",
+      "pose": "none",
+      "audio": "audio/s18.mp3",
+      "next": "s19"
+    },
+    "s19": {
+      "speaker": "망그러진 곰",
+      "caption": "‘누가 내 사진을 어디에 올려도 되는지, 그걸 누가 정하냐’고 묻잖아.",
+      "chapter": "딱 두 칸뿐인 투표",
+      "pose": "none",
+      "audio": "audio/s19.mp3",
+      "next": "s20"
+    },
+    "s20": {
+      "speaker": "짱구",
+      "caption": "아, 여러 학교에서 얘기를 주고받다 보니 다들 궁금해하는 게 바뀌었네?",
+      "chapter": "딱 두 칸뿐인 투표",
+      "pose": "none",
+      "audio": "audio/s20.mp3",
+      "next": "s21"
+    },
+    "s21": {
+      "speaker": "망그러진 곰",
+      "caption": "맞아. ‘폰을 써도 되나’에서 ‘사진의 주인은 누굴까’로. 그래서 담론이 달라졌다는 거구나.",
+      "chapter": "딱 두 칸뿐인 투표",
+      "pose": "none",
+      "audio": "audio/s21.mp3",
+      "next": "s22"
+    },
+    "s22": {
+      "speaker": "리락쿠마",
+      "caption": "그럼 우리 의견판도 질문부터 바꿔 보자.",
+      "chapter": "딱 두 칸뿐인 투표",
+      "pose": "none",
+      "audio": "audio/s22.mp3",
+      "next": "s23"
+    },
+    "s23": {
+      "speaker": "망그러진 곰",
+      "caption": "‘사진 찍을 때랑 사진 나눌 때, 각각 어떤 약속이 필요할까?’",
+      "chapter": "이번엔 내가 고를래",
+      "pose": "none",
+      "audio": "audio/s23.mp3",
+      "next": "s24"
+    },
+    "s24": {
+      "speaker": "짱구",
+      "caption": "내가 첫 의견 쓸래. ‘찍기 전에 한 번 묻고, 올리기 전엔 사진을 보여 주고 다시 묻자.’",
+      "chapter": "이번엔 내가 고를래",
+      "pose": "none",
+      "audio": "audio/s24.mp3",
+      "next": "s25"
+    },
+    "s25": {
+      "speaker": "망그러진 곰",
+      "caption": "좋아. 그럼 지금 우리 셋이 사진 한 장 찍을래? 우리끼리만 간직하게.",
+      "chapter": "이번엔 내가 고를래",
+      "pose": "none",
+      "audio": "audio/s25.mp3",
+      "next": "s26"
+    },
+    "s26": {
+      "speaker": "리락쿠마",
+      "caption": "좋아. 난 왼쪽 얼굴이 잘 나와.",
+      "chapter": "이번엔 내가 고를래",
+      "pose": "none",
+      "audio": "audio/s26.mp3",
+      "next": "s27"
+    },
+    "s27": {
+      "speaker": "짱구",
+      "caption": "나도 좋아. 자, 하나, 둘…",
+      "chapter": "이번엔 내가 고를래",
+      "pose": "none",
+      "audio": "audio/s27.mp3",
+      "next": "s28"
+    },
+    "s28": {
+      "speaker": "짱구",
+      "caption": "아까랑 똑같이 눈 뒤집고 콧구멍도 벌렸는데, 이번엔 웃겨?",
+      "chapter": "이번엔 내가 고를래",
+      "pose": "none",
+      "audio": "audio/s28.mp3",
+      "next": "s29"
+    },
+    "s29": {
+      "speaker": "망그러진 곰",
+      "caption": "내가 고르니까 웃기잖아. 이거 우리 셋만 보자. 약속!",
+      "chapter": "이번엔 내가 고를래",
+      "pose": "none",
+      "audio": "audio/s29.mp3",
+      "next": "s30"
+    },
+    "s30": {
+      "speaker": "리락쿠마",
+      "caption": "응. 근데 하나만 물어봐도 돼?",
+      "chapter": "이번엔 내가 고를래",
+      "pose": "none",
+      "audio": "audio/s30.mp3",
+      "next": "s31"
+    },
+    "s31": {
+      "speaker": "망그러진 곰",
+      "caption": "뭔데?",
+      "chapter": "이번엔 내가 고를래",
+      "pose": "none",
+      "audio": "audio/s31.mp3",
+      "next": "s32"
+    },
+    "s32": {
+      "speaker": "리락쿠마",
+      "caption": "나 평소에 웃을 때도 이렇게 콧구멍이 커?",
+      "chapter": "이번엔 내가 고를래",
+      "pose": "none",
+      "audio": "audio/s32.mp3"
+    }
+  }
+}

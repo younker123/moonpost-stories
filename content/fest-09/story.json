@@ -1,0 +1,252 @@
+{
+  "format": 1,
+  "id": "fest-09",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "9화. 너도 못 봤어? 아, 다행이다",
+  "summary": "함의 · 만족",
+  "start": "s1",
+  "terms": [
+    "함의",
+    "만족"
+  ],
+  "word": {
+    "term": "함의",
+    "meaning": "겉으로 한 말에 직접 드러나지 않고 담겨 있는 뜻",
+    "example": "망곰이가 한 말에는 혼자만 빠질까 봐 걱정했다는 함의가 있었어."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "망그러진 곰",
+      "caption": "거짓말. 드론 쇼 벌써 끝났어? 나 고래 꼬리도 못 봤는데?",
+      "chapter": "입에서 먼저 튀어나온 말",
+      "pose": "none",
+      "audio": "audio/s1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "리락쿠마",
+      "caption": "응. 나도 못 봤어. 손 씻으러 간 사이에 끝났어.",
+      "chapter": "입에서 먼저 튀어나온 말",
+      "pose": "none",
+      "audio": "audio/s2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "망그러진 곰",
+      "caption": "아, 다행이다!",
+      "chapter": "입에서 먼저 튀어나온 말",
+      "pose": "none",
+      "audio": "audio/s3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "리락쿠마",
+      "caption": "…뭐가 다행이야?",
+      "chapter": "입에서 먼저 튀어나온 말",
+      "pose": "none",
+      "audio": "audio/s4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "망그러진 곰",
+      "caption": "미안. 나 방금 진짜 못된 말 했지.",
+      "chapter": "입에서 먼저 튀어나온 말",
+      "pose": "none",
+      "audio": "audio/s5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "리락쿠마",
+      "caption": "나도 그거 며칠 기다렸거든. 방금 좀 서운했어.",
+      "chapter": "입에서 먼저 튀어나온 말",
+      "pose": "none",
+      "audio": "audio/s6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "짱구",
+      "caption": "망곰아, 너 아까 우리 마실 거 사러 간 거잖아. 줄이 길었어?",
+      "chapter": "입에서 먼저 튀어나온 말",
+      "pose": "none",
+      "audio": "audio/s7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "망그러진 곰",
+      "caption": "응. 근데 너희 둘이 여기 앉아서 ‘와, 아까 고래 봤어?’ 하면서 계속 얘기할 거 생각하니까…",
+      "chapter": "입에서 먼저 튀어나온 말",
+      "pose": "none",
+      "audio": "audio/s8.mp3",
+      "next": "s9"
+    },
+    "s9": {
+      "speaker": "망그러진 곰",
+      "caption": "나만 거기 못 끼겠구나 싶더라.",
+      "chapter": "입에서 먼저 튀어나온 말",
+      "pose": "none",
+      "audio": "audio/s9.mp3",
+      "next": "s10"
+    },
+    "s10": {
+      "speaker": "리락쿠마",
+      "caption": "아. 네 ‘다행이다’에 그런 함의가 있었구나.",
+      "chapter": "세 명 다 놓쳤다면",
+      "pose": "none",
+      "audio": "audio/s10.mp3",
+      "next": "s11"
+    },
+    "s11": {
+      "speaker": "짱구",
+      "caption": "쉽게 말하면, ‘나 혼자 빠진 게 아니라 다행이다’?",
+      "chapter": "세 명 다 놓쳤다면",
+      "pose": "none",
+      "audio": "audio/s11.mp3",
+      "next": "s12"
+    },
+    "s12": {
+      "speaker": "망그러진 곰",
+      "caption": "응. 근데 네가 속상한데 나 좋다고 말해 버렸어. 미안해.",
+      "chapter": "세 명 다 놓쳤다면",
+      "pose": "none",
+      "audio": "audio/s12.mp3",
+      "next": "s13"
+    },
+    "s13": {
+      "speaker": "리락쿠마",
+      "caption": "다음엔 코코아 같이 사러 가자. 컵 세 개 혼자 들기 힘들었겠다.",
+      "chapter": "세 명 다 놓쳤다면",
+      "pose": "none",
+      "audio": "audio/s13.mp3",
+      "next": "s14"
+    },
+    "s14": {
+      "speaker": "짱구",
+      "caption": "그럼 내가 하나만 물어볼게. 우리 셋 다 못 봤으면 고래 못 본 게 하나도 안 아쉬워?",
+      "chapter": "세 명 다 놓쳤다면",
+      "pose": "none",
+      "audio": "audio/s14.mp3",
+      "next": "s15"
+    },
+    "s15": {
+      "speaker": "망그러진 곰",
+      "caption": "아니. 그래도 보고 싶지. 엄청.",
+      "chapter": "세 명 다 놓쳤다면",
+      "pose": "none",
+      "audio": "audio/s15.mp3",
+      "next": "s16"
+    },
+    "s16": {
+      "speaker": "리락쿠마",
+      "caption": "나도. 다 같이 놓쳤다고 고래가 돌아오진 않잖아.",
+      "chapter": "세 명 다 놓쳤다면",
+      "pose": "none",
+      "audio": "audio/s16.mp3",
+      "next": "s17"
+    },
+    "s17": {
+      "speaker": "망그러진 곰",
+      "caption": "맞아. 못 본 것도 속상한데, 나만 못 봤다고 생각하니까 거기에 외로운 것까지 더해졌어.",
+      "chapter": "세 명 다 놓쳤다면",
+      "pose": "none",
+      "audio": "audio/s17.mp3",
+      "next": "s18"
+    },
+    "s18": {
+      "speaker": "짱구",
+      "caption": "난 봤어. 너희도 보여 주려고 찍었는데… 셀카 모드였어.",
+      "chapter": "세 명 다 놓쳤다면",
+      "pose": "none",
+      "audio": "audio/s18.mp3",
+      "next": "s19"
+    },
+    "s19": {
+      "speaker": "망그러진 곰",
+      "caption": "…야, 네 눈에 고래 비친다!",
+      "chapter": "세 명 다 놓쳤다면",
+      "pose": "none",
+      "audio": "audio/s19.mp3",
+      "next": "s20"
+    },
+    "s20": {
+      "speaker": "리락쿠마",
+      "caption": "여기서 꼬리가 쑥 올라가네. 그다음엔?",
+      "chapter": "눈동자만 한 고래",
+      "pose": "none",
+      "audio": "audio/s20.mp3",
+      "next": "s21"
+    },
+    "s21": {
+      "speaker": "짱구",
+      "caption": "꼬리로 달을 탁 쳐. 그러고는 푸우우! 별을 뿜어. 딱 이렇게!",
+      "chapter": "눈동자만 한 고래",
+      "pose": "none",
+      "audio": "audio/s21.mp3",
+      "next": "s22"
+    },
+    "s22": {
+      "speaker": "망그러진 곰",
+      "caption": "야, 한 번만 더 해 줘. 이번엔 내가 별 뿜을게.",
+      "chapter": "눈동자만 한 고래",
+      "pose": "none",
+      "audio": "audio/s22.mp3",
+      "next": "s23"
+    },
+    "s23": {
+      "speaker": "리락쿠마",
+      "caption": "아까는 짱구랑 내가 고래 얘기할까 봐 걱정했다며?",
+      "chapter": "눈동자만 한 고래",
+      "pose": "none",
+      "audio": "audio/s23.mp3",
+      "next": "s24"
+    },
+    "s24": {
+      "speaker": "망그러진 곰",
+      "caption": "지금은 나도 그 얘기 안에 있잖아.",
+      "chapter": "눈동자만 한 고래",
+      "pose": "none",
+      "audio": "audio/s24.mp3",
+      "next": "s25"
+    },
+    "s25": {
+      "speaker": "짱구",
+      "caption": "어때, 이 정도면 만족하십니까?",
+      "chapter": "눈동자만 한 고래",
+      "pose": "none",
+      "audio": "audio/s25.mp3",
+      "next": "s26"
+    },
+    "s26": {
+      "speaker": "망그러진 곰",
+      "caption": "내년엔 고래 공연 꼭 볼 거야. 근데 오늘 여기서 너희랑 이러고 노는 건… 응. 대만족.",
+      "chapter": "눈동자만 한 고래",
+      "pose": "none",
+      "audio": "audio/s26.mp3",
+      "next": "s27"
+    },
+    "s27": {
+      "speaker": "리락쿠마",
+      "caption": "그럼 코코아 다 식기 전에 건배. 뭘 위해서 할까?",
+      "chapter": "눈동자만 한 고래",
+      "pose": "none",
+      "audio": "audio/s27.mp3",
+      "next": "s28"
+    },
+    "s28": {
+      "speaker": "망그러진 곰",
+      "caption": "딱 지금 이 순간. 누구보다 더 잘된 것도 없는데, 그냥 좋잖아.",
+      "chapter": "눈동자만 한 고래",
+      "pose": "none",
+      "audio": "audio/s28.mp3",
+      "next": "s29"
+    },
+    "s29": {
+      "speaker": "짱구",
+      "caption": "잠깐. 나 방금 엄청 좋은 생각 났어. 우리 고래, 딱 한 번 더 띄울 수 있겠다.",
+      "chapter": "눈동자만 한 고래",
+      "pose": "none",
+      "audio": "audio/s29.mp3"
+    }
+  }
+}

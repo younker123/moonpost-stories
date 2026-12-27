@@ -1,0 +1,292 @@
+{
+  "format": 1,
+  "id": "fest-08",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "8화. 내 거 하나 버리면 쟤 거 열두 개 없앨 수 있어?",
+  "summary": "기준 · 상대적 박탈감",
+  "start": "s1",
+  "terms": [
+    "기준",
+    "상대적 박탈감"
+  ],
+  "word": {
+    "term": "상대적 박탈감",
+    "meaning": "남과 비교하면서 내 몫이 더 적거나 내게 무언가 부족하다고 느끼는 마음",
+    "example": "내 몫은 같은데 친구가 더 받는 걸 보자 상대적 박탈감이 들었어."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "망그러진 곰",
+      "caption": "야! 너 지금 네 별 하나 버려서 내 별 열두 개 날리려고 했지?",
+      "chapter": "아홉 개 주세요",
+      "pose": "none",
+      "audio": "audio/s1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "짱구",
+      "caption": "…응.",
+      "chapter": "아홉 개 주세요",
+      "pose": "none",
+      "audio": "audio/s2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "망그러진 곰",
+      "caption": "와. 대답이 빨라서 더 서운해.",
+      "chapter": "아홉 개 주세요",
+      "pose": "none",
+      "audio": "audio/s3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "리락쿠마",
+      "caption": "두 분, 일단 손 떼고. 조금 전만 해도 끌어안고 좋아했잖아.",
+      "chapter": "아홉 개 주세요",
+      "pose": "none",
+      "audio": "audio/s4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "리락쿠마",
+      "caption": "짱구가 딱 한 번 누르는 거야. 어느 걸 누르냐에 따라 망곰이 몫도 정해져.",
+      "chapter": "조금 전",
+      "pose": "none",
+      "audio": "audio/s5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "리락쿠마",
+      "caption": "파랑을 누르면 짱구가 별 열 개. 빨강은 아홉 개. 뭘로 할래?",
+      "chapter": "조금 전",
+      "pose": "none",
+      "audio": "audio/s6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "짱구",
+      "caption": "당연히 열 개! 야, 나 드디어 저거 살 수 있어!",
+      "chapter": "조금 전",
+      "pose": "none",
+      "audio": "audio/s7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "망그러진 곰",
+      "caption": "불 켜지는 고래 반지? 너 아침부터 열 번은 구경한 거?",
+      "chapter": "조금 전",
+      "pose": "none",
+      "audio": "audio/s8.mp3",
+      "next": "s9"
+    },
+    "s9": {
+      "speaker": "짱구",
+      "caption": "응! 딱 열 개면 돼. 나 오늘 이거 끼고 밤에 고래 공연 볼 거야!",
+      "chapter": "조금 전",
+      "pose": "none",
+      "audio": "audio/s9.mp3",
+      "next": "s10"
+    },
+    "s10": {
+      "speaker": "망그러진 곰",
+      "caption": "내 쪽은 파랑이면 스무 개, 빨강이면 여덟 개래.",
+      "chapter": "조금 전",
+      "pose": "none",
+      "audio": "audio/s10.mp3",
+      "next": "s11"
+    },
+    "s11": {
+      "speaker": "짱구",
+      "caption": "…뭐? 너 스무 개나 받아?",
+      "chapter": "조금 전",
+      "pose": "none",
+      "audio": "audio/s11.mp3",
+      "next": "s12"
+    },
+    "s12": {
+      "speaker": "리락쿠마",
+      "caption": "자, 파랑 누르면 짱구 열 개, 망곰이 스무 개. 맞지?",
+      "chapter": "조금 전",
+      "pose": "none",
+      "audio": "audio/s12.mp3",
+      "next": "s13"
+    },
+    "s13": {
+      "speaker": "짱구",
+      "caption": "잠깐. 빨강이면 나 아홉, 얘 여덟. 내가 한 개 더 많네?",
+      "chapter": "조금 전",
+      "pose": "none",
+      "audio": "audio/s13.mp3",
+      "next": "s14"
+    },
+    "s14": {
+      "speaker": "망그러진 곰",
+      "caption": "아까는 열 개면 소원 푼다며.",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s14.mp3",
+      "next": "s15"
+    },
+    "s15": {
+      "speaker": "짱구",
+      "caption": "나도 이상해. 네가 스무 개라니까 갑자기 내 열 개가 되게 초라해 보여.",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s15.mp3",
+      "next": "s16"
+    },
+    "s16": {
+      "speaker": "리락쿠마",
+      "caption": "네 쪽 숫자는 안 바뀌었는데?",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s16.mp3",
+      "next": "s17"
+    },
+    "s17": {
+      "speaker": "짱구",
+      "caption": "응. 방금까지 완전 부자였는데, 순식간에 나만 손해 본 기분이야.",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s17.mp3",
+      "next": "s18"
+    },
+    "s18": {
+      "speaker": "망그러진 곰",
+      "caption": "아, 이게 상대적 박탈감인가 봐. 남이랑 비교하니까 내 몫이 작아 보이는 거.",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s18.mp3",
+      "next": "s19"
+    },
+    "s19": {
+      "speaker": "짱구",
+      "caption": "근데 내가 왜 빨강까지 누르려고 했지?",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s19.mp3",
+      "next": "s20"
+    },
+    "s20": {
+      "speaker": "리락쿠마",
+      "caption": "처음엔 뭘 기준으로 골랐어?",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s20.mp3",
+      "next": "s21"
+    },
+    "s21": {
+      "speaker": "짱구",
+      "caption": "반지를 살 수 있나.",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s21.mp3",
+      "next": "s22"
+    },
+    "s22": {
+      "speaker": "리락쿠마",
+      "caption": "내 친구 손이 빨간 단추까지 날아갔을 땐?",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s22.mp3",
+      "next": "s23"
+    },
+    "s23": {
+      "speaker": "짱구",
+      "caption": "…망곰이를 이길 수 있나.",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s23.mp3",
+      "next": "s24"
+    },
+    "s24": {
+      "speaker": "망그러진 곰",
+      "caption": "근데 빨강 누르고 나한테 이기면, 반지는?",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s24.mp3",
+      "next": "s25"
+    },
+    "s25": {
+      "speaker": "짱구",
+      "caption": "…못 사. 와, 나 하마터면 너 이겼다고 좋아하면서 빈손으로 갈 뻔했어.",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s25.mp3",
+      "next": "s26"
+    },
+    "s26": {
+      "speaker": "리락쿠마",
+      "caption": "나도 저번에 그랬어. 게임에서 일등 하고 딱 삼 초 좋더라.",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s26.mp3",
+      "next": "s27"
+    },
+    "s27": {
+      "speaker": "짱구",
+      "caption": "그다음엔?",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s27.mp3",
+      "next": "s28"
+    },
+    "s28": {
+      "speaker": "리락쿠마",
+      "caption": "누가 나 넘었나 한밤중에도 계속 확인했어. 일등 하고도 비교 지옥이야.",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s28.mp3",
+      "next": "s29"
+    },
+    "s29": {
+      "speaker": "짱구",
+      "caption": "파랑! 내 별 열 개 나왔다. 망곰아, 미안. 솔직히 아직도 네 스무 개 좀 부러워.",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s29.mp3",
+      "next": "s30"
+    },
+    "s30": {
+      "speaker": "망그러진 곰",
+      "caption": "응. 솔직히 나도 아직 쿠션 치우기 좀 무서워.",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s30.mp3",
+      "next": "s31"
+    },
+    "s31": {
+      "speaker": "짱구",
+      "caption": "근데 나 이 반지 끼니까 진짜 좋다. 봐 봐. 고래 꼬리까지 빛나!",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s31.mp3",
+      "next": "s32"
+    },
+    "s32": {
+      "speaker": "리락쿠마",
+      "caption": "예쁘네. 손가락 좀 움직여 봐.",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s32.mp3",
+      "next": "s33"
+    },
+    "s33": {
+      "speaker": "짱구",
+      "caption": "이렇게?",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s33.mp3",
+      "next": "s34"
+    },
+    "s34": {
+      "speaker": "망그러진 곰",
+      "caption": "야, 벽 봐! 고래가 헤엄쳐!",
+      "chapter": "열 개가 갑자기 초라해졌다",
+      "pose": "none",
+      "audio": "audio/s34.mp3"
+    }
+  }
+}

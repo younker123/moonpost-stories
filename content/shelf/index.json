@@ -49,6 +49,19 @@
       "banner": "nae.jpg",
       "prefix": "nae-",
       "books": ["nae-01", "nae-02", "nae-03", "nae-04", "nae-05", "nae-06", "nae-07", "nae-08", "nae-09", "nae-10"]
+    },
+    {
+      "id": "fest",
+      "label": "밤도깨비 축제",
+      "icon": "star",
+      "color": "#563C9C",
+      "layout": "wide",
+      "eyebrow": "초등 6학년   ·   생각과 논리",
+      "title": "특종! 밤도깨비 축제",
+      "description": "짱구가 두 명이라고? 망곰이, 짱구, 리락쿠마와 함께 축제 신문의 특종을 찾아봐!",
+      "banner": "fest.jpg",
+      "prefix": "fest-",
+      "books": ["fest-01", "fest-02", "fest-03", "fest-04", "fest-05", "fest-06", "fest-07", "fest-08", "fest-09", "fest-10"]
     }
   ]
 }

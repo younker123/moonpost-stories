@@ -1,0 +1,236 @@
+{
+  "format": 1,
+  "id": "fest-05",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "5화. 잠들면 이기는데 옆방이 댄스 배틀",
+  "summary": "기조 · 상충",
+  "start": "s1",
+  "terms": [
+    "기조",
+    "상충"
+  ],
+  "word": {
+    "term": "상충",
+    "meaning": "두 가지 요구나 목적이 서로 부딪쳐 둘 다 이루기 어려운 것",
+    "example": "조용히 자고 싶은 팀과 음악에 맞춰 춤추고 싶은 팀의 요구가 상충했어."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "리락쿠마",
+      "caption": "짱구야. 너 지금 왼쪽 엉덩이 두 번, 오른쪽 한 번이지?",
+      "chapter": "눈 감고도 보이는 춤",
+      "pose": "none",
+      "audio": "audio/s1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "짱구",
+      "caption": "헐. 안대 쓰고 그게 보여?",
+      "chapter": "눈 감고도 보이는 춤",
+      "pose": "none",
+      "audio": "audio/s2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "리락쿠마",
+      "caption": "바닥으로 다 들려.",
+      "chapter": "눈 감고도 보이는 춤",
+      "pose": "none",
+      "audio": "audio/s3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "망그러진 곰",
+      "caption": "큰일 났다. 축제 시간표 누가 짰어? 두 시에 낮잠 대회, 바로 옆에서 두 시에 댄스 배틀!",
+      "chapter": "눈 감고도 보이는 춤",
+      "pose": "none",
+      "audio": "audio/s4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "짱구",
+      "caption": "두 시 반으로 옮기면?",
+      "chapter": "눈 감고도 보이는 춤",
+      "pose": "none",
+      "audio": "audio/s5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "망그러진 곰",
+      "caption": "두 시 반부턴 마술 공연이야. 둘 다 강당을 쓸 수 있는 시간이 이때뿐이래.",
+      "chapter": "눈 감고도 보이는 춤",
+      "pose": "none",
+      "audio": "audio/s6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "짱구",
+      "caption": "그럼 박수 소리 큰 팀한테 강당 몰아주자. 하나, 둘…",
+      "chapter": "눈 감고도 보이는 춤",
+      "pose": "none",
+      "audio": "audio/s7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "리락쿠마",
+      "caption": "자려는 팀이 잘도 이기겠다.",
+      "chapter": "눈 감고도 보이는 춤",
+      "pose": "none",
+      "audio": "audio/s8.mp3",
+      "next": "s9"
+    },
+    "s9": {
+      "speaker": "망그러진 곰",
+      "caption": "이거 기획할 때 리락쿠마가 신청서에 쓴 거 기억나?",
+      "chapter": "지우기 아까운 글씨",
+      "pose": "none",
+      "audio": "audio/s9.mp3",
+      "next": "s10"
+    },
+    "s10": {
+      "speaker": "리락쿠마",
+      "caption": "‘작년엔 시끄러워서 화장실에 들어가 쉬었습니다.’",
+      "chapter": "지우기 아까운 글씨",
+      "pose": "none",
+      "audio": "audio/s10.mp3",
+      "next": "s11"
+    },
+    "s11": {
+      "speaker": "짱구",
+      "caption": "…그래서 네가 그때 안 보였어?",
+      "chapter": "지우기 아까운 글씨",
+      "pose": "none",
+      "audio": "audio/s11.mp3",
+      "next": "s12"
+    },
+    "s12": {
+      "speaker": "리락쿠마",
+      "caption": "응. 나도 좋아하는 축제에서 좀 오래 놀고 싶어서.",
+      "chapter": "지우기 아까운 글씨",
+      "pose": "none",
+      "audio": "audio/s12.mp3",
+      "next": "s13"
+    },
+    "s13": {
+      "speaker": "망그러진 곰",
+      "caption": "그래서 올해 축제 기조를 이렇게 잡았잖아. ‘신나게 놀 자리도, 조용히 쉴 자리도.’",
+      "chapter": "지우기 아까운 글씨",
+      "pose": "none",
+      "audio": "audio/s13.mp3",
+      "next": "s14"
+    },
+    "s14": {
+      "speaker": "짱구",
+      "caption": "그러니까 뭘 열든 그 약속은 지키자는 거지?",
+      "chapter": "지우기 아까운 글씨",
+      "pose": "none",
+      "audio": "audio/s14.mp3",
+      "next": "s15"
+    },
+    "s15": {
+      "speaker": "망그러진 곰",
+      "caption": "응. 근데 한쪽은 음악이 잘 들려야 하고 한쪽은 조용해야 하니까, 소리 때문에 두 팀 요구가 상충해.",
+      "chapter": "지우기 아까운 글씨",
+      "pose": "none",
+      "audio": "audio/s15.mp3",
+      "next": "s16"
+    },
+    "s16": {
+      "speaker": "짱구",
+      "caption": "…내 쪽에서 소리를 빼 볼까?",
+      "chapter": "지우기 아까운 글씨",
+      "pose": "none",
+      "audio": "audio/s16.mp3",
+      "next": "s17"
+    },
+    "s17": {
+      "speaker": "리락쿠마",
+      "caption": "춤추고 싶은 애들도 신나게 놀아야지. 너 음악 없으면 박자 다 틀리잖아.",
+      "chapter": "지우기 아까운 글씨",
+      "pose": "none",
+      "audio": "audio/s17.mp3",
+      "next": "s18"
+    },
+    "s18": {
+      "speaker": "짱구",
+      "caption": "그건 음악 있을 때도 그래.",
+      "chapter": "지우기 아까운 글씨",
+      "pose": "none",
+      "audio": "audio/s18.mp3",
+      "next": "s19"
+    },
+    "s19": {
+      "speaker": "짱구",
+      "caption": "이 헤드폰들, 다 같은 노래 나오지?",
+      "chapter": "셋, 둘, 하나, 무음!",
+      "pose": "none",
+      "audio": "audio/s19.mp3",
+      "next": "s20"
+    },
+    "s20": {
+      "speaker": "망그러진 곰",
+      "caption": "응! …벗으니까 안 들려! 둘씩 나와서 대결할 때 춤추는 사람만 쓰면 되잖아!",
+      "chapter": "셋, 둘, 하나, 무음!",
+      "pose": "none",
+      "audio": "audio/s20.mp3",
+      "next": "s21"
+    },
+    "s21": {
+      "speaker": "리락쿠마",
+      "caption": "바닥은 어떡해? 네가 뛸 때마다 내 베개가 걸어오는데.",
+      "chapter": "셋, 둘, 하나, 무음!",
+      "pose": "none",
+      "audio": "audio/s21.mp3",
+      "next": "s22"
+    },
+    "s22": {
+      "speaker": "짱구",
+      "caption": "그럼 종목 변경! 발바닥이 바닥에서 떨어지면 탈락. 상체로만 춤추기!",
+      "chapter": "셋, 둘, 하나, 무음!",
+      "pose": "none",
+      "audio": "audio/s22.mp3",
+      "next": "s23"
+    },
+    "s23": {
+      "speaker": "망그러진 곰",
+      "caption": "오히려 어려워. 너 지금 어깨랑 눈썹이 따로 놀아!",
+      "chapter": "셋, 둘, 하나, 무음!",
+      "pose": "none",
+      "audio": "audio/s23.mp3",
+      "next": "s24"
+    },
+    "s24": {
+      "speaker": "짱구",
+      "caption": "어때? 이제 잘 수 있어?",
+      "chapter": "셋, 둘, 하나, 무음!",
+      "pose": "none",
+      "audio": "audio/s24.mp3",
+      "next": "s25"
+    },
+    "s25": {
+      "speaker": "리락쿠마",
+      "caption": "한 가지만 더 해결해 줘.",
+      "chapter": "셋, 둘, 하나, 무음!",
+      "pose": "none",
+      "audio": "audio/s25.mp3",
+      "next": "s26"
+    },
+    "s26": {
+      "speaker": "짱구",
+      "caption": "뭐? 아직도 시끄러워?",
+      "chapter": "셋, 둘, 하나, 무음!",
+      "pose": "none",
+      "audio": "audio/s26.mp3",
+      "next": "s27"
+    },
+    "s27": {
+      "speaker": "리락쿠마",
+      "caption": "칸막이 닫아 줘. 네 얼굴 보니까 웃겨서 잠이 안 와.",
+      "chapter": "셋, 둘, 하나, 무음!",
+      "pose": "none",
+      "audio": "audio/s27.mp3"
+    }
+  }
+}

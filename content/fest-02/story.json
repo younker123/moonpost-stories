@@ -1,0 +1,244 @@
+{
+  "format": 1,
+  "id": "fest-02",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "2화. 체육관에 이빨이 떴다",
+  "summary": "개연성 · 검증",
+  "start": "s1",
+  "terms": [
+    "개연성",
+    "검증"
+  ],
+  "word": {
+    "term": "개연성",
+    "meaning": "앞뒤 사정과 단서를 따져 볼 때 실제로 그럴 법한 정도",
+    "example": "늑대가 나타났다는 말보다 인형이 흔들렸다는 설명이 더 개연성 있어."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "짱구",
+      "caption": "망곰아. 내가 손 흔들면 쟤도 흔든다?",
+      "chapter": "예의 바른 늑대",
+      "pose": "none",
+      "audio": "audio/s1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "망그러진 곰",
+      "caption": "그럼 한 번만 더 해 봐.",
+      "chapter": "예의 바른 늑대",
+      "pose": "none",
+      "audio": "audio/s2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "짱구",
+      "caption": "안녕하세…",
+      "chapter": "예의 바른 늑대",
+      "pose": "none",
+      "audio": "audio/s3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "리락쿠마",
+      "caption": "왜 우리 셋 다 인사했어?",
+      "chapter": "예의 바른 늑대",
+      "pose": "none",
+      "audio": "audio/s4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "망그러진 곰",
+      "caption": "나 잡아먹힐까 봐. 예의 바르면 한 번쯤 봐줄까 하고.",
+      "chapter": "예의 바른 늑대",
+      "pose": "none",
+      "audio": "audio/s5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "짱구",
+      "caption": "야, 우리 신문 첫 기사 떴다! ‘체육관에 나타난 오 미터짜리 늑대!’",
+      "chapter": "예의 바른 늑대",
+      "pose": "none",
+      "audio": "audio/s6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "리락쿠마",
+      "caption": "늑대치곤 귀가 좀 이상한데. 왼쪽 귀만 네모나게 파였어.",
+      "chapter": "예의 바른 늑대",
+      "pose": "none",
+      "audio": "audio/s7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "망그러진 곰",
+      "caption": "지금은 아무도 인사 안 했잖아.",
+      "chapter": "아무도 손을 안 흔들었는데",
+      "pose": "none",
+      "audio": "audio/s8.mp3",
+      "next": "s9"
+    },
+    "s9": {
+      "speaker": "짱구",
+      "caption": "나한테서 답장 올 때까지 계속 보내는 건가?",
+      "chapter": "아무도 손을 안 흔들었는데",
+      "pose": "none",
+      "audio": "audio/s9.mp3",
+      "next": "s10"
+    },
+    "s10": {
+      "speaker": "리락쿠마",
+      "caption": "휙. 하나, 둘, 셋, 넷. 휙. 하나, 둘, 셋, 넷.",
+      "chapter": "아무도 손을 안 흔들었는데",
+      "pose": "none",
+      "audio": "audio/s10.mp3",
+      "next": "s11"
+    },
+    "s11": {
+      "speaker": "망그러진 곰",
+      "caption": "아까부터 바람이 불 때마다 옆에 저 깃발도 같이 펄럭여.",
+      "chapter": "아무도 손을 안 흔들었는데",
+      "pose": "none",
+      "audio": "audio/s11.mp3",
+      "next": "s12"
+    },
+    "s12": {
+      "speaker": "짱구",
+      "caption": "바람에 흔들리는 늑대라… 풍선인가?",
+      "chapter": "아무도 손을 안 흔들었는데",
+      "pose": "none",
+      "audio": "audio/s12.mp3",
+      "next": "s13"
+    },
+    "s13": {
+      "speaker": "망그러진 곰",
+      "caption": "아니면 조그만 인형 그림자? 저 천 뒤에 캠핑용 등이 켜져 있거든.",
+      "chapter": "아무도 손을 안 흔들었는데",
+      "pose": "none",
+      "audio": "audio/s13.mp3",
+      "next": "s14"
+    },
+    "s14": {
+      "speaker": "리락쿠마",
+      "caption": "짱구야. 네 가방에 달고 다니던 늑대 인형 어디 갔어?",
+      "chapter": "아무도 손을 안 흔들었는데",
+      "pose": "none",
+      "audio": "audio/s14.mp3",
+      "next": "s15"
+    },
+    "s15": {
+      "speaker": "짱구",
+      "caption": "걔? 아까 장식 줄에 매달고 사진 찍다가… 어라? 안 챙겼나?",
+      "chapter": "아무도 손을 안 흔들었는데",
+      "pose": "none",
+      "audio": "audio/s15.mp3",
+      "next": "s16"
+    },
+    "s16": {
+      "speaker": "망그러진 곰",
+      "caption": "걔도 왼쪽 귀에 네모난 자국 있잖아. 네가 가위로 앞머리 잘라 주다가!",
+      "chapter": "아무도 손을 안 흔들었는데",
+      "pose": "none",
+      "audio": "audio/s16.mp3",
+      "next": "s17"
+    },
+    "s17": {
+      "speaker": "짱구",
+      "caption": "잠깐. 그러니까 오 미터짜리 늑대보다 내 손바닥만 한 늑대 쪽이…",
+      "chapter": "아무도 손을 안 흔들었는데",
+      "pose": "none",
+      "audio": "audio/s17.mp3",
+      "next": "s18"
+    },
+    "s18": {
+      "speaker": "리락쿠마",
+      "caption": "훨씬 개연성이 있지. 귀도 똑같고, 여기서 잃어버렸고.",
+      "chapter": "아무도 손을 안 흔들었는데",
+      "pose": "none",
+      "audio": "audio/s18.mp3",
+      "next": "s19"
+    },
+    "s19": {
+      "speaker": "짱구",
+      "caption": "그럼 딱 하나만 검증해 보자. 손바닥만 한 게 진짜 저만큼 커질 수 있나?",
+      "chapter": "아무도 손을 안 흔들었는데",
+      "pose": "none",
+      "audio": "audio/s19.mp3",
+      "next": "s20"
+    },
+    "s20": {
+      "speaker": "망그러진 곰",
+      "caption": "찾았다! 장식 줄에 네 인형이 매달려 있어. 선풍기를 끄니까 앞발도 멈췄지?",
+      "chapter": "새로운 괴물",
+      "pose": "none",
+      "audio": "audio/s20.mp3",
+      "next": "s21"
+    },
+    "s21": {
+      "speaker": "리락쿠마",
+      "caption": "응. 인형을 등에서 멀리, 천 가까이 옮겨 봐.",
+      "chapter": "새로운 괴물",
+      "pose": "none",
+      "audio": "audio/s21.mp3",
+      "next": "s22"
+    },
+    "s22": {
+      "speaker": "짱구",
+      "caption": "오, 늑대가 강아지 됐어!",
+      "chapter": "새로운 괴물",
+      "pose": "none",
+      "audio": "audio/s22.mp3",
+      "next": "s23"
+    },
+    "s23": {
+      "speaker": "망그러진 곰",
+      "caption": "이번엔 인형을 등 쪽으로 바짝 당겨 봐.",
+      "chapter": "새로운 괴물",
+      "pose": "none",
+      "audio": "audio/s23.mp3",
+      "next": "s24"
+    },
+    "s24": {
+      "speaker": "짱구",
+      "caption": "우와! 다시 창문까지 커졌다! 그럼 내 엉덩이도…",
+      "chapter": "새로운 괴물",
+      "pose": "none",
+      "audio": "audio/s24.mp3",
+      "next": "s25"
+    },
+    "s25": {
+      "speaker": "리락쿠마",
+      "caption": "방금 기사 제목 바뀌었다.",
+      "chapter": "새로운 괴물",
+      "pose": "none",
+      "audio": "audio/s25.mp3",
+      "next": "s26"
+    },
+    "s26": {
+      "speaker": "망그러진 곰",
+      "caption": "‘체육관에 보름달 두 개가 떴다.’",
+      "chapter": "새로운 괴물",
+      "pose": "none",
+      "audio": "audio/s26.mp3",
+      "next": "s27"
+    },
+    "s27": {
+      "speaker": "짱구",
+      "caption": "잠깐! 나 방귀 나올 것 같…",
+      "chapter": "새로운 괴물",
+      "pose": "none",
+      "audio": "audio/s27.mp3",
+      "next": "s28"
+    },
+    "s28": {
+      "speaker": "리락쿠마",
+      "caption": "현장 철수.",
+      "chapter": "새로운 괴물",
+      "pose": "none",
+      "audio": "audio/s28.mp3"
+    }
+  }
+}

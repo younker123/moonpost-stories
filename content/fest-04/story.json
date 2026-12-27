@@ -1,0 +1,284 @@
+{
+  "format": 1,
+  "id": "fest-04",
+  "presentation": "action",
+  "revision": 1,
+  "movieRevision": 2,
+  "title": "4화. 사과는 브로콜리가 하냐?",
+  "summary": "상관관계 · 인과관계",
+  "start": "s1",
+  "terms": [
+    "상관관계",
+    "인과관계"
+  ],
+  "word": {
+    "term": "인과관계",
+    "meaning": "한쪽이 원인이 되어 다른 쪽의 결과가 생기는 관계",
+    "example": "우산을 쓰는 사람이 많을 때 비가 온다고 해서 우산과 비 사이의 인과관계가 밝혀진 건 아니야."
+  },
+  "scenes": {
+    "s1": {
+      "speaker": "짱구",
+      "caption": "망곰아. 내가 아까 너한테 버럭한 이유, 드디어 알아냈어.",
+      "chapter": "초록색 용의자",
+      "pose": "none",
+      "audio": "audio/s1.mp3",
+      "next": "s2"
+    },
+    "s2": {
+      "speaker": "망그러진 곰",
+      "caption": "뭔데.",
+      "chapter": "초록색 용의자",
+      "pose": "none",
+      "audio": "audio/s2.mp3",
+      "next": "s3"
+    },
+    "s3": {
+      "speaker": "짱구",
+      "caption": "어제저녁에 브로콜리를 남겼어.",
+      "chapter": "초록색 용의자",
+      "pose": "none",
+      "audio": "audio/s3.mp3",
+      "next": "s4"
+    },
+    "s4": {
+      "speaker": "망그러진 곰",
+      "caption": "…그럼 사과는 브로콜리가 하냐?",
+      "chapter": "초록색 용의자",
+      "pose": "none",
+      "audio": "audio/s4.mp3",
+      "next": "s5"
+    },
+    "s5": {
+      "speaker": "리락쿠마",
+      "caption": "일단 포크 좀 내려. 쟤 지금 엄청 억울해 보여.",
+      "chapter": "초록색 용의자",
+      "pose": "none",
+      "audio": "audio/s5.mp3",
+      "next": "s6"
+    },
+    "s6": {
+      "speaker": "짱구",
+      "caption": "아니, 이거 봐. 보건실에서 신문에 쓰라고 준 연구 자료야.",
+      "chapter": "초록색 용의자",
+      "pose": "none",
+      "audio": "audio/s6.mp3",
+      "next": "s7"
+    },
+    "s7": {
+      "speaker": "짱구",
+      "caption": "과일이랑 채소를 많이 먹었다는 청소년들이 일 년 뒤에 마음 건강 점수도 좀 더 높았대.",
+      "chapter": "초록색 용의자",
+      "pose": "none",
+      "audio": "audio/s7.mp3",
+      "next": "s8"
+    },
+    "s8": {
+      "speaker": "망그러진 곰",
+      "caption": "그럼 내가 네 원고에 빨간 줄 좀 그었다고, 넌 내 원고를 구겨도 돼?",
+      "chapter": "초록색 용의자",
+      "pose": "none",
+      "audio": "audio/s8.mp3",
+      "next": "s9"
+    },
+    "s9": {
+      "speaker": "짱구",
+      "caption": "…아니. 그건 안 돼.",
+      "chapter": "초록색 용의자",
+      "pose": "none",
+      "audio": "audio/s9.mp3",
+      "next": "s10"
+    },
+    "s10": {
+      "speaker": "리락쿠마",
+      "caption": "여기엔 여러 사람한테서 이런 경향이 보였다고만 적혀 있어.",
+      "chapter": "자료에 없는 말",
+      "pose": "none",
+      "audio": "audio/s10.mp3",
+      "next": "s11"
+    },
+    "s11": {
+      "speaker": "망그러진 곰",
+      "caption": "그러네. ‘채소 한 번 남기면 다음 날 화낸다’는 말은 없네.",
+      "chapter": "자료에 없는 말",
+      "pose": "none",
+      "audio": "audio/s11.mp3",
+      "next": "s12"
+    },
+    "s12": {
+      "speaker": "짱구",
+      "caption": "그럼 과일이나 채소 먹는 거랑 마음 건강은 아무 상관도 없어?",
+      "chapter": "자료에 없는 말",
+      "pose": "none",
+      "audio": "audio/s12.mp3",
+      "next": "s13"
+    },
+    "s13": {
+      "speaker": "리락쿠마",
+      "caption": "그 얘기도 아니지. 둘이 관련이 있다는 게 상관관계잖아.",
+      "chapter": "자료에 없는 말",
+      "pose": "none",
+      "audio": "audio/s13.mp3",
+      "next": "s14"
+    },
+    "s14": {
+      "speaker": "망그러진 곰",
+      "caption": "짱구야, 우리 우산 쓰고 오는 날엔 운동장에 물웅덩이가 많지?",
+      "chapter": "자료에 없는 말",
+      "pose": "none",
+      "audio": "audio/s14.mp3",
+      "next": "s15"
+    },
+    "s15": {
+      "speaker": "짱구",
+      "caption": "응. 아! 우산을 펼쳐서 웅덩이가 생기는 건 아니잖아. 비가 온 거지.",
+      "chapter": "자료에 없는 말",
+      "pose": "none",
+      "audio": "audio/s15.mp3",
+      "next": "s16"
+    },
+    "s16": {
+      "speaker": "리락쿠마",
+      "caption": "맞아. 하나 때문에 다른 일이 생겼다는 인과관계까지 말하려면 더 알아봐야 돼.",
+      "chapter": "자료에 없는 말",
+      "pose": "none",
+      "audio": "audio/s16.mp3",
+      "next": "s17"
+    },
+    "s17": {
+      "speaker": "짱구",
+      "caption": "그럼 밥을 골고루 먹으면 몸도 마음도 쑥쑥 큰다는 말은?",
+      "chapter": "자료에 없는 말",
+      "pose": "none",
+      "audio": "audio/s17.mp3",
+      "next": "s18"
+    },
+    "s18": {
+      "speaker": "리락쿠마",
+      "caption": "몸이랑 뇌가 자라려면 영양이 필요하지. 근데 마음을 돌보는 방법이 밥만 있겠어?",
+      "chapter": "자료에 없는 말",
+      "pose": "none",
+      "audio": "audio/s18.mp3",
+      "next": "s19"
+    },
+    "s19": {
+      "speaker": "망그러진 곰",
+      "caption": "잠을 잘 잤는지, 친구랑 잘 지내는지도 중요하대.",
+      "chapter": "자료에 없는 말",
+      "pose": "none",
+      "audio": "audio/s19.mp3",
+      "next": "s20"
+    },
+    "s20": {
+      "speaker": "짱구",
+      "caption": "하긴… 어제 나처럼 걱정돼서 잠도 못 자고, 입맛도 없을 수 있잖아.",
+      "chapter": "자료에 없는 말",
+      "pose": "none",
+      "audio": "audio/s20.mp3",
+      "next": "s21"
+    },
+    "s21": {
+      "speaker": "망그러진 곰",
+      "caption": "어제 무슨 일 있었어?",
+      "chapter": "자료에 없는 말",
+      "pose": "none",
+      "audio": "audio/s21.mp3",
+      "next": "s22"
+    },
+    "s22": {
+      "speaker": "짱구",
+      "caption": "오늘 점심에 내가 쓴 기사를 전교 방송으로 읽잖아.",
+      "chapter": "구겨진 종이",
+      "pose": "none",
+      "audio": "audio/s22.mp3",
+      "next": "s23"
+    },
+    "s23": {
+      "speaker": "짱구",
+      "caption": "어젯밤에 연습하는데, 자꾸 같은 데서 혀가 꼬여서… 다들 웃을까 봐 잠이 안 왔어.",
+      "chapter": "구겨진 종이",
+      "pose": "none",
+      "audio": "audio/s23.mp3",
+      "next": "s24"
+    },
+    "s24": {
+      "speaker": "망그러진 곰",
+      "caption": "그래서 내가 빨간 펜 꺼내자마자 ‘너나 잘해!’ 한 거야?",
+      "chapter": "구겨진 종이",
+      "pose": "none",
+      "audio": "audio/s24.mp3",
+      "next": "s25"
+    },
+    "s25": {
+      "speaker": "짱구",
+      "caption": "응. 창피한 걸 너한테 화풀이했어. 네 글까지 구겨서 미안해. 내가 다시 뽑아 올게.",
+      "chapter": "구겨진 종이",
+      "pose": "none",
+      "audio": "audio/s25.mp3",
+      "next": "s26"
+    },
+    "s26": {
+      "speaker": "망그러진 곰",
+      "caption": "너 이거 오타 고치는 줄 알았지? 읽다가 여기서 한 번씩 숨 쉬라고 그은 거야.",
+      "chapter": "구겨진 종이",
+      "pose": "none",
+      "audio": "audio/s26.mp3",
+      "next": "s27"
+    },
+    "s27": {
+      "speaker": "짱구",
+      "caption": "…나 도와주려고?",
+      "chapter": "구겨진 종이",
+      "pose": "none",
+      "audio": "audio/s27.mp3",
+      "next": "s28"
+    },
+    "s28": {
+      "speaker": "망그러진 곰",
+      "caption": "응. 근데 아까는 진짜 속상했어. 다음엔 걱정되면 걱정된다고 해 줘.",
+      "chapter": "구겨진 종이",
+      "pose": "none",
+      "audio": "audio/s28.mp3",
+      "next": "s29"
+    },
+    "s29": {
+      "speaker": "짱구",
+      "caption": "알았어. 나 지금도 걱정돼. 혹시 첫 문장만 같이 읽어 줄래?",
+      "chapter": "구겨진 종이",
+      "pose": "none",
+      "audio": "audio/s29.mp3",
+      "next": "s30"
+    },
+    "s30": {
+      "speaker": "리락쿠마",
+      "caption": "난 듣고 있을게. 말이 빨라지면 브로콜리 들게.",
+      "chapter": "구겨진 종이",
+      "pose": "none",
+      "audio": "audio/s30.mp3",
+      "next": "s31"
+    },
+    "s31": {
+      "speaker": "짱구",
+      "caption": "속보입니다. 오늘 급식실에서… 어, 왜 벌써 들어?",
+      "chapter": "구겨진 종이",
+      "pose": "none",
+      "audio": "audio/s31.mp3",
+      "next": "s32"
+    },
+    "s32": {
+      "speaker": "리락쿠마",
+      "caption": "이건 내가 먹으려고.",
+      "chapter": "구겨진 종이",
+      "pose": "none",
+      "audio": "audio/s32.mp3",
+      "next": "s33"
+    },
+    "s33": {
+      "speaker": "망그러진 곰",
+      "caption": "푸핫! 야, 다시 가자. 이번엔 셋이 같이 숨부터 쉬고.",
+      "chapter": "구겨진 종이",
+      "pose": "none",
+      "audio": "audio/s33.mp3"
+    }
+  }
+}
